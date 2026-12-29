@@ -404,6 +404,11 @@ dialog.mockups-view[open]{display:block}
 .fin-list .row .end{max-width:40%;font-size:14px}
 .fin-list .pill{text-align:center}
 .fin-invoice,.fin-result,.fin-compare{display:grid;gap:6px;padding:14px;border-radius:14px;background:#f2f6f4;color:var(--ink)}
+.fin-notice{background:#fff3d9;color:#613b0b;border-left:4px solid #a5630c;border-radius:10px;padding:12px 14px;line-height:1.45;scroll-margin-top:82px}
+.fin-notice:focus-visible{outline:2px solid #855211;outline-offset:2px}
+#form[data-locked] :disabled{opacity:1;color:#364d46;-webkit-text-fill-color:#364d46;background:#f2f6f4}
+#form[data-locked] .foot .btn,#confirm[data-discard] .btn{white-space:normal;min-height:44px}
+@media(max-width:480px){#form[data-locked] .foot,#confirm[data-discard] .actions{display:grid;grid-template-columns:1fr}}
 .body .fin-invoice h3,.body .fin-compare h3,.body .fin-break h3,.body .fin-params h3{margin:0;font-size:16px}
 .fin-invoice .pill{flex:none;max-width:38%;text-align:center}
 .fin-figures{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;border-top:1px solid #d8e3dd;margin-top:4px;padding-top:11px}
@@ -2251,20 +2256,24 @@ function error(e){
   if(dialog.open){$('#error').textContent=str;$('#error').scrollIntoView({block:'nearest'})}
   else toast(str)
 }
-function ask(title,message,ok,callback){
+function ask(title,message,ok,callback,labels={}){
   question.toggleAttribute('data-discard',ok==='discard');
-  question.innerHTML=`<div class="pad"><h2 id="question">${t(title)}</h2><p>${message}</p><div class="actions">${btn('no',ok==='discard'?tr('Seguir editando','Keep editing'):'cancel')}${btn('yes',ok,'','primary')}</div></div>`;
+  question.innerHTML=`<div class="pad"><h2 id="question">${t(title)}</h2><p>${message}</p><div class="actions">${btn('no',labels.cancel||(ok==='discard'?tr('Seguir editando','Keep editing'):'cancel'))}${btn('yes',labels.confirm||ok,'','primary')}</div></div>`;
   question.showModal();
   question.onclick=event=>{
     const a=event.target.closest('button')?.dataset.act;
-    if(!a)return;
+    if(!a||!question.open)return;
     question.close();if(a==='yes')try{callback()}catch(e){error(e)}
   }
 }
 function guard(fn){
+  if($('#form[data-locked]'))return discardPayment(fn);
   if(dirty)ask('cancelEdit','','discard',fn);else fn()
 }
-function close(){finDraft=null;finFilter='';clearGallery();stack=[];dirty=false;dialog.close();dialog.innerHTML=''}
+function close(){
+  finDraft=null;finFilter='';clearGallery();stack=[];dirty=false;dialog.close();dialog.innerHTML='';
+  refresh()
+}
 function go(page,filter=''){
   close();Object.assign(s,{page,filter,query:'',sort:page==='clients'?'stage':'default'});
   if(page==='calendar')s.date=M.today();
@@ -2299,6 +2308,16 @@ function update(){
 }
 
 function open(req,replace=false){
+  if(isInvoicePanel(req)){
+    const latest=readLedger();
+    if(latest.rev!==db.rev){db=latest;renderPage()}
+  }
+  renderDialog(req,replace)
+}
+function renderDialog(req,replace=false){
+  if(isInvoicePanel(req)&&req!=='newPay'&&!M.by(db,'invoices',req.split(':').at(-1))){
+    close();return toast(invoiceGone())
+  }
   clearGallery();const [heading,content,submit]=panel(db,req,s.page==='calendar'?s.date:M.today(),!!storage.getItem(backup),s.prefs);
   if(replace)stack=[];
   stack.push(req);dirty=false;
@@ -2434,6 +2453,7 @@ function quoteMatch(el,x){
 
 
 function submit(form,estimateStep=0){
+ if(here().startsWith('newPay:')&&(form.hasAttribute('data-locked')||!form.elements.value||!invoiceCurrent(true)))return;
  if(form.dataset.qstage){
    const step=+form.dataset.qstage;
    if(!estimateStep&&step<3)estimateStep=step+1;
@@ -2529,13 +2549,16 @@ function submit(form,estimateStep=0){
  case 'newPay':{
  const value=M.cents(f.value);
  M.record(d,id,value,f.method,f.date);
- return ask('confirmPay',mods.forms.paymentSummary(M.by(db,'invoices',id),value,f.method,f.date),'newPay',()=>commit(d,view('invoices',id)))
+ return ask('confirmPay',mods.forms.paymentSummary(M.by(db,'invoices',id),value,f.method,f.date),'newPay',()=>{
+   if(d.rev===db.rev&&invoiceCurrent(true))commit(d,view('invoices',id))
+ })
  }
  }
 }
 
 function action(cmd){
   const [a,id,ref]=cmd.split(':'),job=M.by(db,'jobs',id),v=M.by(db,'visits',id);
+  if((a==='pdf'||a==='openPDF')&&id==='invoices'&&!invoiceCurrent())return;
   switch(a){
 
     case 'range':s.range=+id;return renderPage();
@@ -2545,6 +2568,10 @@ function action(cmd){
     case 'move':return moveItem(id,+ref,+ref+Number(cmd.split(':')[3]),false,true);
     case 'layout':return layoutAction(id,ref);
 
+    case 'reviewInvoice':{
+      const invoice=here().split(':')[1];
+      return discardPayment(()=>{close();open(view('invoices',invoice))},true)
+    }
     case 'finAmount':{
       const input=$('#form').elements.value,total=M.due(M.by(db,'invoices',here().split(':')[1]));
       input.value=id==='other'?'':M.amount(id==='full'?total:Math.round(total/2));
@@ -2669,16 +2696,98 @@ dialog.addEventListener('input',e=>{
 });
 app.addEventListener('input',e=>{if(e.target.id==='query'){s.query=e.target.value;$('#results').innerHTML=list(db,s)}});
 app.addEventListener('change',e=>{if(e.target.id==='filter'){s.filter=e.target.value;renderPage()}});
+const isInvoicePanel=req=>/^(newPay(:|$)|(show|document):invoices:)/.test(req);
+const invoiceGone=()=>tr('Esta factura ya no está disponible.','This invoice is no longer available.');
+function readLedger(){
+  const latest=M.read(storage);
+  if(!latest)throw Error('stale');
+  return latest
+}
+function discardPayment(callback,review=false){
+  ask(tr('¿Descartar el borrador del pago?','Discard payment draft?'),'','discard',callback,{
+    cancel:tr('Conservar borrador','Keep draft'),
+    confirm:review?tr('Descartar y ver factura','Discard & view invoice'):t('discard')
+  })
+}
+function invoiceNotice(message){
+  let note=$('.fin-notice');
+  if(!note){
+    note=document.createElement('div');note.className='fin-notice';
+    note.setAttribute('role','alert');note.tabIndex=-1;
+    $('#form .body').prepend(note)
+  }
+  note.textContent=message;
+  if(!question.open){dialog.scrollTop=0;note.focus({preventScroll:true})}
+}
+// A changed recipient or reissued invoice must never inherit an old payment draft.
+function sameInvoice(previous,current){
+  const identity=invoice=>JSON.stringify({...invoice,payments:undefined});
+  return previous&&current&&identity(previous)===identity(current)
+}
+function cancelPaymentReview(){
+  if(here().startsWith('newPay:')&&question.open&&!question.hasAttribute('data-discard')){
+    question.onclick=null;question.close()
+  }
+}
+function reconcilePayment(req,previous,current){
+  const form=$('#form'),fields=form.elements;
+  cancelPaymentReview();
+  const same=sameInvoice(previous,current);
+  if(!same||!M.due(current)||form.hasAttribute('data-locked')){
+    form.dataset.locked='';
+    $('#error').textContent='';
+    form.querySelectorAll('input,select').forEach(el=>{el.disabled=true;el.removeAttribute('aria-invalid')});
+    form.querySelectorAll('.fin-invoice,.fin-presets,#preview').forEach(el=>el.remove());
+    form.querySelector('.foot').innerHTML=current
+      ?btn('reviewInvoice',tr('Ver factura actual','View latest invoice'),'ReceiptText','primary')
+      :btn('close','close');
+    const why=!current?invoiceGone():same&&!M.due(current)
+      ?current.id+tr(' ya está pagada. Saldo actual ',' is already paid. Current balance ')+money(0)+'.'
+      :tr('La factura cambió en otra pestaña.','The invoice changed in another tab.');
+    invoiceNotice(why+' '+tr('Tu pago no se guardó.','Your payment was not saved.'));
+  }else{
+    const draft={value:fields.value.value,method:fields.method.value,date:fields.date.value};
+    stack.pop();renderDialog(req);
+    for(const [key,value] of Object.entries(draft))$('#form').elements[key].value=value;
+    update();
+    invoiceNotice(tr('Los datos cambiaron en otra pestaña. Revisa el saldo y el importe antes de registrar el pago.',
+      'Data changed in another tab. Review the balance and amount before recording payment.'))
+  }
+  dirty=true
+}
+// Recheck at the point of use too. A storage notification can arrive after a click.
+function invoiceCurrent(reviewing=false){
+  let latest;
+  try{latest=readLedger()}catch{
+    cancelPaymentReview();
+    invoiceNotice(tr('No se pudo verificar el saldo. Revisa los datos del navegador antes de continuar.',
+      'Could not verify the balance. Check browser storage before continuing.'));
+    return false
+  }
+  if(latest.rev===db.rev)return true;
+  const req=here(),id=req.split(':').at(-1),previous=M.by(db,'invoices',id);
+  const draft=req.startsWith('newPay:')&&$('#form').elements.value&&(dirty||question.open||reviewing);
+  db=latest;renderPage();
+  if(draft)reconcilePayment(req,previous,M.by(db,'invoices',id));
+  else{
+    stack.pop();renderDialog(req);
+    if(dialog.open)invoiceNotice(tr('Datos actualizados. Revisa la factura antes de continuar.',
+      'Data updated. Review the invoice before continuing.'))
+  }
+  return false
+}
 function refresh(){
-  if(dialog.open)return;
   try{
-    const latest=M.read(storage);
-    if(latest&&latest.rev!==db.rev)db=latest;
-    if(currentDay!==M.today()){if(s.date===currentDay)s.date=M.today();currentDay=M.today()}
+    // Leave other editors and their revision guards intact until the user closes them.
+    if(dialog.open){if(isInvoicePanel(here()))invoiceCurrent();return}
+    const latest=readLedger(),today=M.today();
+    if(latest.rev===db.rev&&currentDay===today)return;
+    db=latest;
+    if(currentDay!==today){if(s.date===currentDay)s.date=today;currentDay=today}
     renderPage()
   }catch(e){error(e)}
 }
-window.addEventListener('storage',refresh);
+window.addEventListener('storage',event=>{if(event.key===M.key||event.key===null)refresh()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 setInterval(()=>{if(currentDay!==M.today())refresh()},60000);
 try{
