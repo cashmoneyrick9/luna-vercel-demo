@@ -47,6 +47,26 @@ label{display:grid;gap:6px;font-size:13px;font-weight:600}input,select,textarea{
   button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid Highlight;outline-offset:1px}
 }
 /* Local scheduling assistant, shared by create, edit and reschedule. */
+.schedule-contact{display:grid;gap:10px;color:var(--ink);min-width:0}
+.customer-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:13px;background:#edf2ef}
+.customer-tabs button{min-height:44px;border-radius:10px;padding:7px 5px;line-height:1.25;color:#35564b;font-size:14px}
+.customer-tabs button[aria-pressed=true]{color:#fff;background:var(--brand);box-shadow:0 1px 3px #12291f26}
+.customer-tabs button svg,.schedule-selection svg{flex:none}
+.customer-tabs button[aria-pressed=false]:hover{background:white}
+.schedule-contact [data-existing],.schedule-contact #inlineFields{display:grid;gap:9px}
+.schedule-contact .suggestions{margin-top:-5px}
+.schedule-contact .suggestions button{min-height:46px;overflow-wrap:anywhere}
+.schedule-contact .suggestions strong,.schedule-contact .suggestions small{display:block}
+.schedule-contact .suggestions small{margin-top:3px;font-size:13px}
+.schedule-contact .use-match{display:block;color:var(--brand);font-weight:650;margin-top:5px}
+.schedule-selection{display:flex;align-items:flex-start;gap:7px;color:#14573f;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.schedule-selection:empty{display:none}
+.schedule-selection svg{margin-top:1px}
+#error .contact-match{display:grid;gap:4px;padding:12px;border:1px solid #e4c9b5;border-radius:10px;margin-top:10px;color:var(--ink);background:#fff;overflow-wrap:anywhere}
+#error .contact-match small{font-size:13px}
+#error .contact-match .btn{min-height:44px;margin-top:5px;white-space:normal}
+#error .contact-match .reason{color:#743710;font-weight:600}
+@media(max-width:400px){.customer-tabs button{font-size:13px;gap:5px}}
 .daycheck{container-type:inline-size;min-width:0;border:1px solid #d7e5df;background:#f6f9f7;border-radius:14px;overflow:hidden;color:#193c31;font-size:14px;line-height:1.38}
 .daycheck .dc-top,.daycheck .dc-alert,.daycheck .dc-row,.daycheck .dc-options{display:flex;align-items:center;gap:9px}
 .daycheck .dc-top{padding:3px 6px 3px 13px;background:#e6f2ec;gap:5px}
@@ -68,6 +88,8 @@ label{display:grid;gap:6px;font-size:13px;font-weight:600}input,select,textarea{
 .daycheck .dc-alert:only-child{margin:10px}
 .daycheck .dc-alert.dc-error{background:#fce9e7;color:#92261c}
 .daycheck .dc-alert svg,.daycheck .dc-row svg{flex-shrink:0}
+.daycheck .dc-alert strong{display:block;margin-bottom:3px}
+.daycheck .dc-alert+.dc-choice{padding-bottom:12px;border-bottom:1px solid var(--line)}
 .daycheck .dc-choice{padding:10px 12px 0}
 .daycheck .dc-choice>strong{display:block;margin-bottom:5px;font-size:13px}
 .daycheck .dc-options{gap:6px;flex-wrap:wrap}
@@ -1108,8 +1130,34 @@ const dates=x=>group(input('date','date',x.date||today(),'date','required min="2
 const costFields=(c={},required=false)=>group(...categories.map(k=>moneyIn(k,k,c[k],required)));
 const costList=c=>categories.map(k=>kv(k,money(c[k]))).join('');
 
-const customerField=(db,id)=>{
+// Manual search and an explicit pick use the same identity for preview and submit.
+function selectedCustomer(db,form){
+ const {client,findClient}=form.elements;
+ if(!client||client.disabled||findClient?.disabled)return;
+ const selected=customer(db,client.value);
+ if(selected||!findClient)return selected;
+ const name=mods.ui.norm(findClient.value);
+ if(!name)return;
+ const exact=db.clients.filter(c=>mods.ui.norm(c.name)===name);
+ if(exact.length===1)return exact[0]
+}
+const customerField=(db,id,scheduling=false)=>{
  const c=customer(db,id);
+ if(scheduling)return `<section class="schedule-contact">
+  <div class="customer-tabs" role="group" aria-label="${t('customer')}">
+    <button type="button" data-act="inline:existing" aria-pressed="true" aria-controls="existingContact">${icon('UsersRound',17)}${tr('Cliente existente','Existing customer')}</button>
+    <button type="button" data-act="inline" aria-pressed="false" aria-controls="inlineFields">${icon('UserRoundPlus',17)}${t('newClient')}</button>
+  </div>
+  <div data-existing id="existingContact">
+    <label>${tr('Buscar cliente','Find customer')}<input name="findClient" value="${esc(c?.name||'')}" required autocomplete="off" aria-describedby="selection" placeholder="${tr('Nombre o dirección','Name or address')}"></label>
+    <input type="hidden" name="client" value="${esc(c?.id||'')}">
+    <div class="schedule-selection" id="selection" role="status"></div>
+  </div>
+  <div id="inlineFields" hidden>
+    ${input('name','inlineName','','text','disabled required')}${input('address','inlineAddress','','text','disabled')}${input('phone','inlinePhone','','tel','disabled')}
+    ${hint(tr('El contacto se creará al guardar.','This contact will be created when you save.'))}
+  </div>
+ </section>`;
  return `<div class="picker"><label>${t('customer')}<input name="findClient" value="${esc(c?.name||'')}" required autocomplete="off" placeholder="${tr('Busca por nombre o dirección','Search name or address')}"></label><input type="hidden" name="client" value="${c?.id||''}"><div class="spread"><small id="selection">${esc(c?.address||c?.phone||c?.id||'')}</small>${btn('inline','newClient','UserRoundPlus','link')}</div>
  <div id="inlineFields" hidden>${input('name','inlineName','','text','disabled required')}${input('address','inlineAddress','','text','disabled')}${input('phone','inlinePhone','','tel','disabled')}${hint(tr('Se guardará como prospecto al guardar este formulario.','Saved as a lead when you save this form.'))}</div></div>`
 };
@@ -1585,7 +1633,7 @@ function planningAnalysis(db,form,req){
   const date=get('date'),time=get('time'),start=planningMinute(time);
   const old=by(db,'jobs',id)||by(db,'visits',id),source=old||by(db,'estimates',id);
   const visit=act==='newVisit'||!!old?.id?.startsWith('A-');
-  const customerId=source?.client||get('client');
+  const customerId=source?.client||selectedCustomer(db,form)?.id;
   const proposedTitle=form.elements.title?get('title'):source?.title;
   const titles=planningTitles(source?.title&&planningName(proposedTitle)===planningName(loc(source.title))?source.title:proposedTitle);
   const crew=planningName(get('crew')),minutes=Number(get('minutes'));
@@ -1617,10 +1665,10 @@ function planningAnalysis(db,form,req){
   else if(invalidLength)error=tr('Ingresa de 1 a 1440 minutos completos.','Enter 1 to 1,440 whole minutes.');
   else if(start+length>1440)error=tr('Divide el trabajo que pase de medianoche en dos visitas.','Split work across midnight into separate visits.');
   else if(duplicate){
-    const stamp=fmt(duplicate.item.date)+' · '+clock(duplicate.item.time);
+    const stamp=bookingLabel(db,duplicate.item);
     error=tr('Ya existe este servicio para el mismo cliente','This customer already has this service')+' ('+stamp+'). '+tr('Elige otra hora o edita la visita existente.','Change the time or edit the existing visit.');
   }else if(busy.length){
-    const stamps=busy.slice(0,3).map(r=>fmt(r.item.date)+' · '+clock(r.item.time)).join(', ')+(busy.length>3?' (+'+(busy.length-3)+')':'');
+    const stamps=busy.slice(0,3).map(r=>bookingLabel(db,r.item)).join(', ')+(busy.length>3?' (+'+(busy.length-3)+')':'');
     warning=tr('Posible cruce de horario con','Possible scheduling conflict with')+' '+stamps+'. '+tr('Confirma que haya personal disponible antes de guardar.','Confirm crew coverage before saving.');
   }
   const slots=[];
@@ -1630,6 +1678,9 @@ function planningAnalysis(db,form,req){
   const distance=n=>Math.abs(n-(start??540));
   const suggestions=slots.sort((a,b)=>distance(a)-distance(b)||b-a).slice(0,4).sort((a,b)=>a-b);
   return {date,time,start,length,minutes,count,rows,duplicate,busy,error,warning,suggestions,crew};
+}
+function bookingLabel(db,item){
+  return [customer(db,item.client)?.name,item.id,fmt(item.date),clock(item.time)].filter(Boolean).join(' · ')
 }
 function planCheck(db,form,req){
   const {error='',warning=''}=planningAnalysis(db,form,req)||{};
@@ -1655,7 +1706,8 @@ function planUpdate(db,form,req){
   }
   const agenda=dayRows.length?dayRows.slice(0,3).map(activity).join('')+(dayRows.length>3?`<details><summary>${tr('Ver más','Show more')} (+${dayRows.length-3})</summary>${dayRows.slice(3).map(activity).join('')}</details>`:''):`<p class="dc-empty">${tr('Sin trabajos ni citas en esta fecha.','No other jobs or appointments on this date.')}</p>`;
   const alert=error||warning;
-  const message=alert?`<div class="dc-alert ${error?'dc-error':''}" role="status">${icon('CircleAlert',17)}<span>${esc(alert)}</span></div>`:'';
+  const reason=duplicate?tr('Servicio duplicado','Duplicate service'):error?tr('Revisa el horario','Check the time'):tr('Confirma la disponibilidad','Check availability');
+  const message=alert?`<div class="dc-alert ${error?'dc-error':''}" role="status">${icon('CircleAlert',17)}<span><strong>${reason}</strong>${esc(alert)}</span></div>`:'';
   const unknownLength=!length||rows.some(r=>!r.item.done&&!r.length);
   const unknownCrew=!crew||rows.some(r=>!r.item.done&&!r.item.crew);
   const unknownTime=rows.some(r=>r.start===null&&!r.item.done);
@@ -1667,7 +1719,7 @@ function planUpdate(db,form,req){
   const caption=count>1?tr('Opciones para las '+count+' visitas','Options for all '+count+' visits'):t('available');
   const options=suggestions.map(n=>`<button type="button" data-slot="${planningTime(n)}">${clock(planningTime(n))}</button>`).join('');
   const choice=options?`<div class="dc-choice"><strong>${caption}</strong><div class="dc-options">${options}</div></div>`:`<p class="dc-empty">${tr('Sin otras opciones de 7 AM a 6 PM. Prueba otra fecha.','No other suggestions from 7 AM to 6 PM. Try another date.')}</p>`;
-  const html=dayHead+agenda+message+choice+`<p class="dc-help">${certainty}</p>`;
+  const html=dayHead+(alert?message+choice+agenda:agenda+choice)+`<p class="dc-help">${certainty}</p>`;
   if(host._plannerHTML!==html){host.innerHTML=html;host._plannerHTML=html}
   if(!host.dataset.bound){
     host.dataset.bound='1';
@@ -1712,7 +1764,7 @@ function panel(db,request,date,undo,prefs){
     case 'newEst':case 'editEst':return [e?tr('Editar presupuesto','Edit estimate'):act,estimateBuilder(db,e,id),'save'];
     case 'newVisit':case 'newJob':case 'convert':case 'editService':{
       const appt=act==='newVisit'||v,linked=e||x.estimate;
-      return [x.id?'edit':act,(linked||x.id?clientLink(db,e||x):customerField(db,id))+(linked?subtitle((e||x).title):input(appt?'visitTitle':'title','title',x.title,'text','required'))+dates(x.id?x:{date})+planning(x)+
+      return [x.id?'edit':act,(linked||x.id?clientLink(db,e||x):customerField(db,id,true))+(linked?subtitle((e||x).title):input(appt?'visitTitle':'title','title',x.title,'text','required'))+dates(x.id?x:{date})+planning(x)+
       (appt?'':linked?kv(jcPrice(),money(e?quote(e.lines,e.rate).price:j.price),'em'):
       (!j?select('repeat','repeat',{0:freq(0),7:freq(7),14:freq(14),28:freq(28)},0)+'<div id="recurrence" hidden>'+input('count','count',8,'number','disabled min="2" max="52" step="1" required')+hint(tr('De 2 a 52 visitas. Cada una se factura por separado.','2–52 visits. Each is billed separately.'))+'</div>':'')+
       num(tr('Precio al cliente por visita ($)','Customer price per visit ($)'),'price',j?amount(j.price):'',0.01)+`<details open><summary>${t('planned')} · ${t('internal')}</summary>
@@ -1729,7 +1781,7 @@ function panel(db,request,date,undo,prefs){
   }
 }
 
-return {orderPanel,planCheck,planUpdate,jcUpdate,jcPlanPreview,jcFill,jcBudget,get customerField(){return customerField},get line(){return line},get readLines(){return readLines},invoiceChoices,paymentPreview,paymentSummary,pricing,priceLines,get calculator(){return calculator},get liveQuote(){return liveQuote},get panel(){return panel}}})();
+return {orderPanel,selectedCustomer,planCheck,planUpdate,jcUpdate,jcPlanPreview,jcFill,jcBudget,get customerField(){return customerField},get line(){return line},get readLines(){return readLines},invoiceChoices,paymentPreview,paymentSummary,pricing,priceLines,get calculator(){return calculator},get liveQuote(){return liveQuote},get panel(){return panel}}})();
 /* Job-specific, local mockups. The list reads only thumbnails.
    Full previews are stored separately and retrieved one at a time. */
 function gallery(job){return mods.images.markup(job)}
@@ -2158,6 +2210,31 @@ dialog.addEventListener('close',clearDrag);
 app.addEventListener('change',e=>{if(e.target.id==='sort'){s.sort=e.target.value;renderPage()}});
 let activeInput=null,suggestions=[],highlight=-1;
 function hideSuggest(){dialog.querySelector('.suggestions')?.remove();activeInput?.removeAttribute('aria-expanded');activeInput=null;highlight=-1}
+const useCustomerLabel=()=>tr('Usar este cliente','Use this customer');
+function scheduleCustomerMode(form,creating,contact){
+ const f=form.elements,box=$('#inlineFields'),existing=$('#existingContact');
+ const change=creating===box.hidden;
+ if(!change&&!contact)return;
+ hideSuggest();
+ if(creating&&!f.inlineName.value&&!mods.forms.selectedCustomer(db,form))f.inlineName.value=f.findClient.value;
+ box.hidden=!creating;existing.hidden=creating;
+ f.findClient.disabled=f.client.disabled=creating;
+ box.querySelectorAll('input').forEach(x=>x.disabled=!creating);
+ form.querySelectorAll('.customer-tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.act===(creating?'inline':'inline:existing'))));
+ if(contact){f.findClient.value=contact.name;f.client.value=contact.id}
+ form.querySelectorAll('.schedule-contact [aria-invalid]').forEach(x=>x.removeAttribute('aria-invalid'));
+ $('#error').textContent='';
+ if(contact)dirty=true;
+ update();
+ if(creating)f.inlineName.focus();
+ else if(contact||mods.forms.selectedCustomer(db,form))f.title.focus();
+ else f.findClient.focus()
+}
+function showSelectedCustomer(form){
+ const contact=mods.forms.selectedCustomer(db,form),selection=$('#selection');
+ const label=contact?[contact.id,contact.address||contact.phone].filter(Boolean).join(' · '):'';
+ if(selection.textContent!==label)selection.innerHTML=label?icon('Check',16)+'<span>'+esc(label)+'</span>':''
+}
 function suggest(el){
  hideSuggest();
  const k=el.name,query=norm(el.value);
@@ -2174,11 +2251,19 @@ function suggest(el){
  }).sort((a,b)=>Number(norm(b.val).startsWith(query))-Number(norm(a.val).startsWith(query))||(k==='item'?Number(b.kind===el.closest('fieldset').querySelector('select').value)-Number(a.kind===el.closest('fieldset').querySelector('select').value):0)||(query?a.val.localeCompare(b.val):0)).slice(0,10);
  if(!suggestions.length&&k!=='findClient')return;
  activeInput=el;el.setAttribute('aria-expanded','true');
- const target=el.closest('label');target.insertAdjacentHTML('afterend',`<div class="suggestions">${suggestions.map((x,i)=>`<button type="button" data-pick="${i}"><strong>${esc(x.val)}</strong>${x.info?`<small>${people&&k!=='findClient'?tr('Ver ficha','View record')+' · ':''}${esc(x.info)}</small>`:''}</button>`).join('')||'<small>'+t('noMatches')+'</small>'}</div>`)
+ const inSchedule=!!el.closest('.schedule-contact');
+ const useMatch=inSchedule&&k==='inlineName';
+ const target=el.closest('label');
+ target.insertAdjacentHTML('afterend',`<div class="suggestions">${suggestions.map((x,i)=>{
+   const prefix=people&&k!=='findClient'&&!useMatch?tr('Ver ficha','View record')+' · ':'';
+   const info=inSchedule&&x.id&&x.info!==x.id?x.id+' · '+x.info:x.info;
+   return `<button type="button" data-pick="${i}"><strong>${esc(x.val)}</strong>${info?`<small>${prefix}${esc(info)}</small>`:''}${useMatch?`<span class="use-match">${useCustomerLabel()}</span>`:''}</button>`
+ }).join('')||'<small>'+t('noMatches')+'</small>'}</div>`)
 }
 function pick(i){
  const el=activeInput,x=suggestions[i];if(!x||!el)return;
  hideSuggest();
+ if(x.id&&el.closest('.schedule-contact'))return scheduleCustomerMode(el.form,false,M.by(db,'clients',x.id));
  if(x.id&&el.name!=='findClient')return guard(()=>{dirty=false;action('show:clients:'+x.id)});
  el.value=x.val;if(el.name==='item')quoteMatch(el,x);
  if(el.name==='findClient'){
@@ -2283,6 +2368,7 @@ function go(page,filter=''){
 function update(){
  const form=$('#form'),preview=$('#preview'),[act,id]=here().split(':');
  if(!form)return;
+ if(form.querySelector('.schedule-contact'))showSelectedCustomer(form);
  if(form.elements.repeat){
  const on=+form.elements.repeat.value!==0;
  $('#recurrence').hidden=!on;form.elements.count.disabled=!on
@@ -2473,16 +2559,41 @@ function submit(form,estimateStep=0){
  const keep=(k,x)=>x&&loc(x[k])===f[k]?x[k]:f[k]?.trim();
  function duplicate(c){
  const num=s=>(s||'').replace(/\D/g,'');
- const found=d.clients.find(p=>p.id!==c.id&&((norm(c.name)===norm(p.name)&&(!norm(c.address)||!norm(p.address)||norm(c.address)===norm(p.address)))||(num(c.phone).length>=7&&num(c.phone)===num(p.phone))||(norm(c.email)&&norm(c.email)===norm(p.email))));
- if(found){warn(tr('Ya existe un contacto con estos datos. Revisa','Existing contact matches these details. Review')+' '+found.name+' · '+found.id);return true}
+ const matches=[];
+ for(const p of d.clients){
+   if(p.id===c.id)continue;
+   const reasons=[];
+   if(norm(c.name)===norm(p.name)&&(!norm(c.address)||!norm(p.address)||norm(c.address)===norm(p.address)))reasons.push(t('name'));
+   if(num(c.phone).length>=7&&num(c.phone)===num(p.phone))reasons.push(t('phone'));
+   if(norm(c.email)&&norm(c.email)===norm(p.email))reasons.push(t('email'));
+   if(reasons.length)matches.push({p,reasons})
+ }
+ if(!matches.length)return false;
+ if(form.querySelector('.schedule-contact')){
+   hideSuggest();
+   const alert=$('#error');
+   alert.innerHTML='<strong>'+tr('Revisa los contactos existentes','Check existing contacts')+'</strong><br>'+
+     tr('Elige un contacto o corrige los datos del nuevo cliente.','Choose a contact or correct the new customer details.')+
+     matches.map(({p,reasons})=>`<div class="contact-match">
+       <small class="reason">${tr('Coincide','Match')} · ${reasons.join(' + ')}</small>
+       <strong>${esc(p.name)} · ${esc(p.id)}</strong>
+       <small>${esc([p.address,p.phone].filter(Boolean).join(' · '))}</small>
+       <button type="button" class="btn" data-act="useCustomer:${esc(p.id)}" aria-label="${useCustomerLabel()} · ${esc(p.name)} · ${esc(p.id)}">${icon('UsersRound',17)}${useCustomerLabel()}</button>
+     </div>`).join('');
+   alert.tabIndex=-1;alert.focus({preventScroll:true});alert.scrollIntoView({block:'start'})
+ }else{
+   const found=matches[0].p;
+   warn(tr('Ya existe un contacto con estos datos. Revisa','Existing contact matches these details. Review')+' '+found.name+' · '+found.id)
+ }
+ return true
  }
  if('inlineName' in f){
  const c={id:M.next(d,'clients'),name:f.inlineName.trim(),address:f.inlineAddress.trim(),phone:f.inlinePhone.trim(),email:'',notes:'',status:'lead',follow:''};
  if(duplicate(c))return;
  d.clients.push(c);f.client=c.id
- }else if('findClient' in f&&!M.by(d,'clients',f.client)){
- const exact=d.clients.filter(c=>norm(c.name)===norm(f.findClient));
- if(exact.length===1){form.elements.client.value=f.client=exact[0].id}
+ }else if('findClient' in f){
+ const selected=mods.forms.selectedCustomer(db,form);
+ if(selected){form.elements.client.value=f.client=selected.id}
  else return warn(tr('Selecciona un cliente o usa Nuevo cliente.','Select a customer from the list or use New customer.'))
  }
  const timing={date:f.date,time:f.time,minutes:Number(f.minutes)||null,crew:f.crew?.trim()||''};
@@ -2612,8 +2723,10 @@ function action(cmd){
       const url=URL.createObjectURL(new Blob([mods.pdf.pdf(db,id,ref)],{type:'application/pdf'}));
       const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';link.click();setTimeout(()=>URL.revokeObjectURL(url),120000);return
     }
+    case 'useCustomer':return scheduleCustomerMode($('#form'),false,M.by(db,'clients',id));
     case 'inline':{
       const form=$('#form'),box=$('#inlineFields'),el=form.elements.findClient;
+      if(form.querySelector('.schedule-contact'))return scheduleCustomerMode(form,id!=='existing');
       box.hidden=!box.hidden;el.disabled=!box.hidden;
       box.querySelectorAll('input').forEach(x=>x.disabled=box.hidden);
       form.querySelector('[data-act=inline]').textContent=t(box.hidden?'newClient':'choose');
