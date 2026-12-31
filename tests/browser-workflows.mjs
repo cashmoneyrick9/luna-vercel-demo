@@ -264,7 +264,7 @@ for (const [lang,width,height] of [['en',1280,820],['es',320,640]]) {
     await a.$('main [data-act="go:calendar"]').waitFor({state:'hidden'});
     if(width>900)await a.act('collapse');
     await b.page.reload();
-    assert.deepEqual(await b.page.evaluate(()=>JSON.parse(localStorage.getItem('luna.layout.2')).hidden),['agenda']);
+    assert.deepEqual(await b.page.evaluate(()=>JSON.parse(localStorage.getItem('luna.layout.2')).hidden),['agenda','routeCard','billingCard']);
     if(width>900)assert.ok(await b.$('body.slim').count()>0);
     await b.fits();
   });

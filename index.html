@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="color-scheme" content="only light"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#124d38"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><style>
+<html lang="es"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#124d38"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><style>
 
 :root,#app,dialog{--ink:#172e29;--muted:#536861;--line:#e0e7e3;--paper:#f4f7f5;--brand:#075b46;--dark:#103d33;--soft:#e6f3ed}
 :root{--side:228px;--gap:20px;--pad:22px;--color:var(--brand);--wash:var(--soft);--mark:#26936f;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
@@ -12,7 +12,7 @@ body,#app{min-height:100vh;min-height:100dvh}
 dialog,#dialog,#confirm,#dialog form,#dialog .body,#confirm .pad{background:#fff;color:var(--ink)}
 input,select,textarea,option{color:var(--ink);background-color:#fff}
 input::placeholder,textarea::placeholder{color:var(--muted);opacity:1}
-*{box-sizing:border-box;min-width:0}body,h1,h2,h3,p,fieldset{margin:0}body:has(dialog[open]){overflow:hidden}body.slim{--side:80px}svg{flex:none;vertical-align:middle}button,input,textarea,select{font:inherit}button{color:inherit}button,summary,select{cursor:pointer}button,a.btn{border:none;background:transparent;padding:0;font-weight:550;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;touch-action:manipulation}button:disabled{opacity:.38;cursor:default}a{color:var(--brand);text-decoration:none}button,input,select,textarea,summary,a{outline-offset:2px;-webkit-tap-highlight-color:transparent}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #107959}.moneycard :focus-visible{outline-color:#98e6b9}button:active:not(:disabled){filter:brightness(.94)}[hidden]{display:none!important}
+*{box-sizing:border-box;min-width:0}body,h1,h2,h3,p,fieldset{margin:0}body:has(dialog[open]){overflow:hidden}body.slim{--side:80px}svg{flex:none;vertical-align:middle}button,input,textarea,select{font:inherit}button{color:inherit}button,summary,select{cursor:pointer}button,a.btn{border:none;background:transparent;padding:0;font-weight:550;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;touch-action:manipulation}button:disabled{opacity:.38;cursor:default}a{color:var(--brand);text-decoration:none}button,input,select,textarea,summary,a{outline-offset:2px;-webkit-tap-highlight-color:transparent}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--focus,#107959)}.moneycard :focus-visible{outline-color:#98e6b9}button:active:not(:disabled){filter:brightness(.94)}[hidden]{display:none!important}
 h1,h2,h3,strong,b{font-weight:650}h1{font-size:clamp(28px,2.6vw,36px);line-height:1.13;letter-spacing:-.044em}h2{font-size:18px;line-height:1.28;letter-spacing:-.024em}h3{font-size:16px;letter-spacing:-.015em}small,.hint,.pagehead p{font-size:13px;line-height:1.42;color:var(--muted);font-weight:450}small,.grow strong,.end b{display:block}.grow{flex:1;text-align:left}.grow small,.end small{margin-top:3px}.end{display:grid;justify-items:end;gap:4px;text-align:right}.spread,.flex,.actions,.grid,.stats,.kv,.pagehead,.boxhead,.dialoghead,.titleline,.boxfoot,.foot,.tools,.legend{display:flex;align-items:center;gap:12px}.spread,.pagehead,.boxhead,.dialoghead,.titleline,.boxfoot,.kv{justify-content:space-between}
 .actions{flex-wrap:wrap;gap:8px}.grid,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.pad{padding:var(--pad)}.btn,a.btn{border:1px solid #d6e1dc;background:white;border-radius:10px;padding:10px 14px;min-height:43px;color:var(--ink);font-size:14px;font-weight:600;line-height:1.25}.btn svg{width:18px;height:18px}.btn.primary{background:var(--brand);border-color:var(--brand);color:white;box-shadow:0 2px 3px #1533280c}.btn.link,.btn.plain{background:transparent;border:0;color:var(--brand);padding:6px 4px;min-height:39px;font-size:13px}.ib{width:42px;height:42px;border-radius:10px;flex:none;color:var(--muted)}.demo{border:0;background:#edf2ef;color:#526b62;min-height:29px;border-radius:99px;padding:5px 10px;font-size:12px;gap:5px}.demo svg{width:15px;height:15px}
 aside,header{background:white;position:fixed;top:0;z-index:3}aside{inset:0 auto 0 0;width:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:0 15px;overflow:auto}header{height:68px;left:var(--side);right:0;border-bottom:1px solid var(--line);padding:0 clamp(20px,3vw,54px);display:flex;justify-content:space-between;align-items:center}.brand{display:flex;align-items:center;gap:9px;font:700 27px/1.02 Georgia,serif;letter-spacing:.048em;color:var(--dark)}.brand small{font:600 8px/1.3 Arial,sans-serif;letter-spacing:.245em;color:inherit;margin-top:3px}.brand svg{color:#137155}aside .brand{padding-left:10px;min-height:87px}nav{display:flex;gap:5px}aside nav{flex-direction:column}aside nav button,aside .bottom .btn{border-radius:10px;justify-content:flex-start;padding:0 14px;min-height:47px;gap:13px;font-size:15px;color:#465951;font-weight:500}nav button[aria-current]{background:#e2f2ea;color:#07533e;font-weight:650}aside nav button[aria-current]:after{content:'';margin-left:auto;background:var(--brand);border-radius:50%;width:6px;height:6px}.bottom{margin-top:auto;display:flex;flex-direction:column;padding:20px 0 16px;gap:6px}.bottom .ib{width:auto;border:1px solid var(--line);align-self:flex-end}.bottom .ib:before{content:attr(title);padding-left:9px;font-size:12px}.bottom .ib{padding-right:6px;height:36px}.person{display:flex;align-items:center;gap:11px;padding:18px 8px 0;border-top:1px solid var(--line);font-weight:600}.person b,.avatar{border-radius:50%;display:grid;place-items:center;height:38px;width:38px;font-size:13px;flex:none}.person b{background:var(--dark);color:white}.person small{font-size:12px}.right,.crumb{display:flex;align-items:center;gap:16px}.crumb{gap:9px;font-size:14px;color:var(--muted);font-weight:550}.right .primary{padding-inline:19px}.mobile,.mobilebrand,header>.ib,.right>.ib{display:none}
@@ -697,6 +697,367 @@ dialog.mockups-view[open]{display:block}
 .stats.wide-amounts .pair{flex:1 0 auto;max-width:100%}
 .recipient-review{display:grid;gap:8px;overflow-wrap:anywhere;font-size:14px}
 .recipient-review .btn{justify-self:start}
+/* Luna • workspace */
+:root {--surface:#fff;--lift:#eff6f3;--accent:#086047;--on:#fff;--quiet:#e5f2e9;--focus:#2163a6;--danger:#a32b26}
+:root, #app,dialog {--paper:#f3f6f3;--ink:#132f2a;--muted:#51665f;--brand:#075c46}
+#app>main{padding-top:clamp(16px,2vw,30px)}
+#app .pagehead{gap:4px 10px}
+#app .pagehead h1{letter-spacing:-.04em}
+#app .purpose span{font-weight:650;margin-right:6px}
+#app .box:not(.moneycard),.nav-option,.quick-grid .btn{box-shadow:0 2px 5px #12372c06,0 8px 22px #12372c03}
+#app .box{border-radius:18px}
+#app aside{background:#0e342c;color:#f2fff9;border:0}
+#app aside :is(button,.brand,.person,small,.ib:before){color:#e0f3ec}
+#app aside nav button[aria-current],#app aside button:hover{background:#245849;color:white}
+#app aside .brand{padding-block:24px}
+#app aside .bottom{border-color:#ffffff29}
+#app aside .bottom .btn{background:transparent;border-color:#ffffff30}
+#app aside .person b{background:#175644;color:#d8f2bb}
+#app aside nav button[aria-current]:after{background:#bef39a}
+.side-tools{display:grid;padding-block:10px;margin:12px 0;border-block:1px solid #ffffff25}
+.side-tools .btn{background:none;justify-content:start;border:0;padding:10px}
+.slim .side-tools .btn{font-size:0;justify-content:center;gap:0}
+.side-tools .btn svg{width:21px;height:21px}
+.home-tools,.edit-tools,.grips,.nav-option,.option-set>div,.run{display:flex;align-items:center;gap:6px}
+.home-tools{grid-column:2;grid-row:1/3;align-self:center}
+.home-tools .ib{border:1px solid var(--line);background:var(--surface);border-radius:12px;min-width:40px}
+.home-grid{grid-template-columns:1.15fr 1fr}
+.home-grid article{display:grid;align-self:stretch;align-content:start}
+.home-grid article .box{overflow:hidden}
+.home-grid article .boxhead{min-height:57px}
+.home-grid .event{min-height:67px;padding-block:12px}
+.home-grid .task{padding-block:14px}
+.day-lead{background:var(--quiet);padding:15px var(--pad);display:grid;gap:6px}
+.day-lead .spread{font-size:13px;color:var(--brand);gap:8px;flex-wrap:wrap}
+.day-lead>.spread:first-child{text-transform:uppercase;letter-spacing:.065em;font-weight:700;font-size:11px}
+.day-lead>button{justify-content:start;font-size:clamp(18px,1.5vw,24px);line-height:1.2;text-align:left;letter-spacing:-.025em;min-height:38px}
+.day-lead .btn{background:var(--surface);border:0;padding:6px 12px;min-height:38px;color:var(--brand)}
+.run{gap:4px;margin-top:7px}
+.run i{height:5px;flex:1;background:#698578;border-radius:8px}
+.run i.done{background:#06372b}
+html[data-theme=dark] .run i{background:#739789}
+html[data-theme=dark] .run i.done{background:white}
+html:not([data-theme=dark]) :is(#app,#dialog) :is(input,select,textarea,.search):not([aria-invalid=true]):not(:focus){border-color:#698578}
+html[data-theme=dark] :is(#app,#dialog) :is(.search,input,select,textarea):not([aria-invalid=true]):not(:focus){border-color:#84a99d}
+html[data-theme=dark] #dialog :is(.dc-options button,.lay-tile,.qe-list button):focus-visible{outline-color:var(--focus)}
+#app .home-metrics button{display:grid;justify-items:start;gap:4px;text-align:left;color:white;padding-block:6px}
+.home-metrics button:hover{text-decoration:underline}
+.edit-tools{flex-wrap:wrap;padding:12px;border-radius:16px;background:var(--lift)}
+.edit-tools small{flex:1 0 145px}
+.editing [data-home-card]{border:2px dashed var(--brand);border-radius:20px;padding:4px}
+.editing [data-home-card] [inert]{opacity:.72}
+.grips{padding:3px 5px 8px}
+.grips button{min-height:44px;min-width:42px}
+[data-grip]{touch-action:none;user-select:none;cursor:grab;font-size:20px;margin-right:auto;color:var(--brand)}
+.grips .ib svg{transform:rotate(90deg)}
+.lifting{opacity:.6}.editing .drop-here{outline:4px solid var(--brand);background:var(--quiet)}
+.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 18px}
+.quick-grid>.btn{min-height:68px;justify-content:start;text-align:left;padding:12px;gap:10px}
+.quick-grid>.btn svg{width:33px;height:33px;padding:6px;background:var(--quiet);color:var(--brand);border-radius:10px}
+.quick-grid>.btn:last-child:nth-child(odd){grid-column:1/-1;background:var(--quiet);color:var(--brand)}
+.nav-list h3{font-size:12px;text-transform:uppercase;letter-spacing:.075em;color:var(--muted);margin:16px 0 6px}
+.nav-option{border-block-end:1px solid var(--line)}
+.nav-option button{min-height:44px;color:var(--brand);min-width:46px}
+.nav-option button:first-child{color:var(--ink);flex:1;justify-content:start;gap:12px;padding-inline:10px}
+.nav-option [aria-current],.nav-option button:hover,.quick-grid>.btn:hover{background:var(--quiet);border-radius:10px}
+.option-set{margin-bottom:18px}
+.option-set>div{background:var(--paper);padding:4px;border-radius:12px;margin-top:8px}
+.option-set button{flex:1;padding:10px 3px;border-radius:9px;min-height:42px}
+.option-set [aria-pressed=true]{color:white;background:var(--accent)}
+#dialog[open]{box-shadow:0 16px 80px #09271f36}
+#dialog .dialoghead{min-height:58px;background:var(--surface)}
+#dialog .dialoghead .ib{background:var(--paper);border-radius:50%}
+#dialog .foot{background:var(--surface)}
+#dialog .body>.actions .btn{flex:auto}
+#dialog .body :is(.row,.event):hover{background:var(--lift)}
+#dialog .body:has(.nav-list){padding-top:8px}
+#dialog[data-panel="find"] .search{position:sticky;top:0;z-index:1;background:var(--surface)}
+#findResults{min-height:140px}
+#findResults h3{margin-block:15px 6px;color:var(--muted)}
+@media(max-width:760px),(min-width:901px) and (max-width:1019px){.home-grid{grid-template-columns:1fr}}
+@media(max-width:600px){
+ #app .pagehead .purpose{grid-column:1/-1;grid-row:2;font-size:13px;margin-top:4px}
+ #app .home-tools{grid-row:1}
+ #app .home-tools .btn{padding-inline:9px;min-height:41px}
+ #dialog[open]{border-radius:22px 22px 0 0;width:100%;max-width:100%;margin:auto auto 0;max-height:95dvh}
+ #dialog:is([data-panel="calc"],[data-panel="editEst"],[data-panel="newEst"],[data-panel="finish"],[data-panel="newVisit"],[data-panel="newJob"])[open]{height:100dvh;max-height:100dvh;border-radius:0}
+ #dialog .body{padding-inline:15px}
+ #dialog .foot{padding-bottom:max(12px,env(safe-area-inset-bottom))}
+ .quick-grid>.btn{display:grid;justify-items:start;align-content:start;padding:10px;font-size:14px}
+ .quick-grid>.btn:last-child:nth-child(odd){display:flex;align-items:center;min-height:50px}
+ #app .mobile{grid-template-columns:repeat(2,minmax(0,1fr)) 49px repeat(2,minmax(0,1fr))}
+ #app .mobile button span{overflow-wrap:anywhere;white-space:normal;line-height:1.1}
+}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+aside :focus-visible,.moneycard :focus-visible{outline-color:#f4cf6b}
+@media(prefers-reduced-motion:no-preference){
+ .quick-grid button,.box .event,.box .row,nav button{transition:background-color .13s}
+ #dialog[open]{animation:come-in .14s ease-out}
+ @keyframes come-in{from{opacity:.6;transform:translateY(6px)}}
+}
+/* Dark palette applies to the application and its separate modal roots. */
+html[data-theme=dark],html[data-theme=dark] :is(body,#app,dialog){
+ color-scheme:dark;--paper:#101c1b;--surface:#192b29;--ink:#f1faf6;--brand:#86e9c6;--muted:#b6cbc5;--line:#38534d;
+ --dark:#d9fff5;--soft:#22463e;--quiet:#22463e;--lift:#253e39;--accent:#11634d;--danger:#ffaaa5;--focus:#9acafa;--mark:#75d8b1
+}
+html[data-theme=dark] :is(header,.box,.foot,.btn,.finder,.dialoghead,#confirm .pad,#dialog,#dialog form,#dialog .body,dialog,.mobile,.lay-footer,.fin-use,.issued,.sheet,.search,select,option,textarea,input,.suggestions,.suggestions button,.mockups,.lay-tile,fieldset,.directory-controls,.nav-option,.jc-entry,.calendar-jump,.qe-steps,.qe-steps button,.qe-line,.line,.jc-context,.series,.fin-calc,.fin-params,.fin-break,.fin-compare,.fin-activity .box,.fin-receipts,.fin-earnings,.field-contact,.daycheck,.dc-row,.daycheck button,.jc-next,.profile-billing,.calendar-jump input,.date,.jc-plan,.search input,#preview .pad,.filter,.fin-period,.expense-note,summary,.lay-help,.lay-actions button,.lay-bar,.lay-menu,details,.payment-log,.je-entry,form label,input[type=date]){
+ background-color:var(--surface);color:var(--ink);border-color:var(--line)
+}
+html[data-theme=dark] :is(.boxhead,button,.event,.row,.task,.kv,.contact,.foot,.dialoghead,.lay-footer,.person,td,th,fieldset,.jc-entry,.boxfoot,.fin-use,.ledger-results){border-color:var(--line)}
+html[data-theme=dark] :is(.tinted,.seg,.filters,.search,.qc,.avatar,.fin-notice,.sheet-status,.fin-amount,.fin-balances,.fin-balance,.jc-price,.dc-top,.dc-choice,.jc-totals,.jc-summary,.issued,.qe-notice,.qe-total,.lay-choice,.lay-board,.lay-tools,.tile,.hintbar,.qe-source,.follow,.jc-notes,.expense-note,.payment-preview,.jc-comparison,th,.jc-table,.jc-actual,.plan,.lay-add,.contact,.qe-check,.fin-presets button,.qe-template,.month button,.page-total,.ledger-results,.fin-card,.dc-options button,.dc-help,.fin-strip,.qe-private,.money-box,.dc-options,.lay-choice button,.qe-past){background-color:var(--lift);color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] :is(.box,.row,.dialoghead,.btn,.body,.pagehead,.fin-use,.sheet,.daycheck,.cal,.lay-tile) :is(h2,h3,.grow strong,.time,.end,.datewide,td,th,summary,.spread strong,.kv strong,.kv span,.pair b,b.amount,.grouphead,legend,.name,.lay-txt b,.layout-name,.fin-amount b,.jc-price b,.jc-diff,.dc-top strong,.contact,.amounts){color:var(--ink)}
+html[data-theme=dark] :is(.follow,.hint,small,.grow small,.muted,.legend,.purpose,.empty,.qe-steps button,.dc-help,.dc-row span,.jc-context small,.search svg){color:var(--muted)}
+html[data-theme=dark] :is(.btn.link,.link,.day-lead span,#calc-status,.em strong,.em b,.jc-good,#fin-target b,.fin-presets button,.nav-option button:last-child,.fin-amount b,.dc-choice strong,.dc-options button,.jc-profit){color:var(--brand)}
+html[data-theme=dark] :is(.btn,.ib,.row,.task,.event,.contact,.suggestions button,summary,.lay-tile):hover{background-color:var(--soft);color:var(--ink)}
+html[data-theme=dark] :is(.btn.primary,.btn.active,.btn[aria-pressed=true],.option-set button[aria-pressed=true],.lay-choice button[aria-pressed=true],.month button.active,.fin-presets button[aria-pressed=true],.mobile [data-act=quick],.moneycard,.daycheck [aria-pressed=true],.qe-steps button[aria-current],.lay-plus){background:#12634e;color:#fff;border-color:#45947a}
+html[data-theme=dark] :is(.moneycard,.moneycard .boxhead,.moneycard .pad,.moneycard .pair,.moneycard .btn,.moneycard .kv){background:#114b3e;color:white}
+html[data-theme=dark] .moneycard :is(.link,small){color:#d1efe4}
+html[data-theme=dark] .meter{background:#375550}
+html[data-theme=dark] .meter i{background:#8de6c1}
+html[data-theme=dark] .meter i.amber{background:#ffc272}
+html[data-theme=dark] .meter i.red{background:#ff9999}
+html[data-theme=dark] :is(.pill,.tile,.taskcount,.avatar,.badge,.invoice-status .pill){background:#265244;color:#aaffd9}
+html[data-theme=dark] :is(.pill.blue,.pill.appointment,.pill.scheduled,.tile.blue){background:#193e5a;color:#a7dcff}
+html[data-theme=dark] :is(.pill.purple,.tile.purple,.tile.lilac){background:#46345a;color:#e2caff}
+html[data-theme=dark] :is(.pill.amber,.pill.pending,.pill.unbilled,.pill.partial,.warning,.tile.amber,.dc-alert,.invoice-status .partial){background:#50391b;color:#ffdf9b}
+html[data-theme=dark] :is(.pill.red,.pill.rejected,.pill.overdue,.invoice-status .overdue,.tile.red,.dc-error,.error){background:#5c2e31;color:#ffd0cd}
+html[data-theme=dark] :is(.field-issue,.loss,.jc-bad,#error,[role=alert]:not(.warning)){color:#ffb4b4}
+html[data-theme=dark] :is(input,select,textarea){border-color:#78968e}
+html[data-theme=dark] :is(.mobile,header,aside) button[aria-current]{background:var(--soft);color:var(--brand)}
+html[data-theme=dark] aside .btn{background:transparent}
+html[data-theme=dark] :is(.brand,.finder,.demo,.language-switch,.mobile button,.menu-trigger){color:var(--ink);background:transparent}
+html[data-theme=dark] kbd{color:var(--ink);background:var(--lift)}
+
+@media(min-width:761px) and (max-width:900px),(min-width:1020px){
+ .home-grid.packed{grid-auto-rows:1px;row-gap:0;align-items:start}
+ .home-grid article{align-self:start}
+}
+#app aside .brand svg{color:#aee99a}
+#app .side-tools .btn{position:relative}
+#app .mobile button{min-width:0}
+html[data-theme=dark] #app .purpose span,html[data-theme=dark] .brand svg{color:var(--brand)}
+html[data-theme=dark] :is(.boxfoot,.body .row,.grouphead,.fin-activity .hint,.customer-tabs,#fin-list,.customer-tabs button,.qe-steps b,.fin-invoice,.fin-invoice button,.fin-pick,.fin-choice){background:var(--lift);color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] :is(.customer-tabs button[aria-pressed=true],.qe-steps button[aria-current] b){background:#12634e;color:white}
+
+/* Day, week and month share a selected date and a full agenda. */
+#app .date-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding:0 14px 16px;gap:6px}
+#app .date-strip button{background:var(--paper);display:flex;flex-direction:column;align-items:start;justify-content:start;padding:10px;gap:6px;min-height:84px;line-height:1.3;position:relative;border:1px solid transparent;border-radius:12px;color:var(--ink);font-size:14px;overflow-wrap:anywhere;text-align:left}
+#app .date-strip .cal-count{display:block;font-size:13px;font-weight:550}
+#app .date-strip small{margin-top:auto;font-size:12px}
+#app .date-strip button.now{border-color:var(--brand)}
+#app .date-strip button.outside{background:var(--surface);color:var(--muted)}
+#app .date-strip button:hover{box-shadow:inset 0 0 0 2px var(--brand)}
+#app .date-strip button[aria-pressed=true]{background:var(--accent);color:white}
+#app .date-strip button[aria-pressed=true] small{color:white}
+#app .date-strip b{font-size:16px}
+#app .date-strip button strong{background:#ffdfb1;color:#713500;border-radius:6px;font-size:12px;padding:1px 4px}
+#app .date-strip.month>b{text-align:center;font-size:13px;color:var(--muted)}
+#app .date-strip.month button{min-height:64px;display:grid;grid-template-columns:1fr auto;align-content:start;gap:2px;padding:6px}
+#app .date-strip.month small{grid-column:1/-1}
+#app .date-strip.month .cal-count:not(:empty){border-radius:7px;background:var(--quiet);color:var(--brand);min-width:22px;text-align:center;padding:3px}
+#app .date-strip.month strong{position:absolute;bottom:3px;right:2px}
+#app .date-strip.month strong span{display:none}
+.agenda-add,.agenda-actions,.durations{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:10px var(--pad)}
+.agenda-add{background:var(--paper)}
+.agenda-add .btn{flex:auto;padding:8px}
+.agenda-row{border-bottom:1px solid var(--line)}
+.agenda-row .event{border:0;padding-bottom:8px;min-height:60px}
+.agenda-actions{padding-block:0 8px;justify-content:flex-end;font-size:13px;color:var(--muted)}
+.agenda-actions .btn{min-height:38px;padding:6px}
+.agenda-actions:empty{display:none}
+.cal-gap{padding:8px;text-align:center;background:var(--quiet);color:var(--brand);font-size:13px}
+.durations{padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.durations .btn{font-size:13px;padding:6px}
+[data-history]:empty,[data-parts]:empty,#compare:empty{display:none}
+@media(max-width:1150px){
+ #app .date-strip.week{grid-template-columns:1fr;gap:3px}
+ #app .date-strip.week button{display:grid;grid-template-columns:95px 1fr auto;align-items:center;min-height:43px;gap:6px;padding:7px 10px}
+ #app .date-strip.week small{margin:0}
+ #app .date-strip.week strong{grid-column:2}
+}
+@media(max-width:620px){
+ #app .date-strip{padding:0 7px 10px;gap:3px}
+ #app .date-strip.week button{grid-template-columns:67px 1fr;padding:6px 8px}
+ #app .date-strip.week small{grid-column:2}
+ #app .date-strip.week small:empty{display:none}
+ #app .date-strip.month button{display:flex;height:auto;min-height:52px;align-items:center;justify-content:start;gap:3px;padding:3px 0}
+ #app .date-strip.month button small{display:none}
+ #app .date-strip.month button strong{right:0;top:0;bottom:auto;padding:1px 3px}
+ #app .date-strip.month .cal-count:not(:empty){padding:0 3px}
+ #app .date-strip b{font-size:14px}
+ .agenda-add .btn,.agenda-actions .btn{font-size:12px;gap:5px}
+ .agenda-add{padding-inline:8px}
+}
+.price-head{margin:0 0 14px;gap:8px}
+.price-head .btn{min-height:36px}
+#dialog[data-panel=calc]{width:min(930px,96vw)}
+#dialog[data-panel=calc] .fin-params{gap:12px}
+.price-hours.grid{grid-template-columns:.8fr 1fr 1.2fr;gap:6px}
+.fin-params>.spread select{width:auto;min-height:38px;max-width:55%;font-size:14px}
+.fin-params h3 svg{color:var(--brand)}
+.fin-params .link{justify-self:start;padding:4px;min-height:36px}
+.price-results,.material-part,.project-context[open]{display:grid;gap:12px;align-content:start}
+.price-results #preview{display:grid;gap:10px}
+.material-part{padding:12px;border-radius:12px;background:var(--paper);margin-bottom:9px}
+.material-part .spread label{flex:1}
+.material-part .spread{align-items:end;gap:6px}
+.fin-quote .price-pair,.fin-quote>div.price-pair:last-child{display:grid;grid-template-columns:1fr 1fr;margin-top:12px;gap:10px}
+.split-pay{background:#a3e895;height:12px;border-radius:7px;overflow:hidden}
+.split-pay i{display:block;background:#78bbd8;height:100%}
+.price-pair:first-of-type{color:white}
+.split-pay+.price-pair small:before{content:'';display:inline-block;width:10px;height:10px;border-radius:4px;background:#78bbd8;margin-right:6px}
+.split-pay+.price-pair>div+div small:before{background:#a3e895}
+#dialog .fin-calc details:not([open]){display:block}
+#fin-target span{display:block;font-size:12px}
+.public-choice{margin-block:12px}
+@media(min-width:850px){.price-results{position:sticky;top:0}}
+@media(max-width:600px){#dialog[data-panel=calc]{width:100%}.fin-params .grid{gap:7px}.fin-use{padding-block:8px}.fin-params .price-hours input{padding-inline:7px}}
+
+
+/* Linked records and actionable summaries */
+.journey{display:flex;gap:6px;flex-wrap:wrap}
+.journey>*{flex:1 1 115px;display:grid;position:relative;background:var(--paper);align-content:center;border:1px solid var(--line);text-align:left;padding:10px;border-radius:12px;gap:3px}
+.journey button{color:var(--brand);justify-content:stretch}
+.journey button svg{position:absolute;bottom:6px;right:4px}
+.journey strong{padding-right:11px;font-size:14px}
+.journey small{font-size:12px;line-height:1.25}
+.journey [aria-current]{background:var(--quiet);border-color:var(--brand)}
+.journey button:hover{border-color:var(--brand)}
+#dialog .nudge .row,.nudge .row{background:var(--quiet);border:0}
+.pay-progress{display:block;margin:6px 0 3px;width:min(160px,100%);height:5px;background:var(--line);border-radius:8px;overflow:hidden}
+.pay-progress i{background:var(--brand);display:block;height:100%}
+.summary-actions{padding:0 var(--pad);display:flex;flex-wrap:wrap;gap:10px}
+.summary-actions .btn.link{color:white}
+#dialog .doc-head{background:#105343;border-radius:12px;color:white;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#dialog .doc-head small{color:#ebfff5}
+#dialog .doc-head b{font-size:23px;display:block;line-height:1.3}
+#dialog .sheet{padding:var(--pad);border:1px solid var(--line);background:var(--surface);border-radius:15px}
+#dialog[data-panel=document] .body>.actions{position:sticky;bottom:-1px;background:var(--surface);padding-block:10px;z-index:1}
+#dialog .sheet .kv{padding-block:7px;border-bottom:1px solid var(--line)}
+#dialog .sheet .kv.em{border:0}
+#dialog .sheet .issued{border-inline-start:3px solid var(--brand)}
+#dialog .body .qe-notice{padding:12px}
+#dialog .body>.tinted .kv.em{font-size:20px}
+#dialog .body input[type=number]{font-variant-numeric:tabular-nums}
+#dialog .body .grid:has(label){align-items:end}
+#dialog .actions .btn{min-height:44px}
+#dialog[open] .body>*:first-child{margin-top:0}
+#dialog .body:has(.journey){gap:12px}
+html[data-theme=dark] :is(.qe-list button,.qe-costrow button,.qe-costs,.jc-panel,.jc-receipt,.jc-table td,.fin-list .row,.jc-line,.jc-actions,.schedule-selection,.qe-rate,.qe-summary,.qe-templates,.expense-note textarea,.sheet .kv,.payment-log .kv,.mockups-grid button,.contact,.fin-review,.fin-method,.expense-log,.fin-pay,.schedule-contact,.suggestions,.suggestions button,.dc-row,.dc-options,.daycheck,.mockups button,.dc-top,.qe-costrow,.sheet .issued,.qe-steps,.schedule-selection .row,.sheet h3,.sheet .spread,.jc-context .jc-actions){background:var(--surface);color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] .qe-list button:hover{background:var(--lift)}
+html[data-theme=dark] .fin-summary .btn.link{background:#114b3e;color:white}
+@media(max-width:600px){
+ #app .pagehead .purpose{max-width:100%}
+ #dialog[data-panel=document] .body{padding:10px}
+ #dialog[data-panel=document] .sheet{padding:11px}
+ #dialog[data-panel=show] .body>.actions{gap:7px}
+ .journey>*{padding:8px}
+}
+
+
+#route-body,#route-list{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.route-pick{align-items:end}
+.route-status{display:grid;gap:3px;padding:14px;background:var(--quiet);border-radius:12px}
+.route-status b{font-size:19px}
+.stop{display:grid;grid-template-columns:32px 1fr;gap:12px;border-block-end:1px solid var(--line);padding:14px 0}
+.stop-no{background:var(--quiet);color:var(--brand);border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:700}
+.stop-detail{text-align:start;justify-content:start;min-height:32px;font-size:17px;gap:5px}
+.stop small{margin-block:4px 6px}
+.stop-actions{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.stop-actions .ib{width:43px;height:43px;border:1px solid var(--line);border-radius:10px}
+.stop-actions .ib svg{transform:rotate(90deg)}
+.stop-actions .btn{margin-right:auto;padding-inline:9px}
+@media(max-width:370px){.route-pick{grid-template-columns:1fr}.stop{gap:6px}.stop-actions .btn{padding:7px;font-size:13px}}
+
+
+/* Component states override the shared surface colors. */
+html[data-theme=dark] #app .pagehead .primary,
+html[data-theme=dark] :is(#app,#dialog,#confirm) :is(button.btn.primary,button[aria-pressed=true],.filters button.active,.seg button.active,.customer-tabs button[aria-pressed=true],.qe-steps button[aria-current],.all .active,.mobile [data-act=quick],.btn.primary:hover,.btn.primary:active){
+ background:#11654f;color:white;border-color:#82c9b0
+}
+html[data-theme=dark] #app header .primary{background:#96e7c7;color:#0a362b}
+html[data-theme=dark] #app aside .btn{background:transparent}
+html[data-theme=dark] #app aside .btn:hover{background:var(--lift)}
+html[data-theme=dark] :is(#dialog,#app,#confirm) :is(.jc-stats,.fin-result,.fin-compare,.jc-summary,.mockups-note,.qe-list button,.qe-note,.jc-use,.jc-panel .jc-line,.dc-overlap,.jc-badge,.jc-history button,.photo-actions button){color:var(--ink);background:var(--lift)}
+html[data-theme=dark] #dialog .daycheck .dc-row.dc-overlap small{color:#ffcf97}
+html[data-theme=dark] #dialog .daycheck .dc-row.dc-overlap{border-inline-start:4px solid #ffcf97}
+html[data-theme=dark] #dialog .fin-result small{color:var(--muted)}
+html[data-theme=dark] #dialog :is(.dc-alert,.dc-alert small,.dc-alert strong){color:#ffdf9b;background:#50391b}
+html[data-theme=dark] #dialog .fin-notice[role=alert]{color:#ffdf9b}
+html[data-theme=dark] #dialog .body .loss,.loss{font-weight:700}
+html[data-theme=dark] :is(#app,#dialog) :is(.field-issue,.loss,.jc-bad,#error){color:var(--danger)}
+html[data-theme=dark] :is(#dialog,#app) .btn.link:not(.primary){background:transparent;color:var(--brand)}
+html[data-theme=dark] #dialog .btn:disabled{background:var(--paper);color:var(--muted)}
+html[data-theme=dark] #app nav.mobile button[aria-current]{background:#264e44;color:#a9ffde}
+html[data-theme=dark] #dialog .suggestions button:is(.active,:hover){background:var(--quiet);box-shadow:inset 4px 0 var(--brand)}
+html[data-theme=dark] #dialog .jc-context small{color:var(--muted)}
+#app .directory-controls{gap:12px}
+#app .filters .btn{min-height:39px}
+#app .jc-entry>.btn{gap:5px}
+#app .jc-entry>.btn svg{width:16px}
+:where(html:not([data-theme=dark])) #app :is(.fin-analysis,.box:not(.moneycard)) .meter{background:#e1ebe6}
+:where(html:not([data-theme=dark])) #app :is(.fin-analysis,.box:not(.moneycard)) .meter i{background:#117660}
+#app .meter i.amber{background:#a45400}
+#app .meter i.blue{background:#2765a7}
+#app .meter i.purple{background:#724494}
+#app .meter i.red{background:#b73529}
+html[data-theme=dark] #app .meter{background:#314944}
+html[data-theme=dark] #app .meter i{background:#8bdfbf}
+html[data-theme=dark] #app .meter i.amber{background:#ffbe70}
+html[data-theme=dark] #app .meter i.blue{background:#8bcbff}
+html[data-theme=dark] #app .meter i.purple{background:#d6aeff}
+html[data-theme=dark] #app .meter i.red{background:#ff9d99}
+html[data-theme=dark] #dialog .lay-tile[aria-pressed=true] small{color:white}
+#app .date-strip button[aria-pressed=true] span{color:#fff}
+#app .date-strip.month button[aria-pressed=true] span.cal-count:not(:empty){background:white;color:#093f32}
+#app .date-strip button[aria-pressed=true] strong span{color:#713500}
+#app .date-strip.week button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--brand)}
+#dialog .durations .btn[aria-pressed=true]{background:var(--accent);color:white}
+#dialog .fin-calc .price-pair b{font-variant-numeric:tabular-nums}
+#dialog .dc-choice{margin-bottom:5px}
+#dialog .dc-choice .dc-options button{min-height:42px}
+#dialog [data-history] button{width:100%}
+#dialog[data-panel=calc] .fin-params>.grid[hidden]{display:none}
+@media(max-width:440px){#app .jc-entry>.btn svg{display:none}#app .jc-entry>.btn{max-width:94px}}
+
+
+[data-parts]:empty+.material-note,[data-last-job]:empty{display:none}
+[data-last-job]{display:grid;gap:6px;background:var(--quiet);border-radius:12px;padding:12px}
+.journey small{overflow-wrap:normal}.journey small span{white-space:nowrap}
+#app .mobile button span{white-space:nowrap;overflow-wrap:normal}
+@media(max-width:365px){
+ #app .mobile{grid-template-columns:repeat(2,minmax(max-content,1fr)) 46px repeat(2,minmax(max-content,1fr));padding-inline:3px;gap:1px}
+ #app .mobile button span{letter-spacing:-.25px;font-size:10px}
+}
+@media(min-width:646px){#app .jc-entry>.btn{width:146px}}
+@media(max-width:760px),(min-width:901px) and (max-width:1019px){
+ .home-grid article{grid-area:auto!important}
+}
+.home-grid.solo{grid-auto-rows:auto}
+.home-grid.solo article{grid-area:auto!important}
+#app .fin-analysis .meter i.amber{background:#9b5100}
+#app .fin-analysis .meter i.blue{background:#2765a7}
+#app .fin-analysis .meter i.purple{background:#724494}
+#app .fin-analysis .meter i.red{background:#b73529}
+#app .fin-analysis .legend i.green{background:#117660}
+#app .fin-analysis .legend i.amber{background:#9b5100}
+html[data-theme=dark] #app .fin-analysis .legend i.amber{background:#ffbe70}
+html[data-theme=dark] #app .fin-analysis .legend i.green{background:#8bdfbf}
+#app .fin-analysis .trend .spread:before{content:"+";color:var(--brand);font-weight:700}
+#app .fin-analysis .trend .spread:has(.amber):before{content:"−"}
+#dialog .fin-quote .split-pay i{background:#317faa;border-right:3px solid #114a3e}
+#dialog .fin-quote .split-pay+.price-pair small:before{background:#4e9bc6}
+#dialog .fin-quote .split-pay+.price-pair>div+div small:before{background:#a3e895}
+#dialog #fin-target b{font-size:17px}
+#app main .home-metrics button{min-height:44px}
+#app nav.mobile button[aria-current]{box-shadow:inset 0 -3px var(--brand)}
+#app nav.mobile button{border-radius:9px}
+:where(button,a,input,select){touch-action:manipulation}
+#dialog [hidden]{display:none!important}
+#toast:not(:empty){width:max-content;max-width:calc(100vw - 24px);overflow-wrap:anywhere}
+html[data-theme=dark] #toast:not(:empty){color:#10372f}
+
+
 </style><title>Luna Landscaping · Operaciones</title></head>
 <body><div id="app"></div><dialog aria-labelledby="heading" id="dialog"></dialog><dialog aria-labelledby="question" id="confirm"></dialog><div id="toast" role="status"></div><!-- ISC License
 
@@ -865,9 +1226,10 @@ function matchesInvoice(i,filter){
 }
 // A document always uses its issued items. Older invoices can lack a snapshot.
 function documentItems(db,i){
-  if(!i.job)return i.lines;
+  if(!i.job)return i.bundle?[{name:i.title,qty:100,price:quote(i.lines,i.rate).price}]:i.lines;
   const job=by(db,'jobs',i.job);
-  const lines=i.issuedItems||by(db,'estimates',job?.estimate)?.lines;
+  const estimate=by(db,'estimates',job?.estimate);
+  const lines=i.issuedItems||(estimate&&documentItems(db,estimate));
   if(lines?.length&&sum(lines,l=>lineTotal(l))===i.total)return lines;
   return [{name:i.issuedTitle||job?.title||i.job,qty:100,price:i.total}]
 }
@@ -907,7 +1269,8 @@ function invoice(db,id,deadline){
   const j=by(db,'jobs',id);
   if(!j?.done||db.invoices.some(i=>i.job===id)||deadline<today())throw Error('invalid');
   const i={id:next(db,'invoices'),job:id,client:j.client,total:j.price,payments:[],date:today(),due:deadline,customer:recipient(by(db,'clients',j.client))};
-  i.issuedTitle=j.title;i.serviceDate=j.date;i.issuedItems=by(db,"estimates",j.estimate)?.lines.map(({name,qty,price})=>({name,qty,price}))||[{name:j.title,qty:100,price:j.price}];db.invoices.push(i);return i
+  i.issuedTitle=j.title;i.serviceDate=j.date;const source=by(db,'estimates',j.estimate);
+  i.issuedItems=source?documentItems(db,source).map(({name,qty,price})=>({name,qty,price})):[{name:j.title,qty:100,price:j.price}];db.invoices.push(i);return i
 }
 function record(db,id,value,method,date){
   const i=by(db,'invoices',id);
@@ -948,6 +1311,7 @@ return {get key(){return key},get today(){return today},get day(){return day},ge
 mods.locale=(()=>{
 const {day,today}=mods.model;
 const labels={
+routeCard:'Ruta de hoy|Today’s route',billingCard:'Por facturar|Ready to bill',pinBar:'Editar accesos|Edit shortcuts',editHome:'Editar inicio|Edit Home',endEdit:'Listo|Done',route:'Ruta del día|Daily route',appearance:'Apariencia|Appearance',
 ready:'Por programar|Ready to schedule',toBill:'Listos para facturar|Ready to invoice',startable:'Para completar|Ready to complete',contactAdd:'Nuevo contacto|New contact',call:'Llamar|Call',directions:'Cómo llegar|Directions',any:'Todos|All',recordVisit:'Registrar visita|Log visit',newLead:'Nuevo prospecto|New lead',
 arrange:'Personalizar|Customize', widgets:'Paneles de inicio|Home widgets',nav:'Navegación|Navigation', up:'Subir|Move up', down:'Bajar|Move down', collapse:'Contraer menú|Collapse menu', expand:'Expandir menú|Expand menu', late:'Actividades atrasadas|Past due activities', schedule:'Agenda|Schedule', overview:'Resumen|Overview', actions:'Acciones|Actions', stage:'Relación|Stage', sort:'Ordenar|Sort', az:'Nombre A–Z|Name A–Z', latest:'Más recientes|Newest first', oldest:'Más antiguos|Oldest first', default:'Predeterminado|Default', single:'Una vez|One time', allJobs:'Ver trabajos|View jobs', issuedTo:'Emitido a|Issued to', currentContact:'Contacto actual|Current contact', document:'Vista previa|Preview', maps:'Abrir dirección|Open address', duration:'Duración (min)|Duration (min)',crew:'Equipo|Crew',available:'Horas sugeridas|Suggested times',amountLeft:'Saldo restante|Remaining balance',mockups:'Fotos del trabajo|Job photos', attach:'Añadir imágenes|Add images', local:'Solo en este navegador|This browser only',loading:'Cargando…|Loading…', failed:'No se pudo guardar. Revisa el espacio disponible.|Could not save. Check available storage.', image:'Imagen|Image',prev:'Anterior|Previous',timeframe:'Período|Period', trend:'Ingresos y gastos|Revenue and expenses', jobsDone:'Trabajos completados|Completed jobs', paymentsIn:'Cobros del período|Payments in range', workday:'Actividad del día|Day’s activities', outstanding:'Saldo actual|Current balance', optional:'Opcional|Optional', early:'Primero los próximos|Upcoming first', customerInfo:'Datos del cliente|Customer information', recent:'Actividad reciente|Recent activity', info:'Información|Information',quickAdd:'Crear|Create', rate:'Objetivo (%)|Target (%)', notesLog:'Cambios de gastos|Expense changes',
 
@@ -1099,6 +1463,12 @@ function pdf(db,type,id){
   }
   function firstPage(){
     letterhead();
+    // First-page summary remains visible even when the ledger spans several pages.
+    rect(L,110,W,48,green);
+    const headline=inv?(due(i)?t('balance'):t('paid')):tr('Total estimado','Estimated total');
+    print(headline,L+14,139,14,true,white);
+    right(money(inv?due(i):total),R-14,141,22,true,white,250);
+    y=183;
     print(tr(inv?'FACTURAR A':'PREPARADO PARA',inv?'BILL TO':'PREPARED FOR'),L,y,9,true,accent);
     const meta=[
       [t('issued'),fmt(i.date)],
@@ -1141,6 +1511,7 @@ function pdf(db,type,id){
     // Keep the total with the last item, or the last payment, whenever possible.
     const last=index===items.length-1;
     if(y+h+(last&&!payments.length?totalHeight:0)>endY)nextPage(false);
+    if(index%2)rect(L,y,W,h,paper);
     parts.forEach((part,n)=>print(part,L+12,y+21+14*n,11));
     right((line.qty/100).toLocaleString('en-US',{maximumFractionDigits:2}),326,y+21,11,false,ink,57);
     right(money(line.price),425,y+21,11,false,ink,88);
@@ -1236,6 +1607,17 @@ return items.map(x=>{
  <span class="grow"> <strong>${x.follow?esc(c.name):txt(x.title)}</strong><small>${x.follow?t(kind):esc(c.name)}${x.crew?' · '+esc(x.crew):''}${x.minutes?' · '+x.minutes+' min':''}</small></span>${pill(x.done?'done':kind,color)}${icon('ChevronRight',16)}</button>`
 }).join('')||empty('free')
 }
+function agendaLead(db,items){
+ const left=items.filter(x=>!x.done),next=left[0],c=next&&customer(db,next.client);
+ if(!next)return '';
+ return `<div class="day-lead">
+   <div class="spread"><span>${tr('Siguiente pendiente','Next on your list')}</span><b>${left.length} ${tr('por hacer','left')}</b></div>
+   <button type="button" data-act="${view(isVisit(next)?'visits':'jobs',next.id)}">${clock(next.time)} · ${txt(next.title)} ${icon('ArrowUpRight')}</button>
+   <div class="spread"><span>${esc(c.name)}</span>${c.address?btn('maps:'+c.id,'directions','MapPin'):btn(view('clients',c.id),tr('Ver contacto','View contact'))}</div>
+   <div class="run">${items.map(j=>`<i class="${j.done?'done':''}"></i>`).join('')}</div>
+  </div>`
+}
+
 function home(db,s){
  const day=today(),all=schedule(db),items=all.filter(x=>x.date===day),up=all.filter(x=>x.date>day&&isVisit(x)&&!x.done).slice(0,4),f=totals(db);
  const pending=(cmd,k,ic,n,color,tip)=>n?`<button type="button" class="task" data-act="${cmd}">${badge(ic,color)}
@@ -1247,7 +1629,7 @@ function home(db,s){
  const tasks=overdue.length+unbilled.length+ready.length+pendingEst.length+open.length+follow.length;
  const todayJobs=items.filter(x=>!x.follow);
  const cards={
- agenda:box('agenda',events(db,items)+`<div class="boxfoot">${act('plan','plan','Plus')}<small>${todayJobs.length?todayJobs.filter(x=>x.done).length+' / '+todayJobs.length+' '+tr('finalizados','complete'):''}</small></div>`,act('go:calendar','calendar','CalendarDays')),
+ agenda:box('agenda',agendaLead(db,todayJobs)+(todayJobs.some(x=>!x.done)&&items.length===1?'':events(db,items.filter(x=>x!==todayJobs.find(y=>!y.done))))+`<div class="boxfoot">${act('plan','plan','Plus')}<small>${todayJobs.length?todayJobs.filter(x=>x.done).length+' / '+todayJobs.length+' '+tr('finalizados','complete'):''}</small></div>`,act('go:calendar','calendar','CalendarDays')),
  pendingTasks:box('pendingTasks',tasks?
    pending('late','late','Clock',overdue.length,'red',tr('Completa o cambia la fecha','Complete or reschedule'))+
    pending('go:jobs:unbilled','toBill','ClipboardList',unbilled.length,'green',money(f.unbilled,true)+' · '+t('gen'))+
@@ -1260,11 +1642,25 @@ function home(db,s){
    `<span class="taskcount">${tasks}</span>`),
  nextVisits:box('nextVisits',up.length?events(db,up,true):empty(tr('No hay citas próximas. Elige Nueva cita para programar una visita.','No upcoming appointments. Choose New appointment to plan a visit.')),act('newVisit','newVisit','Plus')),
  summary:box('summary',`<div class="pad"><small>${tr('Trabajos completados','Completed work')} · ${t('allTime')}</small><div class="big">${money(f.price,true)}</div>
- <div class="collection"><small>${tr('Cobrado de lo facturado','Collected of invoiced')}</small><b>${pct(f.invoiced?100*f.received/f.invoiced:null)}</b></div><div class="meter"><i style="width:${f.invoiced?f.received/f.invoiced*100:0}%"></i></div><div class="stats${[f.received,f.outstanding,f.profit].some(v=>money(v,true).length>10)?' wide-amounts':''}">${pair('received',money(f.received,true))}${pair('open',money(f.outstanding,true))}${pair('profit',money(f.profit,true))}</div></div>`,act('go:finances','finances','ArrowUpRight'),'moneycard')
+ <div class="collection"><small>${tr('Cobrado de lo facturado','Collected of invoiced')}</small><b>${pct(f.invoiced?100*f.received/f.invoiced:null)}</b></div><div class="meter"><i style="width:${f.invoiced?f.received/f.invoiced*100:0}%"></i></div><div class="stats home-metrics${[f.received,f.outstanding,f.profit].some(v=>money(v,true).length>10)?' wide-amounts':''}">${[['received',f.received,'finances'],['open',f.outstanding,'invoices:open'],['profit',f.profit,'finances']].map(([k,v,to])=>`<button type="button" data-act="go:${to}"><small>${t(k)}</small><b>${money(v)}</b></button>`).join('')}</div></div>`,act('go:finances','finances','ArrowUpRight'),'moneycard')
  };
- const shown=s.prefs.widgets.filter(k=>!s.prefs.hidden?.includes(k));
- return `<div class="widgets duo${shown.length===1?' solo':''}">${(shown.length===1?[0]:[0,1]).map(n=>`<div class="column">${shown.map((k,i)=>i%2===n?`<div style="order:${i}">${cards[k]}</div>`:'').join('')}</div>`).join('')}</div>`
+ const stops=todayJobs.filter(j=>!j.done);
+ cards.routeCard=box('routeCard',stops.length?events(db,stops.slice(0,2)):empty('free'),act('routeToday','route','MapPin'));
+ cards.billingCard=box('billingCard',unbilled.length?unbilled.slice(0,3).map(j=>jobEntry(db,j)).join(''):empty(tr('Todo facturado','All work billed')),act('go:jobs:unbilled',money(f.unbilled),'ArrowUpRight'));
+ const shown=s.prefs.widgets.filter(k=>!s.prefs.hidden.includes(k));
+ const controls=s.editing?`<section class="edit-tools">
+  <small>${tr('Arrastra el asa o usa las flechas.','Drag a handle or use the arrows.')}</small>
+  ${s.changes.length?btn('homeUndo',tr('Deshacer','Undo'),'Undo2'):''}
+  ${s.prefs.hidden.map(k=>btn('restoreCard:'+k,k,'Plus')).join('')}</section>`:'';
+ return controls+`<div class="widgets duo home-grid ${shown.length===1?'solo':''} ${s.editing?'editing':''}">
+  ${shown.map((k,i)=>`<article data-home-card="${k}" data-place="${i}">${s.editing?`<div class="grips">
+   <button type="button" data-grip="${i}" aria-label="${tr('Mover con flechas','Move with arrow keys')} · ${t(k)}">⠿ ${i+1}</button>
+   ${ib('cardUp:'+i,'ChevronLeft',tr('Mover antes','Move earlier')+' · '+t(k),!i)}
+   ${ib('cardDown:'+i,'ChevronRight',tr('Mover después','Move later')+' · '+t(k),i===shown.length-1)}
+   ${shown.length>1?btn('hideCard:'+k,tr('Ocultar','Hide')):''}</div>`:''}
+   <div ${s.editing?'inert':''}>${cards[k]}</div></article>`).join('')}</div>`
 }
+
 const norm=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 function matchesWords(query,values){
  const text=norm(values.filter(Boolean).join(' '));
@@ -1274,6 +1670,7 @@ function matchesWords(query,values){
  return norm(query).split(/\s+/).every(w=>text.includes(w))
 }
 function matchesRecord(db,x,query){
+ if(norm(query).replace('-','')===norm(x.id).replace('-',''))return true;
  const c=customer(db,x.client),issued=x.customer;
  return matchesWords(query,[x.id,x.name,x.address,x.phone,x.email,x.crew,x.job,x.estimate,loc(x.title),loc(x.issuedTitle),
    issued?.name,issued?.address,issued?.phone,issued?.email,c?.name,c?.address,c?.phone,c?.email,
@@ -1315,7 +1712,7 @@ function listing(db,type,x){
    const {received,balance}=invoiceState(x);
    const title=x.issuedTitle||by(db,'jobs',x.job)?.title;
    return row(a,esc(x.customer.name)+' · '+x.id,txt(title)+(balance?' · '+t('dueDate')+' '+when(x.due):'')+
-     `<small>${t('total')} ${money(x.total)} · ${t('received')} ${money(received)}</small>`,
+     `<span class="pay-progress" aria-hidden="true"><i style="width:${100*received/x.total}%"></i></span><small>${t('total')} ${money(x.total)} · ${t('received')} ${money(received)}</small>`,
      `<b>${t('balance')} ${money(balance)}</b>${invoiceBadges(x)}`)
  }
  if(type==='estimates')return row(a,txt(x.title),esc(x.customer.name)+' · '+x.id+' · '+when(x.date),`<b>${money(quote(x.lines,x.rate).price)}</b>${pill(readyToSchedule(db,x)?'ready':x.status,readyToSchedule(db,x)?'blue':x.status)}`);
@@ -1330,13 +1727,18 @@ function jobEntry(db,x){
  const detail=listing(db,'jobs',x);
  const inv=db.invoices.find(i=>i.job===x.id);
  const next=x.done?(!inv?['newInv:'+x.id,'gen']:due(inv)?['newPay:'+inv.id,'newPay']:null)
-                  :x.date<=today()?['finish:'+x.id,'finish']:null;
+                  :x.date<=today()?['finish:'+x.id,'finish']:['reschedule:'+x.id,'reschedule'];
  if(!next)return detail;
  const c=customer(db,x.client);
  return `<div class="jc-entry">${detail}<button class="btn" type="button" data-act="${next[0]}" aria-label="${t(next[1])} · ${esc(c.name)} · ${txt(x.title)} · ${x.id}">${t(next[1])}</button></div>`
 }
+function customerEntry(db,x){
+ const next=x.follow?btn('follow:'+x.id,tr('Cambiar fecha','Reschedule'),'CalendarClock'):btn('newVisit:'+x.id,tr('Nueva cita','Book visit'),'CalendarPlus');
+ return `<div class="jc-entry">${listing(db,'clients',x)}${next}</div>`
+}
 function estimateEntry(db,x){
  const detail=listing(db,'estimates',x);
+ if(x.status==='pending')return `<div class="jc-entry">${detail}${btn('editEst:'+x.id,tr('Revisar','Revise'),'Pencil')}</div>`;
  if(!readyToSchedule(db,x))return detail;
  return `<div class="jc-entry">${detail}${btn('convert:'+x.id,'convert')}</div>`
 }
@@ -1345,27 +1747,32 @@ function invoiceEntry(db,x){
  if(!due(x))return detail;
  return `<div class="jc-entry">${detail}<button class="btn" type="button" data-act="newPay:${x.id}" aria-label="${t('newPay')} · ${esc(x.customer.name)} · ${x.id}">${t('newPay')}</button></div>`
 }
+function filtered(db,p,q,f){
+ return db[p].filter(x=>{
+  if(q&&!matchesRecord(db,x,q))return false;
+  if(!f)return true;
+  if(p==='jobs'){
+    if(f==='startable')return canComplete(x);
+    if(f==='unbilled')return readyToBill(db,x);
+    if(f==='scheduled')return !x.done;
+    return f==='done'?x.done:jobKind(x)===f
+  }
+  if(p==='estimates'&&f==='ready')return readyToSchedule(db,x);
+  if(p==='invoices')return matchesInvoice(x,f);
+  return f==='followUps'?x.follow:x.status===f
+ })
+}
 function list(db,s){
  const {page:p,filter:f,sort}=s,q=norm(s.query);
- let data=db[p].filter(x=>{
- if(q&&!matchesRecord(db,x,q))return false;
- if(!f)return true;
- if(p==='jobs'){
-   if(f==='startable')return canComplete(x);
-   if(f==='unbilled')return readyToBill(db,x);
-   if(f==='scheduled')return !x.done;
-   return f==='done'?x.done:jobKind(x)===f
- }
- if(p==='estimates'&&f==='ready')return readyToSchedule(db,x);
- if(p==='invoices')return matchesInvoice(x,f);
- return f==='followUps'?x.follow:x.status===f
- });
+ const data=filtered(db,p,q,f);
  const stage=x=>['lead','customer','inactive'].indexOf(x.status),alpha=(a,b)=>norm(a.name||a.customer?.name||loc(a.title)).localeCompare(norm(b.name||b.customer?.name||loc(b.title)));
  data.sort((a,b)=>sort==='az'?alpha(a,b):sort==='latest'?b.id.localeCompare(a.id):sort==='oldest'?a.id.localeCompare(b.id):sort==='follow'||f==='followUps'?(a.follow||'z').localeCompare(b.follow||'z')||alpha(a,b):p==='clients'?stage(a)-stage(b)||alpha(a,b):p==='jobs'?Number(!!a.done)-Number(!!b.done)||(a.done?b.date.localeCompare(a.date):(a.date+a.time).localeCompare(b.date+b.time)):p==='invoices'?Number(!due(a))-Number(!due(b))||a.due.localeCompare(b.due):b.id.localeCompare(a.id));
  if(!data.length)return noResults(db,s);
  const results=`<span class="visually-hidden" role="status">${t(p)} · ${data.length}</span>`;
- const summary=p==='invoices'?`<div class="ledger-results"><span>${t('invoices')} · ${data.length}</span><b>${f==='paid'?t('received'):t('balance')} · ${money(mods.model.sum(data,f==='paid'?mods.model.paid:due))}</b></div>`:'';
- return results+summary+data.map((x,i)=>(p==='clients'&&sort==='stage'&&!f&&data[i-1]?.status!==x.status?`<div class="grouphead">${t(x.status)} · ${data.filter(y=>y.status===x.status).length}</div>`:'')+(p==='jobs'?jobEntry(db,x):p==='invoices'?invoiceEntry(db,x):p==='estimates'?estimateEntry(db,x):listing(db,p,x))).join('')
+ const summary=p==='estimates'?`<div class="ledger-results"><span>${t('estimates')} · ${data.length}</span><b>${t('total')} · ${money(mods.model.sum(data,x=>quote(x.lines,x.rate).price))}</b></div>`:
+ p==='jobs'?`<div class="ledger-results"><span>${t('jobs')} · ${data.length}</span><b>${t('price')} · ${money(mods.model.sum(data,x=>x.price))}</b></div>`:
+ p==='invoices'?`<div class="ledger-results"><span>${t('invoices')} · ${data.length}</span><b>${f==='paid'?t('received'):t('balance')} · ${money(mods.model.sum(data,f==='paid'?mods.model.paid:due))}</b></div>`:'';
+ return results+summary+data.map((x,i)=>(p==='clients'&&sort==='stage'&&!f&&data[i-1]?.status!==x.status?`<div class="grouphead">${t(x.status)} · ${data.filter(y=>y.status===x.status).length}</div>`:'')+(p==='jobs'?jobEntry(db,x):p==='invoices'?invoiceEntry(db,x):p==='estimates'?estimateEntry(db,x):customerEntry(db,x))).join('')
 }
 function directory(db,s){
  const p=s.page,filters={clients:['lead','customer','followUps','inactive'],jobs:['scheduled','startable','recurring','project','done','unbilled'],estimates:['pending','ready','accepted','rejected'],invoices:['open','overdue','partial','paid']}[p];
@@ -1378,14 +1785,15 @@ function directory(db,s){
  const placeholder=p==='clients'?tr('Busca por nombre, teléfono, correo o dirección.','Search by name, phone, email or address.'):
     tr('Busca por cliente, trabajo, teléfono o número.','Search by customer, job, phone or record number.');
  const active=s.filter||s.query;
+ const count=k=>filtered(db,p,s.query,k).length;
  return `${p==='invoices'?balanceStrip(db,totals(db)):''}
  <div class="directory-controls"><div class="tools">
-  <label class="search">${icon('Search',19)}<input autocomplete="off" id="query" type="search" value="${esc(s.query)}" placeholder="${t('search')}" aria-label="${t('search')} · ${placeholder}" aria-describedby="search-by"></label>
+  <label class="search">${icon('Search',19)}<input autocomplete="off" id="query" type="search" value="${esc(s.query)}" placeholder="${t('search')} · ${t(p)}" aria-label="${t('search')} · ${placeholder}" aria-describedby="search-by"></label>
   <label class="sort-control"><span class="visually-hidden">${t('sort')}</span>${icon('ListFilter',18)}<select id="sort" aria-label="${t('sort')}">${options(Object.fromEntries(sorts.map(k=>[k,sortLabels[k]])),s.sort)}</select></label>
  </div>
- <small id="search-by">${placeholder}</small>
+ <small id="search-by" class="visually-hidden">${placeholder}</small>
  <div class="qe-toolbar"><div class="filters" role="group" aria-label="${tr('Filtrar','Filter')}">
-  ${['',...filters].map(k=>pressed('filter:'+k,k||(p==='invoices'?'allF':'all'),s.filter===k)).join('')}
+  ${['',...filters].map(k=>pressed('filter:'+k,t(k||(p==='invoices'?'allF':'all'))+' · '+count(k),s.filter===k)).join('')}
   <button type="button" class="reset-results btn link" data-act="clearResults" ${active?'':'hidden'}>${icon('X',15)}${tr('Limpiar','Clear')}</button>
  </div>
  ${p==='estimates'?`<div class="qe-links">${db.estimates.length?btn('reuseQuote',tr('Usar uno anterior','Use a past estimate'),'FileText'):''}${btn('calc',tr('Calcular precio','Calculate a price'),'Calculator')}</div>`:''}</div></div>
@@ -1407,15 +1815,48 @@ function calendarDays(db,s){
  const {date,mode}=s,d=day(date),all=schedule(db),first=mode==='month'?today(new Date(d.getFullYear(),d.getMonth(),1)):date;
  const start=mode==='day'?date:shift(first,-day(first).getDay()),days=Array.from({length:mode==='day'?1:mode==='week'?7:42},(_,i)=>shift(start,i)),at=dt=>all.filter(x=>x.date===dt);
  const range=mode==='week'?fmt(start,{month:'short',day:'numeric'})+' – '+fmt(days[6]):fmt(first,mode==='month'?{month:'long',year:'numeric'}:undefined);
- const agenda=dt=>box(fmt(dt,{weekday:'long',day:'numeric',month:'short'}),at(dt).length?events(db,at(dt)):
-   empty(tr('Sin visitas. Elige Programar para agregar un trabajo o una cita en esta fecha.','No visits. Choose Schedule to add a job or appointment on this date.')),act('on:'+dt,'plan','Plus'));
- return ` <section class="box cal"><div class="spread pad">${ib('shift:-1','ChevronLeft','previous',stepDate(s,-1)===date)}<h2 aria-live="polite">${range}</h2>${ib('shift:1','ChevronRight','next',stepDate(s,1)===date)}</div>
- ${mode==='day'?'':`<div class="month">${days.slice(0,7).map(dt=>`<small>${fmt(dt,{weekday:'short'}).slice(0,3)}</small>`).join('')}${days.map(dt=>`<button type="button" data-act="date:${dt}" ${dt<firstDate||dt>lastDate?'disabled':''} aria-pressed="${dt===date}" aria-label="${fmt(dt)} · ${at(dt).length} ${tr('actividades','activities')}" class="${dt===date?'active':dt===today()?'now':mode==='month'&&dt.slice(0,7)!==date.slice(0,7)?'muted':''}">${day(dt).getDate()}<span>${at(dt).slice(0,5).map(x=>`<i class="${x.done?'grey':x.follow?'amber':isVisit(x)?'blue':'green'}"></i>`).join('')}</span></button>`).join('')}</div>`}
- <div class="legend">${['job','appointment','followTitle','done'].map((k,i)=>`<span><i class="${['green','blue','amber','grey'][i]}"></i>${t(k)}</span>`).join('')}</div></section>
- ${agenda(date)}${mode==='week'?days.filter(dt=>dt!==date&&at(dt).length).map(agenda).join(''):''}${missed(db).length?btn('late','late','Clock'):''}`
+ const summary=dt=>{
+   const items=at(dt),active=items.filter(x=>!x.done&&!x.follow);
+   const jobs=active.filter(x=>!isVisit(x)).length,visits=active.length-jobs,follow=items.filter(x=>x.follow).length,done=items.filter(x=>x.done).length;
+   const conflict=mods.forms.clashes(active);
+   const counts=[[jobs,tr('trab.','jobs'),tr('trabajo','job')],[visits,tr('citas','visits'),tr('cita','visit')],[follow,tr('avisos','calls'),tr('aviso','call')],[done,tr('listos','done'),tr('listo','done')]]
+    .filter(([n])=>n).map(([n,label,one])=>n+' '+(n===1?one:label));
+   const caption=counts.join(' · ')||tr('Sin actividades','No entries');
+   const min=mods.model.sum(active,x=>x.minutes||0);
+   const duration=min?min+' min'+(active.some(x=>!x.minutes)?'+':''):active.length?tr('Duración pendiente','Duration unknown'):'';
+   const warn=conflict?tr('Posible cruce','Overlap'):'';
+   return `<button type="button" data-act="date:${dt}" ${dt<firstDate||dt>lastDate?'disabled':''}
+     aria-pressed="${dt===date}" aria-label="${fmt(dt)} · ${caption} ${duration} ${warn}"
+     class="${dt===today()?'now':''} ${mode==='month'&&dt.slice(0,7)!==date.slice(0,7)?'outside':''}">
+     <span>${mode==='week'?fmt(dt,{weekday:'short'})+' ':''}<b>${day(dt).getDate()}</b></span>
+     <span class="cal-count">${mode==='month'?items.length||'':caption}</span>
+     ${mode==='week'?`<small>${duration}</small>`:`<small>${items.length?caption:''}</small>`}
+     ${conflict?`<strong title="${warn}">! <span>${warn}</span></strong>`:''}</button>`
+ };
+ const month=mode==='month';
+ const strip=mode==='day'?'':`<div class="date-strip ${mode}">
+  ${month?days.slice(0,7).map(dt=>`<b>${fmt(dt,{weekday:'short'}).slice(0,3)}</b>`).join(''):''}
+  ${days.map(summary).join('')}</div>`;
+ const entries=at(date);
+ const rows=entries.map(x=>{
+   const c=customer(db,x.client),end=x.minutes&&x.time?new Date(date+'T'+x.time):null;
+   if(end)end.setMinutes(end.getMinutes()+x.minutes);
+   const gap=end&&entries.find(y=>!y.done&&y.time&&y.time>x.time);
+   const gapMin=gap?Math.round((new Date(date+'T'+gap.time)-end)/60000):0;
+   const gapLabel=gapMin>=30&&!x.done&&entries.filter(y=>!y.done&&!y.follow).every(y=>y.minutes&&y.time)&&!mods.forms.clashes(entries)?`<div class="cal-gap">${gapMin} min · ${tr('entre visitas, sin traslado','between visits, travel excluded')}</div>`:'';
+   return `<div class="agenda-row">${events(db,[x])}<div class="agenda-actions">
+    ${x.follow?btn(view('clients',c.id),t('followTitle')):`${end?`<span>${tr('Fin','Ends')} ${clock(end.toTimeString().slice(0,5))}</span>`:''}
+     ${!x.done?btn('reschedule:'+x.id,'reschedule','CalendarClock','link'):''}
+     ${c.address&&!x.done?btn('maps:'+x.client,'directions','MapPin','link'):''}`}
+   </div></div>${gapLabel}`
+ }).join('');
+ const dayTitle=fmt(date,{weekday:'long',month:'short',day:'numeric'});
+ return `<section class="box cal"><div class="spread pad">${ib('shift:-1','ChevronLeft','previous',stepDate(s,-1)===date)}<h2 aria-live="polite">${range}</h2>${ib('shift:1','ChevronRight','next',stepDate(s,1)===date)}</div>
+ ${strip}</section>
+ ${box(dayTitle,`<div class="agenda-add">${btn('book:newVisit','newVisit','CalendarPlus')}${btn('book:newJob','newJob','BriefcaseBusiness')}${btn('route','route','MapPin')}</div>
+ ${rows||empty(tr('No hay actividades en esta fecha.','Nothing scheduled on this date.'))}`,act('on:'+date,'plan','Plus'))}
+ ${missed(db).length?btn('late','late','Clock'):''}`
 }
-
-
 
 // Outstanding invoices reflect the full ledger, independent of the profitability period.
 function balanceStrip(db,ledger){
@@ -1462,6 +1903,11 @@ function finances(db,s){
  const groups={};
  for(const j of done){const key=s.range===7||s.range===30?j.done:j.done.slice(0,7);const a=groups[key]??=[0,0];a[0]+=j.price;a[1]+=costTotal(j.actual)}
  const peak=Math.max(1,...Object.values(groups).flat());
+ const variance=j=>costTotal(j.actual)-costTotal(j.plan);
+ const loss=done.filter(j=>costTotal(j.actual)>j.price).sort((a,b)=>a.price-costTotal(a.actual)-b.price+costTotal(b.actual))[0];
+ const over=done.filter(j=>costTotal(j.plan)&&variance(j)>0).sort((a,b)=>variance(b)-variance(a))[0];
+ const review=loss||over;
+ const notice=review?row(view('jobs',review.id),loss?tr('Revisar pérdida','Review loss'):tr('Costo sobre el plan','Over planned cost'),txt(review.title)+' · '+fmt(review.done),money(loss?review.price-costTotal(review.actual):variance(review)),icon('TrendingUp')):'';
  return `${balanceStrip(db,ledger)}
  ${unbilled.length?row('go:jobs:unbilled',t('toBill')+' · '+unbilled.length,tr('Aún no se incluyen en el saldo pendiente.','Not yet included in the outstanding balance.'),money(ledger.unbilled),badge('ReceiptText','amber')):''}
  <div class="fin-period"><div class="filters" role="group" aria-label="${t('timeframe')}">
@@ -1469,9 +1915,10 @@ function finances(db,s){
  ${from?`<small>${period}</small>`:''}</div>
  <section class="box moneycard fin-summary" aria-label="${period}">
    <div class="stats pad">${pair(completeLabel,money(f.price))}${pair('expenses',money(f.cost))}${pair(f.profit<0?tr('Pérdida','Loss'):'profit',money(f.profit))}${pair('received',money(received))}</div>
+   <div class="summary-actions">${btn('showEarnings','byJob','BriefcaseBusiness','link')}${btn('showReceipts',tr('Ver cobros','See payments'),'HandCoins','link')}</div>
    <p>${tr('Las ganancias se calculan al completar el trabajo, aunque no esté facturado. Los cobros usan la fecha de pago.','Profit counts when a job is completed, even before invoicing. Collections use the payment date.')}</p>
  </section>
- <div class="widgets fin-activity">${earnings}${payments}</div>
+ ${notice?`<section class="box nudge">${notice}</section>`:''}<div class="widgets fin-activity">${earnings}${payments}</div>
  ${done.length?`<div class="widgets fin-analysis">
  ${box('trend',`<div class="legend"><span><i class="green"></i>${t('revenue')}</span><span><i class="amber"></i>${t('expenses')}</span></div><div class="pad trend">${Object.keys(groups).sort().map(k=>`<div><small>${k.length===7?fmt(k+'-01',{month:'short',year:'numeric'}):when(k)}</small>${groups[k].map((v,i)=>`<div class="spread"><div class="meter"><i class="${i?'amber':'green'}" style="width:${v*100/peak}%"></i></div><b>${money(v)}</b></div>`).join('')}</div>`).join('')||empty()}</div>`)}
  ${box('compare',bars([[t('estCost'),f.forecast,'blue'],[t('actualCost'),f.cost,'amber'],[t('estProfit'),f.price-f.forecast,'blue'],[t('actualProfit'),f.profit]])+`<div class="pad">${kv('margin',pct(f.margin))}</div>`)}
@@ -1480,11 +1927,11 @@ function finances(db,s){
 }
 function purpose(page){
  return {
-   home:tr('Abre una visita para ver la dirección o actualizar el trabajo.','Open a visit for directions or to update the work.'),
-   clients:tr('Abre un contacto para dar seguimiento, preparar un presupuesto o revisar sus facturas.','Open a lead or customer to set a reminder, prepare an estimate or check invoices.'),
+   home:tr('Tu agenda y tareas','Schedule & priorities'),
+   clients:tr('Abre un contacto para ver avisos, presupuestos y saldos.','Open a contact for reminders, quotes and balances.'),
    estimates:tr('Prepara el precio, registra la respuesta y programa los trabajos aceptados.','Quote a price, record the customer’s decision and schedule accepted work.'),
-   jobs:tr('Programa el trabajo. Al terminar, registra los gastos y crea la factura.','Schedule the work. When it’s done, enter expenses and create an invoice.'),
-   calendar:tr('Elige una fecha para programar. Abre una visita para cambiar la hora.','Choose a date to schedule work. Open a visit to change its time.'),
+   jobs:tr('Programa, finaliza y factura los trabajos.','Schedule work, finish jobs and bill customers.'),
+   calendar:tr('Elige un día para ver la agenda. El total incluye recordatorios.','Select a day. Counts include reminders.'),
    invoices:tr('Factura trabajos completados y registra solo el dinero que ya recibiste.','Bill completed jobs and record only payments you’ve received.'),
    finances:tr('Compara la ganancia de tus trabajos con el dinero que ya cobraste.','Compare profit on completed jobs with payments received.')
  }[page]
@@ -1493,10 +1940,10 @@ function render(db,s){
  const p=s.page,order=s.prefs.nav,nav=k=>`<button type="button" title="${t(k)}" aria-label="${t(k)}" data-act="go:${k}" ${k===p?'aria-current="page"':''}>${icon(icons[k],21)}<span>${t(k)}</span></button>`;
  const action={clients:'newClient',jobs:'newJob',invoices:'newInv',calendar:'plan',estimates:'newEst',finances:'calc'}[p],homePage=p==='home';
  const date=fmt(today(),{weekday:'long',month:'long',day:'numeric'}),brand=`<div class="brand"><svg viewBox="0 0 36 36" width="36" height="36" fill="none" aria-hidden="true"><path d="M29 25A15 15 0 1 1 19 3C6 9 9 29 29 25" fill="currentColor"/><path d="M16 21Q13 10 32 7Q32 23 18 22L28 11Z" fill="currentColor"/></svg><div>LUNA<small>LANDSCAPING</small></div></div>`;
- const extra=order.indexOf(p)>3;
+ const extra=!s.prefs.pins.includes(p);
  const langLabel=tr('Switch to English','Cambiar a español');
- const primaryAction=homePage?btn('arrange','arrange','ListFilter'):btn(action,p==='clients'?'contactAdd':action,p==='finances'?'Calculator':'Plus','primary');
- return `<aside>${brand}<nav aria-label="${t('nav')}">${order.map(nav).join('')}</nav><div class="bottom">${ib('collapse',s.prefs.slim?'ChevronRight':'ChevronLeft',s.prefs.slim?'expand':'collapse')}${btn('settings','settings','Settings','plain')}<div class="person"><b>M</b><div>Martín<small>Luna Landscaping</small></div></div></div></aside>
+ const primaryAction=homePage?`<div class="home-tools">${btn('homeEdit',s.editing?'endEdit':'editHome',s.editing?'Check':'Pencil',s.editing?'primary':'')}${ib('arrange','ListFilter','arrange')}</div>`:btn(action,p==='clients'?'contactAdd':action,p==='finances'?'Calculator':'Plus','primary');
+ return `<aside>${brand}<nav aria-label="${t('nav')}">${order.map(nav).join('')}</nav><div class="side-tools">${btn('calc','calc','Calculator','plain')}${btn('route','route','MapPin','plain')}${btn('more','nav','Menu','plain')}</div><div class="bottom">${ib('collapse',s.prefs.slim?'ChevronRight':'ChevronLeft',s.prefs.slim?'expand':'collapse')}${btn('settings','settings','Settings','plain')}<div class="person"><b>M</b><div>Martín<small>Luna Landscaping</small></div></div></div></aside>
  <header><button type="button" class="ib menu-trigger" data-act="more" aria-label="${t('nav')}" aria-haspopup="dialog" ${extra?'aria-current="true"':''}>${icon('Menu',19)}<span>${tr('Menú','Menu')}</span></button>
  <div class="mobilebrand">${brand}</div><button class="finder" type="button" data-act="find" aria-label="${t('search')}">${icon('Search',18)}<span>${tr('Buscar en Luna','Search Luna')}</span><kbd>Ctrl K</kbd></button>
  <div class="right"><button type="button" class="language-switch" title="${langLabel}" aria-label="${langLabel}" data-act="lang">${icon('Languages',17)}<span>${tr('EN','ES')}</span></button>
@@ -1505,10 +1952,10 @@ function render(db,s){
    s.singleTab?`<div class="warning">${tr('Para evitar perder cambios, guarda desde una sola pestaña en este navegador.','Use one tab at a time in this browser to avoid losing changes.')}</div>`:''}
  <div class="pagehead"><h1 tabindex="-1">${homePage?t('today'):t(p)}</h1>${primaryAction}<p class="purpose">${homePage?`<span>${date}</span> `:''}${purpose(p)}</p></div>
  ${homePage?home(db,s):p==='calendar'?calendar(db,s):p==='finances'?finances(db,s):directory(db,s)}</main>
- <nav class="mobile" aria-label="${t('nav')}">${order.slice(0,2).map(nav).join('')}<button class="ib" type="button" data-act="quick" aria-label="${t('new')}">${icon('Plus',21)}<span>${t('new')}</span></button>${order.slice(2,4).map(nav).join('')}</nav>`
+ <nav class="mobile" aria-label="${t('nav')}">${s.prefs.pins.slice(0,2).map(nav).join('')}<button class="ib" type="button" data-act="quick" aria-label="${t('new')}">${icon('Plus',21)}<span>${t('new')}</span></button>${s.prefs.pins.slice(2,4).map(nav).join('')}</nav>`
 }
 
-return {calendarDays,stepDate,jobEntry,invoiceEntry,estimateEntry,matchesRecord,matchesWords,get sections(){return sections},get btn(){return btn},get ib(){return ib},invoiceBadges,get pill(){return pill},get empty(){return empty},get kv(){return kv},get pair(){return pair},get hint(){return hint},get row(){return row},get box(){return box},get tile(){return tile},get options(){return options},get field(){return field},get select(){return select},get input(){return input},get num(){return num},get group(){return group},get view(){return view},get customer(){return customer},get isVisit(){return isVisit},get jobKind(){return jobKind},get moneyBox(){return moneyBox},norm,get listing(){return listing},get events(){return events},get list(){return list},get render(){return render},get icon(){return icon}}})();
+return {filtered,calendarDays,stepDate,jobEntry,invoiceEntry,estimateEntry,matchesRecord,matchesWords,get sections(){return sections},get btn(){return btn},get ib(){return ib},invoiceBadges,get pill(){return pill},get empty(){return empty},get kv(){return kv},get pair(){return pair},get hint(){return hint},get row(){return row},get box(){return box},get tile(){return tile},get options(){return options},get field(){return field},get select(){return select},get input(){return input},get num(){return num},get group(){return group},get view(){return view},get customer(){return customer},get isVisit(){return isVisit},get jobKind(){return jobKind},get moneyBox(){return moneyBox},norm,get listing(){return listing},get events(){return events},get list(){return list},get render(){return render},get icon(){return icon}}})();
 mods.forms=(()=>{
 const {today,shift,by,amount,cents,due,paid,invoiceState,sameRecipient,documentItems,readyToSchedule,readyToBill,canComplete,categories,quote,costTotal,performance,lineTotal,targetPrice}=mods.model;
 const {t,tr,txt,esc,loc,when,fmt,clock,money,pct,freq}=mods.locale;
@@ -1575,13 +2022,19 @@ function clientDetail(db,x){
  const history=['jobs','visits','estimates','invoices'].flatMap(p=>related(p)
    .filter(r=>![upcoming,open,unbilled,estimates].some(group=>group.includes(r)))
    .map(r=>({date:r.done||r.date,html:listing(db,p,r)}))).sort((a,b)=>b.date.localeCompare(a.date));
+ const dueFirst=open.find(i=>invoiceState(i).overdue);
+ const ready=estimates.find(e=>readyToSchedule(db,e)),next=upcoming[0];
+ const nudge=dueFirst?row(view('invoices',dueFirst.id),tr('Revisar saldo vencido','Review overdue balance'),dueFirst.id+' · '+fmt(dueFirst.due),money(due(dueFirst)),icon('Clock')):
+ unbilled.length?row('newInv:'+unbilled[0].id,t('toBill'),txt(unbilled[0].title),money(unbilled[0].price),icon('ReceiptText')):
+ ready?row('convert:'+ready.id,t('ready'),txt(ready.title),ready.id,icon('CalendarPlus')):
+ next?row(view(next.id.startsWith('A')?'visits':'jobs',next.id),txt(next.title),fmt(next.date),clock(next.time),icon('Clock')):'';
  const contact=(name,v,tag,attr)=>v?`<${tag} class="contact" ${attr}>${icon(name,19)}<span class="grow">${esc(v)}</span>${icon('ArrowUpRight',16)}</${tag}>`:'';
  const contactInfo=contact('MapPin',x.address,'button','type="button" data-act="maps:'+x.id+'"')+
    contact('Phone',x.phone,'a','href="tel:'+x.phone.replace(/[^+0-9]/g,'')+'"')+contact('Mail',x.email,'a','href="mailto:'+esc(x.email)+'"');
  const visit=v=>listing(db,v.id.startsWith('A-')?'visits':'jobs',v);
  const balance=open.reduce((n,i)=>n+due(i),0);
  const billing=open.map(i=>mods.ui.invoiceEntry(db,i)).join('')+unbilled.map(j=>mods.ui.jobEntry(db,j)).join('');
- return subtitle(x.name,pill(x.status))+
+ return subtitle(x.name,pill(x.status))+(nudge?`<div class="nudge">${nudge}</div>`:'')+
    (contactInfo?`<div class="contacts">${contactInfo}</div>`:hint(tr('Edita el contacto para agregar dirección, teléfono o correo.','Edit the contact to add an address, phone or email.')))+
    (x.notes?hint(txt(x.notes)):'')+
    actions(primary('newEst:'+x.id,'newEst','FileText'),btn('newJob:'+x.id,'newJob','BriefcaseBusiness'),btn('newVisit:'+x.id,'newVisit','CalendarPlus'),btn('newClient:'+x.id,tr('Editar contacto','Edit contact'),'Pencil'))+
@@ -1603,14 +2056,35 @@ function recipientNote(db,x){
    tr('El contacto cambió. Edita y guarda el presupuesto para actualizar los datos del destinatario.','The contact has changed. Edit and save this estimate to update the recipient.'):
    tr('El contacto cambió. Este documento conserva los datos de emisión.','The contact changed. This document keeps the original recipient details.'))}</div>`
 }
+// Only use explicit record links. Standalone jobs never inherit a guessed estimate.
+function journey(db,type,x){
+ const job=type==='jobs'?x:type==='estimates'?db.jobs.find(j=>j.estimate===x.id):by(db,'jobs',x.job);
+ const estimate=type==='estimates'?x:by(db,'estimates',job?.estimate);
+ const visit=by(db,'visits',estimate?.visit);
+ const bill=type==='invoices'?x:job&&db.invoices.find(i=>i.job===job.id);
+ const step=(kind,item,label,detail)=>{
+   if(!item)return '';
+   const body=`<small>${t(label)} <span>· ${esc(item.id)}</span></small><strong>${detail}</strong>`;
+   return kind===type?`<span aria-current="step">${body}</span>`:
+   `<button type="button" data-act="${view(kind,item.id)}">${body}${icon('ArrowUpRight',14)}</button>`
+ };
+ if(!visit&&!job&&!bill||!estimate&&!bill)return '';
+ return `<nav class="journey" aria-label="${tr('Registros vinculados','Linked records')}">
+   ${visit&&visit.client===estimate.client?step('visits',visit,'appointment',fmt(visit.date)):''}
+   ${step('estimates',estimate,'estimate',estimate?t(estimate.status):'')}
+   ${step('jobs',job,'job',job?.done?t('done'):job?fmt(job.date):'')}
+   ${step('invoices',bill,'invoice',bill&&due(bill)?money(due(bill))+' '+tr('pendiente','due'):t('paid'))}
+ </nav>`
+}
+
 function estDetail(db,e){
  const q=quote(e.lines,e.rate),job=db.jobs.find(x=>x.estimate===e.id);
  const next=job?tr('Trabajo vinculado','Linked job')+' · '+job.id:
    e.status==='accepted'?tr('Ya está aceptado. Elige la fecha y el equipo para crear el trabajo.','Accepted. Schedule the work with the agreed price and costs.'):
    e.status==='pending'?tr('Revisa el PDF. Registra la decisión del cliente cuando recibas su respuesta.','Review the PDF. When the customer responds, record their decision.'):
    tr('Vuelve a pendiente si necesitas revisarlo.','Return to pending to revise this estimate.');
- return subtitle(e.title,pill(e.status))+hint(next)+issued(e)+recipientNote(db,e)+kv('issued',fmt(e.date))+
- e.lines.map(l=>kv(txt(l.name)+' · '+l.qty/100+' × '+money(l.price),money(lineTotal(l)))).join('')+kv('total',money(q.price),'em')+
+ return subtitle(e.title,pill(e.status))+journey(db,'estimates',e)+(job?'':hint(next))+issued(e)+recipientNote(db,e)+kv('issued',fmt(e.date))+
+ documentItems(db,e).map(l=>kv(txt(l.name)+' · '+l.qty/100+' × '+money(l.price),money(lineTotal(l)))).join('')+kv('total',money(q.price),'em')+
  actions(...(job?[primary(view('jobs',job.id),'seeJob','BriefcaseBusiness')]:e.status==='pending'?[primary('mark:accepted:'+e.id,'accept','Check'),btn('mark:rejected:'+e.id,'reject','X'),btn('editEst:'+e.id,tr('Revisar presupuesto','Edit estimate'),'Pencil')]:[e.status==='accepted'?primary('convert:'+e.id,'convert','CalendarPlus'):'',btn('mark:pending:'+e.id,'reopen')]))+
  
  docButtons('estimates',e.id)+
@@ -1619,7 +2093,7 @@ function estDetail(db,e){
 }
 function invoiceDetail(db,i){
  const j=by(db,'jobs',i.job);
- return subtitle(i.issuedTitle||j.title,invoiceBadges(i))+issued(i)+recipientNote(db,i)+group(pair('issued',fmt(i.date)),pair('dueDate',fmt(i.due)))+
+ return subtitle(i.issuedTitle||j.title,invoiceBadges(i))+journey(db,'invoices',i)+issued(i)+recipientNote(db,i)+group(pair('issued',fmt(i.date)),pair('dueDate',fmt(i.due)))+
  `<div class="tinted">${kv('total',money(i.total))}${kv('received',money(paid(i)))}<div class="meter"><i style="width:${100*paid(i)/i.total}%"></i></div>${kv('balance',money(due(i)),'em')}</div>`+
  actions(due(i)?primary('newPay:'+i.id,'newPay','HandCoins'):'',btn(view('jobs',j.id),'seeJob','BriefcaseBusiness'))+docButtons('invoices',i.id)+
  `<section class="payment-log">${title('payments')}${paymentRows(i)||hint(tr('Aún no hay pagos. Registra solo lo que ya recibiste.','No payments yet. Record only money already received.'))}</section>`+
@@ -1644,8 +2118,9 @@ function estimateBuilder(db,e,customerId){
  <div data-templates>${estimateTemplates(db,e?.id)}</div>
  <small class="qe-source" hidden role="status"></small>
  ${input(tr('Nombre del trabajo','Project name'),'title',e?.title,'text','required placeholder="'+tr('Ej. Renovación del jardín','e.g. Front yard renovation')+'"')}
- <div><h3>${tr('Precios para el cliente','Customer pricing')}</h3>${hint(tr('El cliente verá estas partidas. Ingresa tus costos en el siguiente paso.','These items appear on the estimate. Enter your costs in the next step.'))}</div></div>
+ <div><h3>${tr('Precios para el cliente','Customer pricing')}</h3>${hint(tr('Elige qué mostrar. Los costos privados van después.','Choose what to show. Enter private costs next.'))}</div></div>
  <div class="qe-set" data-qs="2" hidden><div class="qe-notice"><h3>${tr('Solo para Luna','For Luna only')}</h3>${hint(tr('Los costos no aparecen en el PDF ni cambian el precio al cliente. Confirma el costo de cada partida.','Costs stay off the PDF and never change your customer’s price. Check each item’s cost.'))}</div></div>
+ <div data-qs="1" class="public-choice">${select(tr('En el PDF','On the PDF'),'presentation',{items:tr('Precios por servicio','Itemized prices'),single:tr('Solo nombre y precio total','Project name and total only')},e?.bundle?'single':'items')}<small data-summary-only hidden>${tr('Las partidas siguientes serán privadas.','The line breakdown below will stay private.')}</small></div>
  <div id="lines" data-qs="12">${e?e.lines.map(line).join(''):line()}</div>
  <div class="qe-set" data-qs="1">${btn('addLine',tr('Agregar otro servicio o material','Add another service or material'),'Plus')}</div>
  <div class="qe-set" data-qs="2" hidden>
@@ -1666,6 +2141,8 @@ function line(l={kind:'labor',qty:100}){
  </div></fieldset>`
 }
 function liveQuote(form){
+ const bundled=form.elements.presentation.value==='single';
+ form.querySelector('[data-summary-only]').hidden=!bundled;
  const fields=[...form.querySelectorAll('.qe-line')];
  const total=form.querySelector('.qe-total');
  if(total)total.textContent='—';
@@ -1747,44 +2224,79 @@ function paymentSummary(i,value,method,date){
  const match=i.payments.some(p=>p.value===value&&p.date===date&&p.method===method);
  return `<strong>${esc(i.customer.name)} · ${i.id}</strong><br>${money(value)} · ${t(method)} · ${fmt(date)}<br>${t('balance')} ${money(due(i))} → <strong>${money(left)}</strong><br>${match?'<br><strong>'+duplicateNotice()+'</strong><br>':''}<small>${t('detailsPay')}</small>`
 }
-function calcPanel(){
- const optional=(label,name,max=999999.99)=>num(label,name,'',0,max,'');
- return ['calc',`<div class="calc-help">${hint(tr('Anota tus costos y elige el margen que quieres ganar. Puedes pasar el resultado a un presupuesto.','Enter your costs and choose a profit margin. You can use the result in an estimate.'))}
-  <small id="calc-status" role="status">${tr('El borrador se guarda en esta pestaña.','This tab keeps your draft.')}</small></div><div class="fin-calc">
-  <div class="fin-params">
-   <div class="spread"><h3>${tr('Costos internos','Internal costs')}</h3>${btn('finClear',tr('Limpiar','Clear'),'RotateCcw','link')}</div>
-   ${group(num(tr('Horas totales','Total labor hours'),'laborHours','',0,10000,''),num(tr('Costo por hora ($)','Hourly cost ($)'),'cost','',0,999999.99,''))}
-   ${group(optional(t('materials')+' ($)','supplies'),optional(tr('Otros costos ($)','Other costs ($)'),'misc'))}
-   ${optional(t('overhead')+' (%)','overheadPct',1000)}
-   <small>${tr('Se aplica a mano de obra, materiales y otros costos.','Applied to labor, materials and other costs.')}</small>
-   <h3>${tr('Fijar el precio','Set the price')}</h3>
-   ${group(select(tr('Calcular por','Price by'),'mode',labels(['margin','markup'])),num('rate','rate',25,0,10000))}
-   <div class="fin-presets">${[15,25,35,50].map(n=>btn('rate:'+n,n+'%')).join('')}</div>
-   <small id="fin-mode"></small>
-   ${optional(tr('Comparar otro precio ($)','Compare another price ($)'),'testPrice')}
+function calcPanel(db){
+ const cash=(label,name)=>num(label,name,'',0,999999.99,'');
+ return ['calc',`<div class="price-head spread"><small id="calc-status" role="status">${tr('Borrador de esta pestaña','Draft in this tab')}</small>${btn('finClear',tr('Limpiar','Clear'),'RotateCcw','link')}</div>
+ <div class="fin-calc"><div class="fin-params">
+  <div class="spread"><h3>${icon('UsersRound')} ${t('labor')}</h3>
+   <select aria-label="${tr('Cálculo de mano de obra','Labor entry')}" name="basis">
+    <option value="hours">${tr('Por hora','By hour')}</option><option value="flat">${tr('Costo total','Flat cost')}</option>
+   </select></div>
+  <div class="price-hours grid">
+   ${input(tr('Personas','People'),'workers',1,'number','min="1" max="999" step="1" inputmode="numeric" required')}
+   ${num(tr('Horas c/u','Hours each'),'laborHours','',0,10000,'')}
+   ${cash(tr('$/hora c/u','$/hr each'),'cost')}
   </div>
+  <div class="price-flat" hidden>${cash(tr('Costo laboral ($)','Labor cost ($)'),'flatCost')}</div>
+  <h3>${icon('Shovel')} ${tr('Gastos del trabajo','Job expenses')}</h3>
+  ${group(cash(t('materials')+' ($)','supplies'),cash(tr('Equipo ($)','Equipment ($)'),'equipment'))}
+  <div data-parts></div><small class="material-note">${tr('Se suman al importe de materiales. No incluyas el mismo gasto dos veces.','These items add to Materials. Count each expense once.')}</small>${btn('addPart',tr('Añadir por cantidad','Add by quantity'),'Plus','link')}
+  ${group(cash(tr('Otros ($)','Other ($)'),'misc'),num(tr('Gastos generales (%)','Overhead (%)'),'overheadPct','',0,1000,''))}
+  <small>${tr('El porcentaje se aplica a todos los costos directos.','Overhead applies to all direct costs.')}</small>
+  <h3>${icon('TrendingUp')} ${tr('Objetivo de ganancia','Profit target')}</h3>
+  ${group(select(tr('Calcular por','Price by'),'mode',labels(['margin','markup'])),num('rate','rate',25,0,10000))}
+  <div class="fin-presets">${[15,25,35,50].map(n=>btn('rate:'+n,n+'%')).join('')}</div>
+  <small id="fin-mode"></small>
+ </div><div class="price-results">
   <div id="preview" aria-live="polite"></div>
- </div>
+  ${cash(tr('Comparar otro precio ($)','Compare another price ($)'),'testPrice')}
+  <div id="compare" aria-live="polite"></div>
+  <details class="project-context"><summary>${tr('Personalizar presupuesto','Customize estimate')}</summary>
+   ${input(tr('Trabajo','Project'),'project')}
+   ${select('customer','buyer',{'':tr('Elegir después','Choose later'),...Object.fromEntries(db.clients.map(c=>[c.id,c.name+' · '+c.id]))})}
+   <div data-last-job></div>
+   ${select(tr('El cliente verá','Customer sees'),'presentation',{items:tr('Precios por servicio','Itemized prices'),single:tr('Un precio por el trabajo','One project price')})}
+  </details>
+ </div></div>
  <div class="fin-use"><small id="fin-target"></small>
    <button type="button" class="btn" data-act="calcIssue" hidden>${tr('Revisar campo','Check field')}</button>
-   ${primary('finEstimate:target',tr('Usar en presupuesto','Use in estimate'),'FileText')}</div>`];
+   ${primary('finEstimate:target',tr('Usar en presupuesto','Use in estimate'),'FileText')}</div>`]
 }
+function materialPart(i){
+ return `<div class="material-part"><div class="spread">${input(tr('Material','Material'),'partName'+i)}${ib('removePart:'+i,'Trash2','remove')}</div>
+ ${group(num('qty','partQty'+i,1,0.01,10000),num(tr('$/unidad','$/unit'),'partUnit'+i,'',0.01))}<small></small></div>`
+}
+
 // Keep the direct cost breakdown and use the same cents rounding as saved estimates.
 function pricing(form){
- const f=Object.fromEntries(new FormData(form));
- for(const field of form.querySelectorAll('input[type=number]')){
+ for(const field of form.querySelectorAll('input[type=number]:enabled')){
+   if(field.name==='workers'&&!field.validity.valid)return {field,error:tr('Indica de 1 a 999 personas.','Enter 1–999 people, in whole numbers.')};
    const v=field.validity;
    if(v.rangeOverflow||v.rangeUnderflow)return {field,error:tr('Ingresa un valor entre ','Enter a value between ')+field.min+tr(' y ',' and ')+field.max+'.'};
+   if(v.valueMissing&&field.name.startsWith('part'))return {field,error:tr('Ingresa la cantidad y el precio por unidad.','Enter quantity and unit cost for this material.')};
    if(v.valueMissing&&!v.badInput)return {field,error:tr('Ingresa un porcentaje o elige uno de los botones.','Enter a percentage or choose a preset.')};
    if(!v.valid||/[eE]/.test(field.value)||/\.\d{3}/.test(field.value))return {field,error:tr('Usa un número con hasta dos decimales, como 15.25.','Use a number with up to two decimals, like 15.25.')};
  }
- const hours=cents(f.laborHours),hourly=cents(f.cost);
- if(!!hours!==!!hourly)return hours
+ const f=Object.fromEntries(new FormData(form)),flat=f.basis==='flat';
+ const workers=flat?1:Number(f.workers),hours=cents(f.laborHours),hourly=cents(f.cost);
+ if(!flat&&!!hours!==!!hourly)return hours
    ?{field:form.elements.cost,error:tr('Ingresa el costo por hora o borra las horas.','Enter the hourly cost or clear the hours.')}
    :{field:form.elements.laborHours,error:tr('Ingresa las horas o borra el costo por hora.','Enter the hours or clear the hourly cost.')};
  const overhead=cents(f.overheadPct),rate=cents(f.rate);
- const entries=[['labor',lineTotal({qty:hours,price:hourly})],['materials',cents(f.supplies)],['other',cents(f.misc)]];
- const lines=entries.filter(([,cost])=>cost).map(([kind,cost])=>({kind,cost,qty:100,price:0,name:kind==='other'?tr('Otros servicios','Other services'):t(kind)}));
+ const lines=[];
+ const add=(kind,cost,name)=>{if(cost)lines.push({kind,cost,qty:100,price:0,name})};
+ add('labor',flat?cents(f.flatCost):lineTotal({qty:hours*workers,price:hourly}),t('labor'));
+ add('materials',cents(f.supplies),t('materials'));
+ for(const el of form.querySelectorAll('.material-part')){
+   const [label,qty,unit]=el.querySelectorAll('input');
+   const value=lineTotal({qty:cents(qty.value),price:cents(unit.value)});
+   if(!value)return {field:unit,error:tr('El importe debe ser de al menos un centavo.','Use a line total of at least one cent.')};
+   el.querySelector('small').textContent=qty.value+' × '+money(cents(unit.value))+' = '+money(value);
+   add('materials',value,label.value.trim()||t('materials'))
+ }
+ add('other',cents(f.equipment),tr('Equipo','Equipment'));
+ add('other',cents(f.misc),tr('Otros servicios','Other services'));
+
  const q=quote(lines,overhead),price=targetPrice(q.cost,rate,f.mode);
  if(price===null)return {field:form.elements.rate,error:tr('El margen debe ser menor al 100%.','Margin must be below 100%.')};
  if(!q.cost)return {field:form.elements.supplies,error:tr('Agrega un costo para calcular el precio.','Enter a cost to calculate a price.')};
@@ -1802,6 +2314,12 @@ function priceLines(plan,price){
  })
 }
 function calculator(form){
+ const flat=form.elements.basis.value==='flat';
+ for(const [selector,hide] of [['.price-hours',flat],['.price-flat',!flat]]){
+   const row=form.querySelector(selector);row.hidden=hide;row.querySelectorAll('input').forEach(el=>el.disabled=hide)
+ }
+ form.querySelectorAll('.material-part small').forEach(el=>el.textContent='');
+ form.querySelector('#compare').innerHTML='';
  const use=form.querySelector('[data-act="finEstimate:target"]'),summary=form.querySelector('#fin-target');
  const repair=form.querySelector('[data-act=calcIssue]');
  repair.hidden=true;use.hidden=false;use.disabled=true;summary.textContent='';
@@ -1809,9 +2327,9 @@ function calculator(form){
  if(before){before.removeAttribute('aria-describedby');before.removeAttribute('aria-invalid')}
  form.querySelector('#calcIssue')?.remove();
  const clear=form.querySelector('[data-act=finClear]'),f=form.elements;
- const empty=['laborHours','cost','supplies','misc','overheadPct','testPrice'].every(name=>f[name].value===''&&f[name].validity.valid)
-    &&f.rate.validity.valid&&(f.mode.value!=='margin'||Number(f.rate.value)<100);
- clear.disabled=empty&&f.rate.value==='25'&&f.mode.value==='margin';
+ const empty=!form.querySelector('.material-part')&&['laborHours','cost','flatCost','supplies','equipment','misc','overheadPct','testPrice'].every(name=>f[name].disabled||f[name].value===''&&f[name].validity.valid)
+    &&f.rate.validity.valid&&(flat||f.workers.validity.valid)&&(f.mode.value!=='margin'||Number(f.rate.value)<100);
+ clear.disabled=empty&&f.workers.value==='1'&&!flat&&!f.buyer.value&&!f.project.value&&f.presentation.value==='items'&&f.rate.value==='25'&&f.mode.value==='margin'&&!f.flatCost.value&&!f.laborHours.value&&!f.cost.value;
  if(empty){
    summary.textContent=tr('Sin costos','No costs yet');
    form.querySelector('#fin-mode').textContent=f.mode.value==='margin'?tr('Margen = ganancia ÷ precio.','Margin = profit ÷ price.'):tr('Recargo = ganancia ÷ costo.','Markup = profit ÷ cost.');
@@ -1840,15 +2358,17 @@ function calculator(form){
   <small>${delta?money(Math.abs(delta))+' '+(delta>0?tr('por encima del objetivo','above target'):tr('por debajo del objetivo','below target')):tr('Coincide con el objetivo','Matches target')}</small>
   ${p.test>0&&delta!==0?btn('finEstimate:test',tr('Presupuestar ','Use ')+money(p.test)+tr('',' in estimate'),'FileText'):''}
  </div>`;
- return `<section class="moneycard fin-quote"><small>${tr('Precio al cliente','Customer price')}</small><div class="big">${money(p.price)}</div>
- <div>${pair('profit',money(perf.profit))}${pair('margin',pct(perf.margin))}${pair('markup',pct(perf.markup))}</div></section>
- ${cmp}
- <section class="fin-break"><h3>${tr('Costo interno','Internal cost')}</h3>
- ${categories.map(k=>kv(k,money(p.costs[k]))).join('')}${kv(tr('Punto de equilibrio','Break-even price'),money(p.cost),'em')}
- </section>
- <small>${tr('El presupuesto distribuirá el precio entre los servicios. Revisa sus nombres y precios antes de guardar. Los costos quedan privados.','The estimate splits the price across services. Review their names and prices before saving. Costs stay private.')}</small>`
+ summary.innerHTML=`${tr('Precio','Price')} <b>${money(p.price)}</b><span>${t('profit')} ${money(perf.profit)}</span>`;
+ form.querySelector('#compare').innerHTML=cmp;
+ return `<section class="moneycard fin-quote"><small>${tr('Precio recomendado','Recommended price')}</small><div class="big">${money(p.price)}</div>
+ <div class="split-pay"><i style="width:${100*p.cost/p.price}%"></i></div>
+ <div class="price-pair"><div>${pair('cost',money(p.cost))}</div><div>${pair('profit',money(perf.profit))}</div></div>
+ <div class="price-pair">${pair('margin',pct(perf.margin))}${pair('markup',pct(perf.markup))}</div></section>
+ <details class="fin-break"><summary>${tr('Ver costos','Cost breakdown')} · ${money(p.cost)}</summary>
+ ${p.lines.map(l=>kv(esc(l.name),money(l.cost))).join('')}${kv('overhead',money(p.costs.overhead))}
+ ${kv(tr('Punto de equilibrio','Break-even price'),money(p.cost),'em')}
+ </details>`
 }
-
 
 function docView(db,type,id){
  const x=by(db,type,id),inv=type==='invoices',lines=documentItems(db,x);
@@ -1856,6 +2376,7 @@ function docView(db,type,id){
  const detail=inv?kv('dueDate',fmt(x.due))+kv('service',fmt(x.serviceDate||job.date))+
     kv('reference',[x.job,job.estimate].filter(Boolean).join(' / ')):'';
  return `<div class="sheet"><div class="spread"><b>LUNA</b><strong>${t(inv?'invoice':'estimate')} · ${id}</strong></div>
+   <div class="doc-head"><div><small>${inv?t('balance'):tr('Total estimado','Estimated total')}</small><b>${money(inv?due(x):quote(x.lines,x.rate).price)}</b></div>${inv?invoiceBadges(x):''}</div>
    ${issued(x)}${kv('issued',fmt(x.date))}${detail}<h3>${txt(inv?x.issuedTitle||job.title:x.title)}</h3>
    ${lines.map(l=>kv(txt(l.name)+' · '+l.qty/100+' × '+money(l.price),money(lineTotal(l)))).join('')}
    ${kv('total',money(inv?x.total:quote(x.lines,x.rate).price),'em')}
@@ -1884,10 +2405,11 @@ function orderPanel(prefs,ui={},db){
  const entry=(k,i,content,cl='')=>`<button type="button" class="lay-tile ${cl}" data-id="${k}" data-act="layout:select:${k}" draggable="true" aria-pressed="${selected===k}" aria-label="${i+1}. ${t(k)}"><span class="lay-num">${k===selected?icon('Check',15):i+1}</span>${content}</button>`;
  let board='';
  if(home){
-  const icons={agenda:'CalendarDays',summary:'Wallet',pendingTasks:'ListChecks',nextVisits:'Clock'};
+  const icons={routeCard:'MapPin',billingCard:'ReceiptText',agenda:'CalendarDays',summary:'Wallet',pendingTasks:'ListChecks',nextVisits:'Clock'};
   const now=today(),events=db?mods.model.schedule(db):[];
   const waiting=db?events.filter(x=>x.date<now&&!x.done&&!x.follow).length+db.jobs.filter(j=>j.done&&!db.invoices.some(i=>i.job===j.id)).length+db.estimates.filter(x=>x.status==='pending'||readyToSchedule(db,x)).length+db.invoices.filter(due).length+db.clients.filter(c=>c.follow).length:0;
   const hints={
+   routeCard:t('route'),billingCard:t('toBill'),
    agenda:events.filter(e=>e.date===now).length+tr(' en la agenda',' scheduled'),
    nextVisits:events.filter(e=>e.id.startsWith('A')&&e.date>now&&!e.done).length+tr(' próximas',' upcoming'),
    pendingTasks:waiting+tr(' pendientes',' to review'),
@@ -1901,10 +2423,7 @@ function orderPanel(prefs,ui={},db){
  }else{
   const short={estimates:tr('Presup.','Est.'),clients:tr('Clientes','Clients'),calendar:tr('Agenda','Calendar')};
   const nav=(k,i)=>entry(k,i,icon(sections[k],21)+`<b class="layout-name">${i<4&&short[k]?`<span class="lay-full">${t(k)}</span><span class="lay-short">${short[k]}</span>`:t(k)}</b>`);
-  board=`<h3>${tr('Barra del móvil','Phone bar')}</h3>
-  <div class="lay-bar">${items.slice(0,2).map(nav).join('')}<span class="lay-plus">${icon('Plus',23)}<small>${t('new')}</small></span>${items.slice(2,4).map((k,i)=>nav(k,i+2)).join('')}</div>
-  <h3>${tr('En el menú','In the menu')}</h3><div class="lay-menu">${items.slice(4).map((k,i)=>nav(k,i+4)).join('')}</div>
-  ${commands}<p class="hint">${tr('Los siete accesos siguen este orden en el menú lateral. Crear siempre va en el centro del móvil.','All seven shortcuts follow this order in the sidebar. Create stays in the center on phones.')}</p>`;
+  board=`<h3>${tr('Menú lateral','Sidebar order')}</h3><div class="lay-menu">${items.map(nav).join('')}</div>${commands}${btn('pins','pinBar','Menu')}`;
  }
  return `<section class="lay-edit">${tabs}
   <div class="lay-help" role="status">${active?`<b>${t(selected)}. </b>`:''}${prompts}${home&&!active&&items.length>1?' '+tr('Toca una tarjeta para ver más opciones.','Tap one for more options.'):''}</div>
@@ -1990,7 +2509,7 @@ function jcJobDetail(db,j){
    !inv?[primary('newInv:'+j.id,'gen','ReceiptText')]:
    [remaining?primary('newPay:'+inv.id,'newPay','HandCoins'):'',btn(view('invoices',inv.id),'seeInv','ReceiptText',remaining?'':'primary')];
  const schedule=[fmt(j.date)+' · '+clock(j.time),j.minutes&&j.minutes+' min',esc(j.crew||'')].filter(Boolean).join(' · ');
- return subtitle(j.title,pill(j.done?'done':'scheduled'))+
+ return subtitle(j.title,pill(j.done?'done':'scheduled'))+journey(db,'jobs',j)+
    fieldContact(db,j)+
    `<section class="jc-context">
     <div>${schedule}${j.series?`<small>${freq(j.repeat)} · ${t('visit')} ${j.visit} / ${j.count}</small>`:''}${j.done?`<small>${t('finished')} · ${fmt(j.done)}</small>`:''}</div>
@@ -2101,7 +2620,8 @@ function jcPlanPreview(form){
 function jobDetail(db,j,isAppt){
  if(!isAppt)return jcJobDetail(db,j);
  const future=j.date>today();
- return subtitle(j.title,pill(j.done?'done':'scheduled'))+fieldContact(db,j)+
+ const linked=db.estimates.filter(e=>e.visit===j.id&&e.client===j.client);
+ return subtitle(j.title,pill(j.done?'done':'scheduled'))+linked.map(e=>row(view('estimates',e.id),txt(e.title),e.id,pill(e.status),icon('FileText'))).join('')+fieldContact(db,j)+
    kv('date',fmt(j.date)+' · '+clock(j.time))+(j.minutes?kv('duration',j.minutes+' min'):'')+
    (j.crew?kv('crew',esc(j.crew)):'')+(j.done?kv('finished',fmt(j.done)):'')+
    (j.notes?title('instructions')+hint(txt(j.notes)):'')+
@@ -2111,13 +2631,28 @@ function jobDetail(db,j,isAppt){
 }
 // The planner compares local wall-clock times. Missing durations are points,
 // not invented 30- or 60-minute assignments. Adjacent intervals do not clash.
-function planning(x={}){
-  const optional=t('optional');
-  return group(
-    input('duration','minutes',x.minutes||'','number','step="1" min="1" max="1440" inputmode="numeric" placeholder="'+optional+'"'),
-    input('crew','crew',x.crew||'','text','placeholder="'+optional+'"')
-  )+'<section class="daycheck" aria-label="'+t('schedule')+'" data-planner></section>';
+function clashes(list){
+ const work=list.filter(x=>!x.done&&!x.follow&&x.time);
+ return work.some((x,i)=>work.slice(i+1).some(y=>!(planningName(x.crew)&&planningName(y.crew)&&planningName(x.crew)!==planningName(y.crew))&&
+   planningOverlap(planningMinute(x.time),Number(x.minutes)||0,{start:planningMinute(y.time),length:Number(y.minutes)||0})))
 }
+function planning(x={}){
+  return group(
+    input('duration','minutes',x.minutes||'','number','step="1" min="1" max="1440" inputmode="numeric" placeholder="'+t('optional')+'"'),
+    input('crew','crew',x.crew||'','text','placeholder="'+t('optional')+'"')
+  )+`
+  <div class="durations">${[30,60,90,120].map(n=>btn('duration:'+n,n+' min')).join('')}</div>
+  <div data-history></div><section class="daycheck" aria-label="${t('schedule')}" data-planner></section>`;
+}
+function previousVisit(db,form,req){
+ const [act,id]=req.split(':');
+ if(!['newJob','newVisit','convert'].includes(act))return;
+ const source=by(db,'estimates',id),customer=source?.client||selectedCustomer(db,form)?.id;
+ const title=planningName(form.elements.title?.value||loc(source?.title||''));
+ if(!customer||!title)return;
+ return (act==='newVisit'?db.visits:db.jobs).filter(x=>x.client===customer&&x.date<=today()&&x.done&&planningTitles(x.title).includes(title)&&(x.minutes||x.crew)).sort((a,b)=>b.date.localeCompare(a.date))[0]
+}
+
 const planningMinute=time=>/^([01]\d|2[0-3]):[0-5]\d$/.test(time)?60*Number(time.slice(0,2))+Number(time.slice(3)):null;
 const planningTime=n=>[Math.floor(n/60)%24,n%60].map(i=>String(i).padStart(2,'0')).join(':');
 const planningName=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase().replace(/\s+/g,' ');
@@ -2189,6 +2724,11 @@ function planCheck(db,form,req){
 function planUpdate(db,form,req){
   const host=form?.querySelector('[data-planner]');
   if(!host)return;
+  const prev=previousVisit(db,form,req),f=form.elements;
+  const history=form.querySelector('[data-history]');
+  const info=prev&&[!f.minutes.value&&prev.minutes?prev.minutes+' min':'',!f.crew.value&&esc(prev.crew)].filter(Boolean).join(' · ');
+  history.innerHTML=info?btn('applyPrior:'+prev.id,tr('Repetir','Reuse')+' '+info+' · '+fmt(prev.date),'Repeat'):'';
+  form.querySelectorAll('.durations button').forEach(b=>b.setAttribute('aria-pressed',String(+f.minutes.value===+b.dataset.act.split(':')[1])));
   const state=planningAnalysis(db,form,req);
   if(!state)return;
   if(state.invalid){host._plannerHTML=null;host.innerHTML='<div class="dc-alert" role="status">'+esc(state.error)+'</div>';return}
@@ -2216,10 +2756,10 @@ function planUpdate(db,form,req){
     :unknownLength?tr('Sin duración solo se verifica la hora de inicio.','Only start times are checked for entries without a duration.')
     :unknownCrew?tr('Faltan equipos. Confirma quién cubrirá los cruces.','Some crews are unassigned. Confirm coverage for overlaps.')
     :tr('No se incluye el tiempo de traslado.','Travel time is not included.');
-  const caption=count>1?tr('Opciones para las '+count+' visitas','Options for all '+count+' visits'):t('available');
+  const caption=count>1?tr('Opciones para las '+count+' visitas','Options for all '+count+' visits'):tr('Horas sugeridas','Suggested starts');
   const options=suggestions.map(n=>`<button type="button" data-slot="${planningTime(n)}">${clock(planningTime(n))}</button>`).join('');
   const choice=options?`<div class="dc-choice"><strong>${caption}</strong><div class="dc-options">${options}</div></div>`:`<p class="dc-empty">${tr('Sin otras opciones de 7 AM a 6 PM. Prueba otra fecha.','No other suggestions from 7 AM to 6 PM. Try another date.')}</p>`;
-  const html=dayHead+(alert?message+choice+agenda:agenda+choice)+`<p class="dc-help">${certainty}</p>`;
+  const html=dayHead+message+choice+agenda+`<p class="dc-help">${certainty}</p>`;
   if(host._plannerHTML!==html){host.innerHTML=html;host._plannerHTML=html}
   if(!host.dataset.bound){
     host.dataset.bound='1';
@@ -2235,6 +2775,23 @@ function planUpdate(db,form,req){
       }
     });
   }
+}
+
+function preferenceRows(prefs){
+ const setting=(k,cmd,value,choices)=>`<div class="option-set"><h3>${k}</h3><div>${choices.map(([key,label])=>`<button type="button" aria-pressed="${value===key}" data-act="${cmd}:${key}">${label}</button>`).join('')}</div></div>`;
+ return setting(t('appearance'),'theme',prefs.theme,[['light',tr('Claro','Light')],['dark',tr('Oscuro','Dark')],['system',tr('Sistema','System')]])+
+ setting(tr('Vista inicial del calendario','Default calendar view'),'calendarDefault',prefs.calendar,['day','week','month'].map(k=>[k,t(k)]))+btn('pins','pinBar','Menu')
+}
+function quickActions(db,page,date){
+ const open=db.invoices.filter(i=>due(i)),unbilled=db.jobs.filter(j=>readyToBill(db,j)),ready=db.estimates.filter(e=>readyToSchedule(db,e));
+ const options=[['newVisit','CalendarPlus'],['newJob','BriefcaseBusiness'],['newEst','FileText'],['newInv','ReceiptText'],['newClient','UserRoundPlus'],['newPay','HandCoins'],['calc','Calculator']];
+ const suggestions=[];
+ if(unbilled.length)suggestions.push(row(unbilled.length===1?'newInv:'+unbilled[0].id:'go:jobs:unbilled',t('toBill'),unbilled.length===1?txt(unbilled[0].title):t('jobs'),unbilled.length,icon('ReceiptText')));
+ if(ready.length)suggestions.push(row(ready.length===1?'convert:'+ready[0].id:'go:estimates:ready',t('ready'),ready.length===1?txt(ready[0].title):t('estimates'),ready.length,icon('CalendarPlus')));
+ const late=open.filter(i=>invoiceState(i).overdue);
+ if(late.length)suggestions.push(row('go:invoices:overdue',t('overdue'),t('invoices'),money(mods.model.sum(late,due)),icon('Clock')));
+ return (page==='calendar'?hint(fmt(date)):'' )+`<div class="quick-grid">${options.map(([k,ic])=>btn(k,k==='newClient'?'contactAdd':k,ic)).join('')}</div>`+
+ (suggestions.length?title(tr('Para revisar','Worth reviewing'))+suggestions.slice(0,2).join(''):'')
 }
 
 function panel(db,request,date,undo,prefs,currentPage){
@@ -2254,16 +2811,30 @@ function panel(db,request,date,undo,prefs,currentPage){
   switch(act){
 
     case 'find':return ['search',`<label class="search">${icon('Search',18)}<input id="find" placeholder="${tr('Nombre, dirección, servicio o número','Name, address, service or ID')}" type="search" aria-label="${t('search')}"></label><div id="findResults"></div>`];
-    case 'more':return ['nav',`<div class="navgrid">${prefs.nav.map(k=>`<button type="button" class="btn" data-act="go:${k}" ${k===currentPage?'aria-current="page"':''}>${icon(sections[k],19)}${t(k)}</button>`).join('')}${btn('settings','settings','Settings')}</div>`+btn('arrange','arrange','ListFilter')];
+    case 'more':{
+      const nav=keys=>keys.map(k=>`<div class="nav-option"><button type="button" data-act="go:${k}" ${k===currentPage?'aria-current="page"':''}>${icon(sections[k])}${t(k)}</button>
+       <button type="button" data-act="pins:${k}" aria-label="${t('pinBar')} · ${t(k)}">${prefs.pins.includes(k)?'#'+(prefs.pins.indexOf(k)+1):icon('Plus',17)}</button></div>`).join('');
+      return ['nav',`<div class="nav-list"><div class="spread"><small>${tr('Números = posición en la barra','Numbers show phone shortcuts')}</small>${btn('pins','pinBar','Pencil','link')}</div>
+      <h3>${tr('El día a día','Daily work')}</h3>${nav(['home','calendar','jobs'])}
+      <h3>${tr('Clientes y ventas','Customers & sales')}</h3>${nav(['clients','estimates'])}
+      <h3>${tr('Dinero','Money')}</h3>${nav(['invoices','finances'])}
+      <div class="quick-grid">${btn('calc','calc','Calculator')}${btn('route','route','MapPin')}${btn('settings','settings','Settings')}${btn('arrange','arrange','ListFilter')}</div></div>`]
+    }
+    case 'pins':return ['pinBar',id?
+      `<h3>${t(id)}</h3>${hint(tr('Elige una posición. Si ya está en la barra, intercambiará lugares.','Choose a position. Existing shortcuts swap places.'))}${prefs.pins.map((k,i)=>row('pinTo:'+id+':'+i,(i+1)+' · '+t(k),'',k===id?icon('Check'):'',icon(sections[k]))).join('')}`:
+      hint(tr('Elige un destino y su posición. Crear queda en el centro.','Choose a destination and its position. Create stays in the center.'))+prefs.nav.map(k=>row('pins:'+k,t(k),'',prefs.pins.includes(k)?'#'+(prefs.pins.indexOf(k)+1):icon('Plus'),icon(sections[k]))).join('')];
+
     case 'late':return ['late',mods.ui.events(db,db.jobs.concat(db.visits).filter(x=>x.date<today()&&!x.done).sort((a,b)=>a.date.localeCompare(b.date)),true)];
     case 'arrange':return ['arrange',orderPanel(prefs,{},db)];
-    case 'settings':return ['settings',kv('language',mods.locale.lang==='es'?'Español':'English')+actions(btn('lang',mods.locale.lang==='es'?'English':'Español','Languages'),btn('arrange','arrange','ListFilter'))+title('data')+hint(tr('Solo ejemplos. Los registros, las imágenes y los ajustes se guardan en este navegador, sin sincronización ni respaldo. No uses datos reales.','Use samples only. Records, images and preferences stay in this browser without sync or backup. Do not enter real data.'))+hint(tr('No se procesan pagos. Los enlaces de contacto abren aplicaciones externas.','No payments are processed. Contact links open external apps.'))+actions(btn('reset','reset','RotateCcw'),undo?btn('undo','undo','Undo2'):'')];
+    case 'settings':return ['settings',preferenceRows(prefs)+kv('language',mods.locale.lang==='es'?'Español':'English')+actions(btn('lang',mods.locale.lang==='es'?'English':'Español','Languages'),btn('arrange','arrange','ListFilter'))+title('data')+hint(tr('Solo ejemplos. Los registros, las imágenes y los ajustes se guardan en este navegador, sin sincronización ni respaldo. No uses datos reales.','Use samples only. Records, images and preferences stay in this browser without sync or backup. Do not enter real data.'))+hint(tr('No se procesan pagos. Los enlaces de contacto abren aplicaciones externas.','No payments are processed. Contact links open external apps.'))+actions(btn('reset','reset','RotateCcw'),undo?btn('undo','undo','Undo2'):'')];
     case 'document':return ['document',docView(db,id,ref)];
     case 'follow':return ['followTitle',subtitle(c.name)+input('follow','follow',c.follow||today(),'date','required min="2000-01-01" max="2100-12-31"')+hint(tr('El seguimiento aparecerá en la agenda y en pendientes.','This reminder will appear in the schedule and follow-ups.')),'save'];
-    case 'maps':return ['maps',subtitle(c.address)+`<div class="actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.address)}">Google Maps</a><a class="btn" target="_blank" rel="noopener noreferrer" href="https://maps.apple.com/?q=${encodeURIComponent(c.address)}">Apple Maps</a></div>`];
-    case 'calc':return calcPanel();
+    case 'route':return ['route','<section id="route-body"></section>'];
+    case 'maps':return ['maps',subtitle(c.address)+hint(tr('Abre un mapa externo con esta dirección.','Opens an external map with this address.'))+`<div class="actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(c.address)}">Google Maps</a><a class="btn" target="_blank" rel="noopener noreferrer" href="https://maps.apple.com/?daddr=${encodeURIComponent(c.address)}">Apple Maps</a></div>`];
+    case 'calc':return calcPanel(db);
 
-    case 'quick':case 'plan':return [act==='plan'?'plan':'quick',choose(act==='plan'?[['newJob','BriefcaseBusiness'],['newVisit','CalendarDays','lilac']]:[['newClient','UserRoundPlus'],['newJob','BriefcaseBusiness'],['newEst','FileText','amber'],['newVisit','CalendarPlus','lilac'],['newInv','ReceiptText','blue'],['newPay','HandCoins','green'],['calc','Calculator','purple']])];
+    case 'quick':return ['quick',quickActions(db,currentPage,date)];
+    case 'plan':return [act==='plan'?'plan':'quick',choose(act==='plan'?[['newJob','BriefcaseBusiness'],['newVisit','CalendarDays','lilac']]:[['newClient','UserRoundPlus'],['newJob','BriefcaseBusiness'],['newEst','FileText','amber'],['newVisit','CalendarPlus','lilac'],['newInv','ReceiptText','blue'],['newPay','HandCoins','green'],['calc','Calculator','purple']])];
     case 'show':{
       const y=by(db,id,ref);
       if(id==='clients')return ['contact',clientDetail(db,y)];
@@ -2273,8 +2844,8 @@ function panel(db,request,date,undo,prefs,currentPage){
     }
     case 'newClient':return [c?tr('Editar contacto','Edit contact'):'contactAdd',hint(tr('Empieza como prospecto si aún no tiene trabajos. Al programar un trabajo pasará a cliente.','Use Lead for a prospect. Scheduling a job changes their status to Customer.'))+input('name','name',c?.name,'text','required')+input('address','address',c?.address)+group(input('phone','phone',c?.phone,'tel'),input('email','email',c?.email,'email'))+group(select('status','status',labels(['lead','customer','inactive']),c?.status||'lead'),input('follow','follow',c?.follow,'date','min="2000-01-01" max="2100-12-31"'))+textArea('notes',c?.notes),'save'];
     case 'newEst':case 'editEst':{
-      const visit=by(db,'visits',ref);
-      const context=visit&&visit.client===id?`<div data-qs="1" class="visit-reference"><details class="source-visit" data-visit-client="${esc(id)}"><summary>${t('appointment')} · ${esc(c.name)} · ${fmt(visit.date)} · ${t('internal')}</summary>
+      const visit=by(db,'visits',e?.visit||ref);
+      const context=visit&&visit.client===(e?.client||id)?`<div data-qs="1" class="visit-reference"><details class="source-visit" data-visit-client="${esc(visit.client)}"><summary>${t('appointment')} · ${esc(customer(db,visit.client).name)} · ${fmt(visit.date)} · ${t('internal')}</summary>
         <b>${txt(visit.title)}</b>${visit.notes?hint(txt(visit.notes)):''}${hint(tr('Solo como referencia. No se incluye en el documento.','For reference only. Kept off the customer document.'))}</details></div>`:'';
       return [e?tr('Editar presupuesto','Edit estimate'):act,context+estimateBuilder(db,e,id),'save']
     }
@@ -2316,7 +2887,7 @@ function panel(db,request,date,undo,prefs,currentPage){
   }
 }
 
-return {estimateTemplates,orderPanel,selectedCustomer,planCheck,planUpdate,jcUpdate,jcPlanPreview,jcFill,jcBudget,issued,get customerField(){return customerField},get line(){return line},get readLines(){return readLines},invoiceChoices,paymentPreview,paymentSummary,paymentDateHelp,pricing,priceLines,get calculator(){return calculator},get liveQuote(){return liveQuote},get panel(){return panel}}})();
+return {clashes,previousVisit,materialPart,estimateTemplates,orderPanel,selectedCustomer,planCheck,planUpdate,jcUpdate,jcPlanPreview,jcFill,jcBudget,issued,get customerField(){return customerField},get line(){return line},get readLines(){return readLines},invoiceChoices,paymentPreview,paymentSummary,paymentDateHelp,pricing,priceLines,get calculator(){return calculator},get liveQuote(){return liveQuote},get panel(){return panel}}})();
 /* Job-specific, local mockups. The list reads only thumbnails.
    Full previews are stored separately and retrieved one at a time. */
 function gallery(job){return mods.images.markup(job)}
@@ -2681,7 +3252,8 @@ const storage=(()=>{
 })();
 let locks=null,writing=false;
 try{if(!temporary&&navigator.locks?.request)locks=navigator.locks}catch{}
-const s={temporary,singleTab:!locks,prefs:preferences(),range:0,sort:'stage',page:'home',filter:'',query:'',date:M.today(),mode:'week'};
+const s={temporary,singleTab:!locks,prefs:preferences(),range:0,sort:'stage',page:'home',filter:'',query:'',date:M.today(),mode:'week',editing:false,changes:[]};
+s.mode=s.prefs.calendar;
 const backup=M.key+'.before';
 let db,stack=[],dirty=false,timer,currentDay=M.today();
 const here=()=>stack.at(-1)||'';
@@ -2689,19 +3261,78 @@ const costs=f=>Object.fromEntries(M.categories.map(k=>[k,M.cents(f[k])]));
 
 const {norm,matchesRecord,matchesWords}=mods.ui;
 function defaultLayout(){
- return {widgets:['agenda','pendingTasks','nextVisits','summary'],nav:['home','calendar','clients','estimates','jobs','invoices','finances'],slim:false,hidden:[]}
+ const nav=['home','calendar','clients','estimates','jobs','invoices','finances'];
+ return {widgets:['agenda','pendingTasks','nextVisits','summary','routeCard','billingCard'],nav,slim:false,hidden:['routeCard','billingCard'],pins:nav.slice(0,4),theme:'light',calendar:'week'}
 }
 function preferences(){
  const base=defaultLayout();
  try{
   const saved=JSON.parse(storage.getItem('luna.layout.2'));
-  if(saved&&['widgets','nav'].every(k=>Array.isArray(saved[k])&&JSON.stringify([...base[k]].sort())===JSON.stringify([...saved[k]].sort()))){
-   const hidden=Array.isArray(saved.hidden)?saved.widgets.filter(k=>saved.hidden.includes(k)):[];
-   return {widgets:saved.widgets,nav:saved.nav,slim:saved.slim===true,hidden:hidden.length<4?hidden:[]}
-  }
- }catch{}
- return base
+  if(!saved)return base;
+  // Keep valid identifiers in their original order. Newly introduced cards start hidden.
+  const known=(values,keys)=>[...new Set(Array.isArray(values)?values:[])].filter(k=>keys.includes(k));
+  const order=(values,keys)=>[...new Set([...known(values,keys),...keys])];
+  const previous=known(saved.widgets,base.widgets),widgets=order(previous,base.widgets);
+  const nav=order(saved.nav,base.nav),pins=order(saved.pins,nav).slice(0,4);
+  const hidden=widgets.filter(k=>known(saved.hidden,widgets).includes(k)||(!previous.includes(k)&&base.hidden.includes(k)));
+  if(hidden.length===widgets.length)hidden.shift();
+  return {widgets,nav,slim:saved.slim===true,hidden,pins,
+   theme:['system','dark','light'].includes(saved.theme)?saved.theme:base.theme,
+   calendar:['day','week','month'].includes(saved.calendar)?saved.calendar:base.calendar}
+ }catch{return base}
 }
+const media=window.matchMedia?.('(prefers-color-scheme: dark)');
+media?.addEventListener?.('change',()=>{if(s.prefs.theme==='system')document.documentElement.dataset.theme=media.matches?'dark':'light'});
+function saveCards(next,index,undo=false){
+ const prev=s.prefs;
+ if(!storePrefs(next))return;
+ if(undo)s.changes.pop();else s.changes.push(prev);renderPage();
+ const el=app.querySelectorAll('[data-home-card]')[index]||app.querySelector('[data-home-card]');
+ el?.querySelector('[data-grip]').focus();
+ if(el)toast(t(el.dataset.homeCard)+' · '+(Number(el.dataset.place)+1))
+}
+function moveCard(from,to){
+ const next=structuredClone(s.prefs),items=visibleLayout(next,'widgets');
+ if(!s.editing||!items[from]||!items[to]||from===to)return;
+ items.splice(to,0,...items.splice(from,1));next.widgets=items.concat(next.hidden);
+ saveCards(next,to)
+}
+// Only an explicit grip captures touch. Scroll remains native on every other part of each card.
+app.addEventListener('pointerdown',ev=>{
+ const grip=ev.target.closest('[data-grip]');
+ if(!grip||!s.editing||ev.button!==0||!ev.isPrimary||!grip.setPointerCapture)return;
+ const card=grip.closest('[data-home-card]'),main=app.querySelector('main');
+ let frame,x=ev.clientX,y=ev.clientY,target;
+ const find=()=>{
+  const hit=document.elementFromPoint(x,y)?.closest('[data-home-card]');
+  target?.classList.remove('drop-here');target=hit;
+  if(target!==card)target?.classList.add('drop-here')
+ };
+ const scroll=()=>{
+  if(!card.isConnected)return;const rect=main.getBoundingClientRect();
+  if(y<rect.top+74)main.scrollTop-=9;else if(y>rect.bottom-52)main.scrollTop+=9;
+  find();frame=requestAnimationFrame(scroll)
+ };
+ const stop=e=>{
+  if(e.pointerId!==ev.pointerId)return;
+  cancelAnimationFrame(frame);card.classList.remove('lifting');target?.classList.remove('drop-here');
+  grip.onpointermove=grip.onpointerup=grip.onlostpointercapture=grip.onpointercancel=null;
+  if(e.type==='pointerup'&&target&&card.isConnected)moveCard(+card.dataset.place,+target.dataset.place)
+ };
+ grip.setPointerCapture(ev.pointerId);
+ grip.onpointermove=e=>{
+  x=e.clientX;y=e.clientY;
+  if(!frame&&Math.hypot(x-ev.clientX,y-ev.clientY)>6){card.classList.add('lifting');scroll()}
+ };
+ grip.onpointerup=grip.onlostpointercapture=grip.onpointercancel=stop
+});
+app.addEventListener('keydown',e=>{
+ const grip=e.target.closest('[data-grip]');
+ if(grip&&/^Arrow(Up|Left|Down|Right)$/.test(e.key)){
+  e.preventDefault();const i=+grip.dataset.grip;moveCard(i,i+(/Up|Left/.test(e.key)?-1:1))
+ }
+});
+
 let layoutUI,dragged='';
 function beginLayout(){
  layoutUI={area:'widgets',selected:'',device:window.innerWidth<=760||(window.innerWidth>=901&&window.innerWidth<1020)?'phone':'desktop',history:[],temporary,message:''};
@@ -2723,7 +3354,9 @@ function syncPrefs(){
  if(JSON.stringify(latest)===JSON.stringify(s.prefs))return false;
  const message=tr('Otra pestaña cambió el diseño. Revisa el orden antes de continuar.',
    'Another tab changed the layout. Check the order before continuing.');
+ s.changes=[];s.editing=false;
  s.prefs=latest;
+ if(['settings','pins','more'].includes(here())){stack.pop();renderDialog(dialog.dataset.panel==='pins'?'pins':dialog.dataset.panel)}
  renderPage(dialog.open);
  if(here()==='arrange'&&layoutUI){
    clearDrag();
@@ -2782,7 +3415,7 @@ function layoutAction(cmd,id){
   next.hidden=next.hidden.filter(k=>k!==id);return modifyLayout(next,'layout:select:'+id,tr('Se añadió ','Added · ')+t(id))
  }
  if(cmd==='reset'){
-  next[area]=defaultLayout()[area];if(area==='widgets')next.hidden=[];
+  next[area]=defaultLayout()[area];if(area==='widgets')next.hidden=defaultLayout().hidden;
   return modifyLayout(next,'layout:reset',tr('Diseño original','Default layout restored'))
  }
  if(cmd==='undo'&&u.history.length){
@@ -2869,7 +3502,7 @@ function suggest(el){
    val:c.name,info:[c.address,c.phone,c.email].filter(Boolean).join(' · ')||c.id,id:c.id,
    keywords:[c.name,c.address,c.email,c.phone,c.id]
  })):address?records.map(c=>({val:c.address})):
- k==='crew'?[...db.jobs,...db.visits].reverse().map(x=>({val:x.crew})):k==='item'?[...db.estimates].reverse().flatMap(x=>x.lines).map(l=>({val:loc(l.name),kind:l.kind,cost:l.cost,price:l.price,info:t(l.kind)+' · '+money(l.price)})):
+ k==='crew'?[...db.jobs,...db.visits].reverse().map(x=>({val:x.crew})):k==='item'?db.estimates.filter(e=>!e.bundle).reverse().flatMap(x=>x.lines).map(l=>({val:loc(l.name),kind:l.kind,cost:l.cost,price:l.price,info:t(l.kind)+' · '+money(l.price)})):
  (here().startsWith('newVisit')||here().includes(':A-')?[...db.visits]:[...db.jobs,...db.estimates]).reverse().map(x=>({val:loc(x.title)}));
  const seen=new Set();
  suggestions=pool.filter(x=>{
@@ -2905,7 +3538,7 @@ function pick(i){
 dialog.addEventListener('focusin',e=>{
  const input=e.target;
  if(input.name==='findClient')suggest(input);
- else if(!input.closest('.suggestions'))hideSuggest();
+ else if(!input.closest('.suggestions')&&!pendingTap)hideSuggest();
  // Browser focus scrolling can leave a portion of a field below the action bar.
  const body=input.closest('.body');
  if(!body||!input.matches('input,textarea,select,button:focus-visible,summary:focus-visible,a:focus-visible'))return;
@@ -2918,7 +3551,14 @@ dialog.addEventListener('input',e=>{
  if(el.name==='findClient'){$('#form').elements.client.value='';$('#selection').textContent=''}
  if(el.matches('input[type=text],input:not([type])'))suggest(el)
 });
-dialog.addEventListener('pointerdown',e=>{if(!e.target.closest('.suggestions')&&e.target!==activeInput)hideSuggest()});
+let pendingTap=false;
+dialog.addEventListener('pointerdown',e=>{
+ pendingTap=!!(activeInput&&e.target.closest('button,summary')&&!e.target.closest('.suggestions'));
+ if(!pendingTap&&!e.target.closest('.suggestions')&&e.target!==activeInput)hideSuggest()
+});
+dialog.addEventListener('pointercancel',()=>pendingTap=false);
+dialog.addEventListener('click',()=>{if(pendingTap){pendingTap=false;hideSuggest()}},true);
+dialog.addEventListener('keydown',()=>pendingTap=false,true);
 dialog.addEventListener('click',e=>{
  const b=e.target.closest('[data-pick]');if(b)pick(+b.dataset.pick);
  if(e.target.name==='findClient'&&e.target!==activeInput)suggest(e.target)
@@ -2942,14 +3582,27 @@ dialog.addEventListener('keydown',e=>{
 });
 function searchAll(q){
  const words=norm(q).split(/\s+/);
- const actions=[['newClient','UserRoundPlus'],['newJob','BriefcaseBusiness'],['newEst','FileText'],['newVisit','CalendarPlus'],['newInv','ReceiptText'],['newPay','HandCoins'],['calc','Calculator']];
- let hits=actions.filter(([k])=>words.every(w=>norm([t(k),k==='newClient'?t('contactAdd'):''].join(' ')).includes(w))).map(([k,ic])=>mods.ui.row(k,t(k==='newClient'?'contactAdd':k),'','',icon(ic,19))).join('');
- if(norm(q))for(const key of ['clients','estimates','jobs','visits','invoices']){
-   const matches=db[key].filter(x=>matchesRecord(db,x,q));
-   if(matches.length)hits+='<h3>'+t(key==='visits'?'appointment':key)+' · '+matches.length+'</h3>'+matches.map(x=>mods.ui.listing(db,key,x)).join('')
+ const term=norm(q);
+ if(!term){
+   $('#findResults').innerHTML=mods.ui.hint(tr('Busca en todos los registros. Usa + para crear.','Search all records. Use + to create.'));return
  }
- $('#findResults').innerHTML=hits||mods.ui.empty('noMatches')+mods.ui.hint(tr('Busca por nombre, teléfono, dirección o número. Revisa la ortografía o usa menos palabras.','Try a name, phone, address or record number. Check spelling or use fewer words.'))+btn('clearFind',tr('Borrar búsqueda','Clear search'),'X')
+ let hits='';
+ const groups=['clients','estimates','jobs','visits','invoices'].map(key=>{
+   const exact=x=>norm(x.id).replace('-','')===term.replace('-','');
+   const matches=db[key].filter(x=>matchesRecord(db,x,q)||exact(x)).sort((a,b)=>Number(exact(b))-Number(exact(a)));
+   return {key,matches,first:matches.length&&exact(matches[0])}
+ }).sort((a,b)=>Number(b.first)-Number(a.first));
+ for(const {key,matches} of groups){
+  if(!matches.length)continue;
+  const rows=items=>items.map(x=>mods.ui.listing(db,key,x)).join('');
+  hits+='<h3>'+t(key==='visits'?'appointment':key)+' · '+matches.length+'</h3>'+rows(matches.slice(0,4))+
+  (matches.length>4?`<details><summary>${tr('Ver más','Show more')} (+${matches.length-4})</summary>${rows(matches.slice(4))}</details>`:'')
+ }
+ const commands=['newClient','newJob','newEst','newVisit','newInv','newPay','calc'].filter(k=>words.every(w=>norm(t(k)+' '+(k==='newClient'?t('contactAdd'):'')).includes(w)));
+ if(commands.length)hits+='<h3>'+t('quick')+'</h3>'+commands.map(k=>btn(k,k==='newClient'?'contactAdd':k)).join(' ');
+ $('#findResults').innerHTML=hits||mods.ui.empty('noMatches')+mods.ui.hint(tr('Prueba con un nombre, teléfono o número.','Try a name, phone or record number.'))+btn('clearFind',tr('Borrar búsqueda','Clear search'),'X')
 }
+
 document.addEventListener('keydown',e=>{
  if(!writing&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'&&!dialog.open&&!question.open){e.preventDefault();open('find')}
 });
@@ -2964,7 +3617,8 @@ function readCalc(){
   }catch{}
 }
 function keepCalc(form){
-  const fields=Object.fromEntries(new FormData(form));
+  const fields=Object.fromEntries([...form.querySelectorAll('input,select')].map(el=>[el.name,el.value]));
+  fields.selectedName=form.elements.buyer.selectedOptions[0]?.textContent;
   finDraft={generation:db.generation,values:fields};
   const message=$('#calc-status');
   try{
@@ -2982,9 +3636,12 @@ function clearCalc(){
 function setup(req){
  if(req==='calc'){
    const draft=readCalc(),form=$('#form');
-   form.append(form.querySelector('.fin-use'));
+   form.dataset.generation=db.generation;form.append(form.querySelector('.fin-use'));
    if(draft){
+     for(const key of Object.keys(draft))if(/^partName\d+$/.test(key))form.querySelector('[data-parts]').insertAdjacentHTML('beforeend',mods.forms.materialPart(+key.slice(8)));
+     if(draft.project||draft.buyer||draft.presentation==='single')form.querySelector('.project-context').open=true;
      for(const field of form.querySelectorAll('input,select'))if(typeof draft[field.name]==='string')field.value=draft[field.name];
+     if(draft.buyer&&form.elements.buyer.selectedOptions[0]?.textContent!==draft.selectedName)form.elements.buyer.value='';
      $('#calc-status').textContent=tr('Recuperamos el borrador de esta pestaña.','Draft restored from this tab.')
    }
  }
@@ -2993,7 +3650,13 @@ function setup(req){
     $('#fin-find').value=finFilter;$('#fin-list').innerHTML=mods.forms.invoiceChoices(db,finFilter)
  }
 
+ if(req==='route')updateRoute();
  if(req==='arrange')beginLayout();
+ if(req==='find')$('#find').addEventListener('keydown',e=>{
+   if(e.key==='Enter'||e.key==='ArrowDown'){
+     e.preventDefault();const first=$('#findResults button');if(e.key==='Enter')first?.click();else first?.focus()
+   }
+ });
  if(req==='find'){$('#find').value=findQuery;searchAll(findQuery)}
  hideSuggest();dialog.dataset.panel=req.split(':')[0];loadGallery();
  if(req.startsWith('show:jobs:')){
@@ -3006,7 +3669,31 @@ window.addEventListener('beforeunload',e=>{if(writing||dirty||$('.mockups[data-w
 function toast(str){
   clearTimeout(timer);$('#toast').textContent=str;timer=setTimeout(()=>$('#toast').textContent='',3500)
 }
+let homeObserver;
+function sizeHome(main){
+ homeObserver?.disconnect();
+ if(!window.ResizeObserver)return;
+ const grid=main.querySelector('.home-grid');
+ if(!grid)return;
+ grid.classList.add("packed");
+ // Keep keyboard order in the DOM while letting shorter columns pack upward.
+ function measure(){
+   const columns=!grid.classList.contains('solo')&&getComputedStyle(grid).gridAutoRows==='1px';
+   const heights=[0,0];
+   [...grid.children].forEach((el,i)=>{
+     if(!columns){el.style.gridArea='';return}
+     const column=i%2,rows=Math.ceil(el.getBoundingClientRect().height)+parseInt(getComputedStyle(grid).columnGap);
+     el.style.gridArea=`${1+heights[column]} / ${column+1} / span ${rows}`;
+     heights[column]+=rows
+   })
+ }
+ homeObserver=new ResizeObserver(measure);homeObserver.observe(grid);
+ for(const el of grid.children)homeObserver.observe(el);
+ measure()
+}
 function renderPage(retainLanguage=false){
+  const theme=s.prefs.theme;
+  document.documentElement.dataset.theme=theme==='system'?(media?.matches?'dark':'light'):theme;
   const previous=app.querySelector('main'),scroll=previous?.scrollTop||0;
   const focused=document.activeElement;
   const restore=app.contains(focused)&&(focused.id||focused.dataset.act);
@@ -3017,6 +3704,7 @@ function renderPage(retainLanguage=false){
   document.body.classList.toggle('slim',s.prefs.slim);app.innerHTML=render(db,s);
   const main=app.querySelector('main');
   main.scrollTop=scroll;
+  sizeHome(main);
   if(restore){
     const region=area?.matches('nav.mobile')?app.querySelector('nav.mobile'):app.querySelector(area?.localName||'main');
     const replacement=focused.id?document.getElementById(focused.id):[...region.querySelectorAll('[data-act]')].find(b=>b.dataset.act===restore);
@@ -3101,10 +3789,15 @@ function photoSavePending(){
 }
 function close(){
   findQuery='';finFilter='';clearGallery();stack=[];dirty=false;dialog.close();dialog.innerHTML='';
-  refresh();if(mods.locale.lang!==db.lang)renderPage()
+  refresh();if(mods.locale.lang!==db.lang)renderPage();
+  if(launchControl&&!dialog.open){
+    const action=launchControl.dataset.act;
+    const backTo=launchControl.isConnected?launchControl:[...app.querySelectorAll('[data-act]')].find(b=>b.dataset.act===action&&b.getClientRects().length);
+    backTo?.focus({preventScroll:true});launchControl=null
+  }
 }
 function go(page,filter=''){
-  close();Object.assign(s,{page,filter,query:'',sort:page==='clients'?'stage':'default'});
+  close();s.editing=false;s.changes=[];Object.assign(s,{page,filter,query:'',sort:page==='clients'?'stage':'default'});
   if(page==='calendar'&&!s.date)s.date=M.today();
   renderPage();
   const main=app.querySelector('main'),heading=main.querySelector('h1');
@@ -3127,7 +3820,15 @@ function update(){
  else if(act==='newPay'){
  preview.innerHTML=mods.forms.paymentPreview(form,M.by(db,'invoices',id));
  }
- else if(act==='calc')preview.innerHTML=calculator(form);
+ else if(act==='calc'){
+   preview.innerHTML=calculator(form);
+   const buyer=form.elements.buyer.value,host=form.querySelector('[data-last-job]');
+   const name=norm(form.elements.project.value);
+   const last=buyer&&form.dataset.generation===db.generation&&db.jobs.filter(j=>j.done&&j.client===buyer&&(!name||norm(loc(j.title))===name)).sort((a,b)=>b.done.localeCompare(a.done))[0];
+   host.innerHTML=last?`<small>${tr('Último trabajo','Last completed')} · ${last.id} · ${fmt(last.done)}</small><strong>${txt(last.title)}</strong>
+    <small>${t('actualCost')} ${money(M.costTotal(last.actual))} · ${t('price')} ${money(last.price)}</small>
+    ${!form.elements.testPrice.value?btn('compareJob:'+last.id,tr('Comparar este precio','Compare this price'),'TrendingUp'):''}`:''
+ }
  else {
     if(!form.dataset.qstage){
        quoteStage(form,1,false);
@@ -3139,7 +3840,10 @@ function update(){
  }catch{preview.textContent=t('invalid')}
 }
 
+let launchControl;
 function open(req,replace=false){
+  if(!dialog.open)launchControl=document.activeElement;
+
   if(!dialog.open||isInvoicePanel(req)||!dirty){
     const latest=readLedger();
     if(!M.sameVersion(latest,db)||M.today()!==currentDay)adopt(latest)
@@ -3157,6 +3861,7 @@ function renderDialog(req,replace=false){
   clearGallery();const [heading,content,submit]=panel(db,req,s.page==='calendar'?s.date:M.today(),!!storage.getItem(backup),s.prefs,s.page);
   if(replace)stack=[];
   stack.push(req);dirty=false;
+  dialog.dataset.entity=collection||'';
   dialog.innerHTML=`<div class="dialoghead">${stack.length>1?ib('back','ChevronLeft','previous'):''}<h2 id="heading">${t(heading)}</h2>${ib('close','X','close')}</div>
     <form id="form" autocomplete="off" novalidate><div class="body">${content}<div id="error" role="alert"></div></div>${submit?`<div class="foot">${btn('back','cancel')}<button type="submit" class="btn primary">${icon('Check')}${t(submit)}</button></div>`:''}</form>`;
   if(!dialog.open)dialog.showModal();
@@ -3267,7 +3972,7 @@ function quoteReview(form,e){
  const preview=`<div class="sheet"><div class="spread"><b>LUNA</b><strong>${t('estimate')} · ${esc(e.id)}</strong></div>
  ${mods.forms.issued(e)}
  ${kv('issued',fmt(e.date))}<h3>${txt(e.title)}</h3>
- ${e.lines.map(l=>kv(txt(l.name)+' · '+l.qty/100+' × '+money(l.price),money(M.lineTotal(l)))).join('')}
+ ${M.documentItems(db,e).map(l=>kv(txt(l.name)+' · '+l.qty/100+' × '+money(l.price),money(M.lineTotal(l)))).join('')}
  ${kv('total',money(M.quote(e.lines,e.rate).price),'em')}</div>`;
  form.querySelector('.qe-check').innerHTML=`<h3>${tr('Lo que verá el cliente','What your customer will see')}</h3>${preview}${hint(tr('Guardar no envía nada. Abre el PDF después de guardar.','Saving sends nothing. Open the PDF after saving.'))}`;
  quoteStage(form,3)
@@ -3276,7 +3981,7 @@ function quoteUse(e,form){
  const f=form.elements;
  const apply=()=>{
    hideSuggest();
-   f.title.value=loc(e.title);f.rate.value=M.amount(e.rate);
+   f.presentation.value=e.bundle?'single':'items';f.title.value=loc(e.title);f.rate.value=M.amount(e.rate);
    form.querySelector('#lines').innerHTML=e.lines.map(line).join('');
    const src=form.querySelector('.qe-source');src.hidden=false;
    src.textContent=tr('Copiado de ','Copied from ')+e.id+tr(' · Confirma las cantidades y los costos.',' · Check quantities and costs.');
@@ -3369,7 +4074,7 @@ function submit(form,estimateStep=0){
 
  const [a,id]=here().split(':'),f=Object.fromEntries(new FormData(form)),d=structuredClone(db);
  const job=M.by(d,'jobs',id),visit=M.by(d,'visits',id),old=M.by(d,'estimates',id),x=job||visit;
- if(a==='calc'||a==='find'||(a==='newPay'&&!id))return;
+ if(a==='route'||a==='calc'||a==='find'||(a==='newPay'&&!id))return;
  const invalid=!form.dataset.qstage&&[...form.elements].find(invalidField);
  if(invalid){
     if(invalid.closest('details'))invalid.closest('details').open=true;
@@ -3438,9 +4143,11 @@ function submit(form,estimateStep=0){
  if(estimateStep===2)return quoteStage(form,2);
  if(old)lines.forEach((l,index)=>{const p=old.lines[index];if(p&&loc(p.name)===l.name)l.name=p.name});
  if(old&&old.status!=='pending')throw Error('stale');
- const e={client:f.client,id:old?.id||M.next(d,'estimates'),lines,rate,date:old?.date||M.today(),title:keep('title',old),status:'pending',customer:M.recipient(M.by(d,'clients',f.client))};
+ const visitSource=M.by(d,'visits',old?.visit||here().split(':')[2]);
+ const reference=visitSource?.done&&visitSource.client===f.client?{visit:visitSource.id}:{};
+ const e={...reference,bundle:f.presentation==='single',client:f.client,id:old?.id||M.next(d,'estimates'),lines,rate,date:old?.date||M.today(),title:keep('title',old),status:'pending',customer:M.recipient(M.by(d,'clients',f.client))};
  if(estimateStep===3)return quoteReview(form,e);
- if(old)Object.assign(old,e);else d.estimates.push(e);
+ if(old){if(!e.visit)delete old.visit;Object.assign(old,e)}else d.estimates.push(e);
  return commit(d,view('estimates',e.id))
  }
  case 'newVisit':case 'newJob':case 'convert':case 'editService':{
@@ -3493,11 +4200,128 @@ function submit(form,estimateStep=0){
  }
 }
 
+// Route order is a temporary planning aid. Never write a stop move into the calendar.
+let routePlan;
+function routeRows(listOnly=false){
+ const crews=[...new Set([...db.jobs,...db.visits].map(x=>x.crew?.trim()).filter(Boolean))].sort();
+ const stops=M.schedule(db).filter(x=>!x.follow&&x.date===routePlan.date);
+ const matches=stops.filter(x=>!routePlan.crew||(routePlan.crew==='none'?!x.crew:x.crew?.trim()===routePlan.crew.slice(1)));
+ const pending=matches.filter(x=>!x.done),finished=matches.filter(x=>x.done);
+ const ids=pending.map(x=>x.id);
+ const order=routePlan.order.filter(id=>ids.includes(id));
+ const sorted=[...new Set([...order,...ids])].map(id=>pending.find(x=>x.id===id));
+ const moved=sorted.some((x,i)=>x.id!==ids[i]);
+ const labels={'':tr('Todos los equipos','All crews'),none:tr('Sin asignar','Unassigned'),...Object.fromEntries(crews.map(k=>[':'+k,k]))};
+ if(routePlan.crew&&!Object.hasOwn(labels,routePlan.crew))labels[routePlan.crew]=routePlan.crew.slice(1);
+ const clash=mods.forms.clashes(pending);
+ const show=(x,i)=>{
+   const c=M.by(db,'clients',x.client),type=x.id.startsWith('A-')?'visits':'jobs';
+   const address=c.address?.trim();
+   return `<div class="stop" data-stop="${x.id}">
+    <span class="stop-no">${x.done?icon('Check',17):i+1}</span>
+    <div><button type="button" class="stop-detail" data-act="${view(type,x.id)}">${mods.locale.clock(x.time)} · ${txt(x.title)} ${icon('ArrowUpRight',17)}</button>
+     <small>${esc(c.name)} · ${esc(x.crew||labels.none)}${x.minutes?' · '+x.minutes+' min':''}</small>
+     <div>${esc(address||tr('Falta dirección','Address missing'))}</div>
+     ${!x.done?`<div class="stop-actions">${address?btn('maps:'+x.client,'directions','MapPin',i?'':'primary'):btn('newClient:'+x.client,tr('Añadir dirección','Add address'),'Pencil')}
+     ${ib('earlier:'+x.id,'ChevronLeft',tr('Mover antes','Move earlier')+' · '+x.id,!i)}${ib('later:'+x.id,'ChevronRight',tr('Mover después','Move later')+' · '+x.id,i===sorted.length-1)}</div>`:''}
+    </div></div>`
+ };
+ const rows=`<div class="route-status" role="status"><b>${pending.length} ${tr('pendientes','remaining')} · ${finished.length} ${tr('finalizadas','done')}</b>
+   <small>${tr('Orden temporal. Mover paradas no cambia las horas. Sin tráfico ni optimización.','Temporary order. Moving stops keeps booked times. No traffic or optimization.')}</small></div>
+   ${clash?`<div class="warning">${tr('Hay horarios superpuestos. Abre la visita para cambiar la hora.','Overlapping stops. Open a visit to reschedule.')}</div>`:''}
+   ${moved?`<div class="warning">${tr('El orden difiere del calendario. Revisa las horas.','Order differs from the calendar. Check booked times.')} ${btn('routeReset',tr('Orden por hora','Restore by time'),'RotateCcw')}</div>`:''}
+   ${!matches.length?mods.ui.empty(tr('Sin paradas para esta selección.','No stops for this selection.')):''}
+   <div>${sorted.map(show).join('')}</div>
+   ${finished.length?`<details><summary>${t('done')} · ${finished.length}</summary>${finished.map(show).join('')}</details>`:''}`;
+ if(listOnly)return rows;
+ return `<div class="grid route-pick">${mods.ui.input('date','routeDate',routePlan.date,'date','min="2000-01-01" max="2100-12-31" required')}
+   ${mods.ui.select('crew','routeCrew',labels,routePlan.crew)}</div>
+   <div id="route-list">${rows}</div>`
+}
+function updateRoute(target){
+ const host=$('#route-body');
+ if(!host)return;
+ host.innerHTML=routeRows();
+ if(target)host.querySelector(target)?.focus()
+}
+// Preserve the native date field, including its active keyboard segment.
+dialog.addEventListener('change',e=>{
+ const f=e.target;
+ if(!f.closest('#route-body'))return;
+ if(f.name==='routeCrew')routePlan.crew=f.value;
+ else if(f.name==='routeDate'&&f.validity.valid)routePlan.date=f.value;
+ else return;
+ routePlan.order=[];
+ $('#route-list').innerHTML=routeRows(true)
+});
+dialog.addEventListener('focusout',e=>{
+ const f=e.target;
+ if(f.name==='routeDate'&&!f.validity.valid){
+   f.value=routePlan.date;
+   toast(tr('Elige una fecha de 2000 a 2100. Se conservó la última fecha válida.',
+            'Choose a date from 2000 to 2100. The last valid date was kept.'))
+ }
+});
+function changeOrder(id,step){
+ if(!syncOther())return;
+ const ids=[...dialog.querySelectorAll('#route-list > div > [data-stop]')].map(x=>x.dataset.stop);
+ const from=ids.indexOf(id),to=from+step;
+ if(from<0||!ids[to])return;
+ ids.splice(to,0,...ids.splice(from,1));routePlan.order=ids;
+ updateRoute('[data-stop="'+id+'"] button')
+}
+
 function action(cmd){
   const [a,id,ref]=cmd.split(':'),job=M.by(db,'jobs',id),v=M.by(db,'visits',id);
   if((a==='pdf'||a==='openPDF')&&id==='invoices'&&!invoiceCurrent())return;
   if(dialog.open&&!isInvoicePanel(here())&&/^(show|document|pdf|openPDF|mark|editEst|finishVisit|finish|followDone|convert|newInv|newPay|editService|reschedule|newJob|newVisit|newEst|newClient|follow)$/.test(a)&&!syncOther())return;
   switch(a){
+
+    case 'book':return open(id);
+    case 'duration':{
+      const field=$('#form').elements.minutes;field.value=id;field.dispatchEvent(new Event('input',{bubbles:true}));return
+    }
+    case 'applyPrior':{
+      const form=$('#form'),prior=mods.forms.previousVisit(db,form,here());
+      if(!prior||prior.id!==id)return;
+      if(!form.elements.minutes.value)form.elements.minutes.value=prior.minutes||'';
+      if(!form.elements.crew.value)form.elements.crew.value=prior.crew||'';
+      dirty=true;return update()
+    }
+    case 'routeToday':case 'route':{
+      routePlan={date:a==='routeToday'||s.page!=='calendar'?M.today():s.date,crew:'',order:[]};
+      return open('route')
+    }
+    case 'routeReset':routePlan.order=[];return updateRoute('[name=routeDate]');
+    case 'earlier':case 'later':return changeOrder(id,a==='earlier'?-1:1);
+    case 'showReceipts':case 'showEarnings':{
+      const box=app.querySelector(a==='showReceipts'?'.fin-receipts':'.fin-earnings');
+      box.tabIndex=-1;box.focus();box.scrollIntoView({block:'center'});return
+    }
+    case 'homeEdit':s.editing=!s.editing;s.changes=[];return renderPage();
+    case 'cardUp':case 'cardDown':return moveCard(+id,+id+(a==='cardUp'?-1:1));
+    case 'homeUndo':if(s.changes.length)return saveCards(s.changes.at(-1),0,true);return;
+    case 'hideCard':case 'restoreCard':{
+      const p=structuredClone(s.prefs),visible=visibleLayout(p,'widgets');
+      if(!s.editing||!p.widgets.includes(id))return;
+      if(a==='hideCard'&&visible.length>1)p.hidden.push(id);
+      else if(a==='restoreCard')p.hidden=p.hidden.filter(k=>k!==id);
+      return saveCards(p,Math.max(0,visibleLayout(p,'widgets').indexOf(id)))
+    }
+    case 'theme':case 'calendarDefault':{
+      const key=a==='theme'?'theme':'calendar';
+      if(!storePrefs({...s.prefs,[key]:id}))return;
+      if(key==='calendar'){s.mode=id;renderPage()}
+      dialog.querySelectorAll('[data-act^="'+a+':"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.act===cmd)));
+      return
+    }
+    case 'pinTo':{
+      const pins=s.prefs.pins.slice(),at=pins.indexOf(id);
+      if(at!==-1)pins[at]=pins[+ref];
+      pins[+ref]=id;
+      if(storePrefs({...s.prefs,pins})){close();toast(t(id)+' · '+(+ref+1))}
+      return
+    }
 
     case 'range':s.range=+id;return renderPage();
     case 'filter':s.filter=id;return renderPage();
@@ -3529,34 +4353,64 @@ function action(cmd){
       field?.focus({preventScroll:true});field?.scrollIntoView({block:'center'});
       return
     }
+    case 'addPart':{
+      const form=$('#form'),parts=form.querySelector('[data-parts]');
+      const i=1+Math.max(0,...[...parts.querySelectorAll('[name^=partName]')].map(el=>Number(el.name.slice(8))));
+      parts.insertAdjacentHTML('beforeend',mods.forms.materialPart(i));
+      parts.lastElementChild.querySelector('input').focus();keepCalc(form);return update()
+    }
+    case 'removePart':{
+      const form=$('#form');
+      form.elements['partName'+id].closest('.material-part').remove();
+      keepCalc(form);return update()
+    }
+    case 'compareJob':{
+      const form=$('#form');
+      if(!syncOther()||!job||job!==M.by(db,'jobs',id)||!job.done||form.dataset.generation!==db.generation||job.client!==form.elements.buyer.value)return update();
+      const alternative=form.elements.testPrice;
+      if(!alternative.value){alternative.value=M.amount(job.price);keepCalc(form);update();alternative.focus()}
+      return
+    }
     case 'finExample':{
       const form=$('#form');
-      form.elements.laborHours.value='4';form.elements.cost.value='25.00';form.elements.supplies.value='50.00';
+      form.elements.basis.value='hours';form.elements.workers.value=1;form.elements.laborHours.value='4';form.elements.cost.value='25.00';form.elements.supplies.value='50.00';
       keepCalc(form);return update()
     }
     case 'finClear':{
       return ask(tr('¿Borrar los cálculos?','Clear the calculator?'),
         tr('Se borrará el borrador de esta pestaña. Los presupuestos guardados no cambiarán.','This clears the draft in this tab. Saved estimates stay unchanged.'),'discard',()=>{
           clearCalc();dirty=false;
-          const form=$('#form');form.reset();$('#calc-status').textContent=tr('Borrador borrado.','Draft cleared.');
+          const form=$('#form');form.querySelector('[data-parts]').replaceChildren();form.reset();$('#calc-status').textContent=tr('Borrador borrado.','Draft cleared.');
           form.elements.laborHours.focus();update()
         },{confirm:tr('Borrar borrador','Clear draft')})
     }
     case 'finEstimate':{
       const form=$('#form'),plan=mods.forms.pricing(form);
+      const buyer=form.elements.buyer.value,selected=M.by(db,'clients',buyer),before=db.generation;
+      if(buyer&&(form.dataset.generation!==db.generation||!selected||form.elements.buyer.selectedOptions[0].textContent!==selected.name+' · '+buyer)){
+        form.elements.buyer.value='';keepCalc(form);
+        return invoiceNotice(tr('Confirma el contacto en el presupuesto.','Recheck the contact on the estimate.'))
+      }
+      if(!syncOther())return;
+      if(before!==db.generation||buyer&&(!selected||!M.by(db,'clients',buyer)||!M.sameRecipient(selected,M.by(db,'clients',buyer)))){
+        form.elements.buyer.value='';keepCalc(form);
+        return invoiceNotice(tr('El contacto cambió. Elige el cliente en el presupuesto.','Contact changed. Choose a customer on the estimate.'))
+      }
       if(plan.error)return update();
       const price=id==='test'?plan.test:plan.price;
       if(!price)return;
       const lines=mods.forms.priceLines(plan,price);
       keepCalc(form);
-      open('newEst');
+      open(buyer?'newEst:'+buyer:'newEst');
       const edit=$('#form');
+      edit.elements.title.value=form.elements.project.value.trim();
+      edit.elements.presentation.value=form.elements.presentation.value;
       $('#lines').innerHTML=lines.map(l=>line(l)).join('');
       edit.elements.rate.value=M.amount(plan.overhead);
       const note=edit.querySelector('.qe-source');
       if(note){
         note.hidden=false;
-        note.textContent=tr('Precios y costos copiados de la calculadora. Confirma los servicios y ponle nombre al trabajo.','Prices and costs copied from the calculator. Name the project and check each service.');
+        note.textContent=tr('Precios y costos copiados de la calculadora. Confirma los servicios y ponle nombre al trabajo.','Price and private costs copied. Review the project and services.');
       }
       dirty=true;update();
       if(!note)toast(tr('Precios y costos copiados. Elige un cliente.','Prices and costs copied. Choose a customer.'));
@@ -3585,7 +4439,11 @@ function action(cmd){
       const copy={...db,lang:mods.locale.lang==='es'?'en':'es'};commit(copy,prefs?'settings':'','');return
     }
     case 'mode':s.mode=id;return renderPage();
-    case 'date':s.date=id;return renderPage();
+    case 'date':{
+      s.date=id;renderPage();
+      if(window.innerWidth<=760&&s.mode!=='day')app.querySelector('.agenda-add')?.closest('section')?.scrollIntoView({block:'start'});
+      return
+    }
     case 'shift':s.date=mods.ui.stepDate(s,Number(id));return renderPage();
     case 'reuseQuote':{
       open('newEst');
@@ -3651,10 +4509,15 @@ dialog.addEventListener('input',e=>{
   }
   if(e.target.id==='find'){findQuery=e.target.value;return searchAll(findQuery)}
   if(e.target.closest('.mockups'))return;
+  if(['settings','pins','more','route'].includes(here()))return;
   if(here()==='calc')keepCalc($('#form'));else dirty=true;
   $('#error').textContent='';e.target.removeAttribute('aria-invalid');update()
 });
-app.addEventListener('input',e=>{if(e.target.id==='query'){s.query=e.target.value;$('.reset-results').hidden=!(s.query||s.filter);$('#results').innerHTML=list(db,s)}});
+app.addEventListener('input',e=>{if(e.target.id==='query'){s.query=e.target.value;$('.reset-results').hidden=!(s.query||s.filter);$('#results').innerHTML=list(db,s);
+ app.querySelectorAll('[data-act^="filter:"]').forEach(b=>{
+  const k=b.dataset.act.slice(7);b.textContent=t(k||(s.page==='invoices'?'allF':'all'))+' · '+mods.ui.filtered(db,s.page,s.query,k).length
+ })
+}});
 // Native date controls fire changes for individual keyboard segments. Leave
 // the control mounted so typing the month does not throw away the day and year.
 function jumpToDate(input,finish=false){
@@ -3774,6 +4637,7 @@ function sourceChanged(latest,form){
   if(type&&!(type==='clients'&&form.elements.findClient)&&changed(type,id))return true;
   const source=type&&M.by(db,type,id);
   if(!form.elements.findClient&&source?.client&&changed('clients',source.client))return true;
+  if(action==='newEst'&&here().split(':')[2]&&changed('visits',here().split(':')[2]))return true;
   if(action==='convert'&&latest.jobs.some(j=>j.estimate===id))return true;
   if(['newInv','finish'].includes(action)){
     const invoice=d=>d.invoices.find(i=>i.job===id)?.id;
@@ -3853,6 +4717,7 @@ function syncOther(){
   adopt(latest,['calc','arrange','find'].includes(req));
   if(['calc','arrange','find'].includes(req)){
     if(req==='find')searchAll($('#find').value);
+    if(req==='calc')update();
     return true
   }
   stack.pop();renderDialog(req);
