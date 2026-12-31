@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#124d38"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><style>
+<html lang="es"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content"><meta name="theme-color" content="#124d38"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><style>
 
 :root,#app,dialog{--ink:#172e29;--muted:#536861;--line:#e0e7e3;--paper:#f4f7f5;--brand:#075b46;--dark:#103d33;--soft:#e6f3ed}
 :root{--side:228px;--gap:20px;--pad:22px;--color:var(--brand);--wash:var(--soft);--mark:#26936f;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
@@ -28,14 +28,14 @@ label{display:grid;gap:6px;font-size:13px;font-weight:600}input,select,textarea{
 @media(hover:hover){.btn:hover:where(:not(.active,[aria-current],:disabled)),.ib:hover:where(:not([aria-current],:disabled)),.row:hover,.event:hover,.task:hover,nav button:hover:where(:not([aria-current])),.contact:hover,.suggestions button:hover,.month button:hover:where(:not(.active,:disabled)),.body .row:hover{background:#edf5f1;color:var(--brand)}.primary:hover:where(:not(:disabled)),.moneycard .btn:hover{background:#0f7157;color:white}}
 @media(max-width:1150px){:root{--side:199px;--pad:17px;--gap:16px}aside{padding:0 10px}.widgets{grid-template-columns:minmax(0,1.17fr) minmax(0,1fr)}.task,.event{gap:9px;padding-inline:14px}.pair b{font-size:16px}.event .grow{padding-left:9px}.boxhead h2{font-size:16px}.event .pill{font-size:11px;padding:5px 7px}}
 @media(min-width:901px) and (max-width:1019px){.widgets{grid-template-columns:1fr}.stats.pad{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){:root{--side:0px;--pad:16px}body.slim{--side:0px}aside,.crumb,.right .primary{display:none}header>.ib,header .mobilebrand,.right>.ib{display:inline-flex}header{height:55px;padding:0 12px;gap:10px}.brand{font-size:20px;gap:6px}.brand small{display:none}.brand svg{width:25px;height:25px}.right{margin-left:auto;gap:5px}#app{padding-top:55px}main{padding:21px 18px calc(94px + env(safe-area-inset-bottom))}.mobile{position:fixed;z-index:4;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr .85fr 1fr 1fr;gap:0;padding:6px 5px calc(6px + env(safe-area-inset-bottom));background:white;border-top:1px solid var(--line);box-shadow:0 -4px 18px #17302906}.mobile button{flex-direction:column;line-height:1.2;gap:5px;color:var(--muted);font-size:12px;min-height:54px;border-radius:11px;overflow-wrap:anywhere}.mobile button[aria-current]{color:var(--brand);font-weight:650}.mobile .ib{width:50px;min-height:50px;align-self:center;justify-self:center;border-radius:18px;background:var(--brand);color:white}.mobile .ib svg{width:26px;height:26px}.pagehead p{font-size:14px}.pagehead{margin-bottom:0}.stats.pad{grid-template-columns:1fr 1fr}#toast:not(:empty){bottom:88px}}
+@media(max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse){:root{--side:0px;--pad:16px}body.slim{--side:0px}aside,.crumb,.right .primary{display:none}header>.ib,header .mobilebrand,.right>.ib{display:inline-flex}header{height:55px;padding:0 12px;gap:10px}.brand{font-size:20px;gap:6px}.brand small{display:none}.brand svg{width:25px;height:25px}.right{margin-left:auto;gap:5px}#app{padding-top:55px}main{padding:21px 18px calc(94px + env(safe-area-inset-bottom))}.mobile{position:fixed;z-index:4;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr .85fr 1fr 1fr;gap:0;padding:6px 5px calc(6px + env(safe-area-inset-bottom));background:white;border-top:1px solid var(--line);box-shadow:0 -4px 18px #17302906}.mobile button{flex-direction:column;line-height:1.2;gap:5px;color:var(--muted);font-size:12px;min-height:54px;border-radius:11px;overflow-wrap:anywhere}.mobile button[aria-current]{color:var(--brand);font-weight:650}.mobile .ib{width:50px;min-height:50px;align-self:center;justify-self:center;border-radius:18px;background:var(--brand);color:white}.mobile .ib svg{width:26px;height:26px}.pagehead p{font-size:14px}.pagehead{margin-bottom:0}.stats.pad{grid-template-columns:1fr 1fr}#toast:not(:empty){bottom:88px}}
 @media(max-width:760px){.widgets{grid-template-columns:1fr}.event{min-height:72px}.task{min-height:60px;padding-block:10px}.boxhead{min-height:54px;padding-block:7px}.event .time{font-size:15px}.month{gap:3px;padding-inline:9px}.month button{min-height:48px}.month i{width:4px;height:4px}.body .row{gap:9px}.event .pill{font-size:11px}.pagehead .btn{font-size:13px;padding-inline:11px;max-width:51%}.row{gap:10px}.row .end{max-width:41%;font-size:13px}.tools{grid-template-columns:1fr 42%;gap:8px}.filters .btn{font-size:12px;padding:8px 12px}.filters{gap:6px}.legend{gap:6px 10px}.caltools .btn{padding-inline:11px}.grid{gap:11px}}
 @media(max-width:595px){:root{--gap:13px;--pad:16px;font-size:14px}main{padding:19px 12px calc(92px + env(safe-area-inset-bottom))}.pagehead{padding:0 3px 3px}.pagehead p{font-size:13px}.mobile button{font-size:clamp(10px,2.8vw,12px)}.mobile button span{letter-spacing:-.02em}header{padding:0 6px;gap:4px}.box{border-radius:15px}.event{gap:8px;padding-inline:10px}.event .pill{max-width:29%;text-align:center}.row{padding:13px 12px;gap:8px}.row .avatar{width:32px;height:32px;font-size:11px}.row small,.event small:not(.time small){font-size:12px}.event .time{width:42px}.boxfoot{min-height:45px;padding-block:4px}.pill{font-size:11px;padding:5px 8px}.stats .pair b{font-size:16px}.stats .pair small{font-size:12px}.big{font-size:28px}.body{gap:13px}.dialoghead{padding:8px 10px 8px 16px}.dialoghead h2{font-size:18px}.foot{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.foot button{flex:1}.foot .primary{flex:1.5}#dialog{width:100%;margin:auto 0 0;border-radius:20px 20px 0 0;max-height:94dvh}.itemnumbers{gap:8px}.itemnumbers input{padding:9px 6px}.line{padding:12px}.btn.link{font-size:12px}.legend{font-size:11px}.grid label{font-size:13px}.boxhead .link svg{width:16px}.filters .btn{min-height:40px}}
 @media(max-width:380px){:root{--pad:12px}.event>svg:last-child,.row>svg:last-child{display:none}.row{padding-inline:10px}.event .pill{font-size:10px}.pagehead h1{font-size:24px}.pagehead .btn{padding:8px;font-size:12px}.month button{min-height:43px}.seg .btn{padding-inline:8px}.itemnumbers{grid-template-columns:1fr 1fr}.itemnumbers label:first-child{grid-column:span 2}.stats .pair b{font-size:14px}.caltools{gap:6px}.mobile button span{font-size:10px}.mobile .ib{width:46px;min-height:46px}.boxhead .link svg{display:none}.boxhead h2{font-size:15px}}
 
 
 .finder{padding:0 12px;height:40px;width:min(345px,40vw);background:#f5f8f6;border:1px solid #e4eae6;border-radius:10px;color:var(--muted);font-weight:450;font-size:14px;justify-content:flex-start}.finder kbd{margin-left:auto;background:white;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;font:12px/1.3 inherit;padding:1px 5px;font-family:inherit;font-size:12px}.taskcount{padding:3px 10px;border-radius:9px;color:#345e50;background:#eaf2ed;font-size:14px;font-weight:600}.collection{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 0 -7px}.collection b{font-size:13px;color:#b0f2ce}.event .datewide{width:70px;font-size:14px}.event .datewide small{white-space:nowrap}.column,#findResults{display:grid;gap:var(--gap)}#findResults{gap:6px}#findResults h3{margin:12px 0 6px}.warning{padding:12px 15px;color:#784516;background:#fff2df;border-radius:10px}.body>.row{color:var(--brand)}.body>.row .tile{background:#e2f2ea}.body>.row .end:has(svg)+svg{display:none}.body>.row .end svg{color:#137259}.body .actions .btn{min-height:44px}
-@media(max-width:900px){.finder{margin-left:auto;width:40px;justify-content:center;background:transparent;border:none}.finder span,.finder kbd{display:none}.right{margin-left:0}}
+@media(max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse){.finder{margin-left:auto;width:40px;justify-content:center;background:transparent;border:none}.finder span,.finder kbd{display:none}.right{margin-left:0}}
 @media(max-width:760px),(min-width:901px) and (max-width:1019px){.column{display:contents}}
 @media(max-width:480px){.event .datewide{width:69px;font-size:13px;overflow-wrap:normal}.event .datewide small{font-size:11px}.event .time{font-variant-numeric:tabular-nums}.event .time:not(.datewide){width:45px}.event .grow{padding-left:8px}.event{gap:7px}.taskcount{font-size:13px}.boxhead h2{max-width:65%}.boxhead .btn{max-width:47%;text-align:right}.right{gap:0}.mobile{grid-template-columns:1fr 1fr .76fr 1fr 1fr}.mobile button{letter-spacing:-.2px}.mobile .ib{width:46px;min-height:46px}.form .btn{min-height:44px}}
 @media(max-width:405px){html:lang(es) .mobile button span{font-size:10px;letter-spacing:-.25px}html:lang(es) .mobile{grid-template-columns:1fr 1.12fr .77fr 1fr 1.26fr}}
@@ -224,7 +224,7 @@ dialog.mockups-view[open]{display:block}
 @media(max-width:405px){.lay-full{display:none}.lay-short{display:inline}.lay-actions .btn{font-size:12px;padding-inline:7px}}
 
 /* Each shortcut can occupy any position. Size the bar around the current labels. */
-@media(max-width:900px){
+@media(max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse){
  #app .mobile{grid-template-columns:repeat(2,minmax(max-content,1fr)) 54px repeat(2,minmax(max-content,1fr))}
  #app .mobile button{padding:0 2px}
 }
@@ -547,7 +547,7 @@ dialog.mockups-view[open]{display:block}
 .series .row .end{color:var(--brand);font-size:13px}
 .series .row>.grow{min-width:42%}
 #dialog :is(.series,.expense-note,.source-visit)[open]{display:grid;align-items:start}
-@media(max-width:900px){#app>main{padding-bottom:26px}}
+@media(max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse){#app>main{padding-bottom:26px}}
 @media(max-height:460px){
  #dialog[open]{max-height:100dvh;border-radius:8px}
  #dialog .dialoghead,#dialog .foot,#dialog .fin-use,#dialog .lay-footer{padding-block:5px}
@@ -584,7 +584,7 @@ dialog.mockups-view[open]{display:block}
 #results .row:focus-visible,.box button:focus-visible,aside button:focus-visible,.suggestions button:focus-visible{outline-offset:-3px}
 #app :is(.tools,input,select):focus-visible,#dialog :is(input,select,textarea):focus-visible{outline:2px solid var(--brand);outline-offset:1px}
 :where(.empty-guide,.profile-billing,.task,.jc-entry) .btn{max-width:100%}
-@media(max-width:900px){
+@media(max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse){
  .pagehead .purpose{grid-column:1/-1}
  .pagehead .btn{grid-row:1}
  .right{gap:6px}
@@ -932,7 +932,6 @@ html[data-theme=dark] :is(.customer-tabs button[aria-pressed=true],.qe-steps but
 #dialog .doc-head small{color:#ebfff5}
 #dialog .doc-head b{font-size:23px;display:block;line-height:1.3}
 #dialog .sheet{padding:var(--pad);border:1px solid var(--line);background:var(--surface);border-radius:15px}
-#dialog[data-panel=document] .body>.actions{position:sticky;bottom:-1px;background:var(--surface);padding-block:10px;z-index:1}
 #dialog .sheet .kv{padding-block:7px;border-bottom:1px solid var(--line)}
 #dialog .sheet .kv.em{border:0}
 #dialog .sheet .issued{border-inline-start:3px solid var(--brand)}
@@ -1056,6 +1055,262 @@ html[data-theme=dark] #app .fin-analysis .legend i.green{background:#8bdfbf}
 #dialog [hidden]{display:none!important}
 #toast:not(:empty){width:max-content;max-width:calc(100vw - 24px);overflow-wrap:anywhere}
 html[data-theme=dark] #toast:not(:empty){color:#10372f}
+
+
+/* Navigation. The whole row opens a page, the smaller separate control edits the bar. */
+.nav-intro{justify-content:start;gap:12px}
+.nav-intro small{flex:1;text-align:end;text-wrap:balance}
+.nav-intro .link{background:var(--quiet);padding-inline:12px;min-height:44px}
+.nav-list .nav-option{box-shadow:none}
+.nav-option button:first-child{text-align:start;font-size:15px}
+.nav-option button:last-child{padding:0 2px;font-size:13px;font-weight:600;flex:none}
+.nav-option button:last-child span{display:flex;align-items:center;justify-content:center;gap:5px;border-radius:10px;border:1px solid var(--line);min-width:70px;min-height:32px;padding:4px 7px}
+.nav-option button[aria-current]{background:var(--quiet);color:var(--brand)}
+.nav-list .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 0}
+.nav-list .quick-grid .btn{display:flex;min-height:54px;padding:8px;gap:7px}
+.nav-list .quick-grid .btn svg{width:29px;height:29px;padding:5px;border-radius:8px}
+#dialog[data-panel=more] .body{gap:0}
+#dialog[data-panel=more] .nav-list h3{margin:10px 0 3px}
+
+.shortcut-preview,.shortcut-list{display:grid;gap:8px}
+.shortcut-preview h3{margin:0}
+.shortcut-preview button{border:1px solid var(--line);background:var(--surface);color:var(--ink);flex-direction:column;height:auto;gap:5px;font-size:12px;border-radius:9px;padding:7px 2px;min-height:44px}
+.shortcut-preview button :is(b,svg){color:var(--brand)}
+.shortcut-preview .lay-bar{padding:7px;gap:4px;grid-template-columns:repeat(2,minmax(0,1fr)) 44px repeat(2,minmax(0,1fr))}
+.shortcut-preview .lay-plus{padding:0}
+.shortcut-preview .lay-plus svg{width:32px;height:32px}
+#dialog .shortcut-list .row{min-height:48px;padding-block:10px}
+@container panel (width < 390px){
+ .shortcut-preview button{font-size:11px;padding-inline:1px}
+ .shortcut-preview .lay-bar{gap:3px;padding-inline:4px}
+}
+#dialog .doc-actions{display:flex;flex-wrap:wrap;flex:none;gap:8px;justify-content:end;padding:9px var(--pad);border-top:1px solid var(--line);background:var(--surface)}
+
+/* Phone layout. Let the shell and the top layer share the visible safe area.
+   CSS supplies the initial size and the fallback without visualViewport. */
+@media (max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse){
+ :root{
+  --view-x:0px;--view-y:0px;--view-w:100vw;--view-h:100vh;--view-h:100dvh;
+  --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);
+  --safe-w:calc(var(--view-w) - var(--safe-l) - var(--safe-r));
+  --safe-h:calc(var(--view-h) - var(--safe-t) - var(--safe-b))
+ }
+ #app{
+  container:phone / inline-size;position:fixed;top:var(--view-y);left:var(--view-x);
+  width:var(--view-w);height:var(--view-h);min-height:0;padding:var(--safe-t) var(--safe-r) var(--safe-b) var(--safe-l)
+ }
+ #app,#app>main,#dialog .body{grid-template-columns:minmax(0,1fr)}
+ #dialog[open][data-panel],#confirm[open],dialog.mockups-view[open]{
+  position:fixed;max-width:var(--safe-w);max-height:var(--safe-h);
+  inset:calc(var(--view-y) + var(--safe-t)) calc(100% - var(--view-w) - var(--view-x) + var(--safe-r))
+        calc(100% - var(--view-h) - var(--view-y) + var(--safe-b)) calc(var(--view-x) + var(--safe-l))
+ }
+ #toast:not(:empty){
+  pointer-events:none;max-width:calc(var(--safe-w) - 24px);transform:translate(-50%,-100%);bottom:auto;
+  top:calc(var(--view-y) + var(--safe-t) + var(--safe-h) - 74px);left:calc(var(--view-x) + var(--safe-l) + var(--safe-w) / 2)
+ }
+ #dialog .body,#dialog #form{flex:auto}
+ #dialog #form{container:panel / inline-size}
+ #dialog .dialoghead{padding:5px 10px 5px 14px;gap:8px;min-height:54px}
+ #dialog :is(.foot,.fin-use,.lay-footer){padding-block:8px}
+ #confirm .actions .btn{flex:auto}
+ dialog.mockups-view[open]{padding-bottom:0}
+ .mockups-view .mockups-stage{height:min(44dvh,var(--safe-h) * .48)}
+ .mockups-view .mockups-bar{position:sticky;top:0;z-index:1;padding:7px 12px;background:var(--surface)}
+
+ /* Keep the whole touch area active, including the space around the icon. */
+ #app :is(.btn,.ib,.day-lead>button,.seg button,.filters .btn,.home-tools .btn),
+ #dialog :is(.btn,.ib,.stop-detail,.option-set button,.lay-choice button,.fin-presets button,.suggestions button),
+ #dialog .body :is(.qe-steps button,.customer-tabs button,.lay-actions button,.qe-list button,.qe-costrow button),
+ #dialog .daycheck button,#dialog .daycheck .dc-options button,#confirm .btn{min-height:44px}
+ #app :is(.ib,.grips button,.calendar-jump button),#dialog :is(.ib,.lay-actions button),#dialog .daycheck button[data-day-offset]{min-width:44px}
+ #dialog .body details>summary,#dialog .body details:is(.expense-note,.qe-private,.series)>summary{min-height:44px;padding-block:11px}
+ #app .finder,#app .language-switch{min-width:44px;min-height:44px}
+ #app header{gap:4px;padding-inline:7px}
+ #app header .right{gap:1px}
+ #app header .demo{border-radius:10px;padding-inline:6px;background:transparent;gap:4px}
+ #app header .demo svg{display:inline-block}
+ #dialog .nav-intro .btn{max-width:55%;font-size:13px}
+ #dialog .nav-intro small{font-size:12px;min-width:8em}
+ #dialog .nav-option button:first-child{padding-inline:8px;gap:10px}
+ #dialog .nav-list h3{font-size:11px}
+ #dialog .nav-list .quick-grid .btn{font-size:13px}
+ #dialog .nav-option button{min-height:46px}
+
+ /* Flexible tab widths accommodate any four saved destinations in either language. */
+ #app>nav.mobile{display:flex;container:shortcuts / inline-size;gap:2px;padding:5px 4px}
+ #app>nav.mobile button{flex:1 1 auto;min-width:44px;height:auto;min-height:52px}
+ #app>nav.mobile button span{white-space:normal;overflow-wrap:anywhere;line-height:1.2;hyphens:auto;text-wrap:balance}
+ #app>nav.mobile .ib{flex:0 0 auto;width:auto;min-height:48px;padding-inline:6px}
+ #app>nav.mobile .short-name{display:none}
+ #app .pagehead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:5px 8px}
+ #app .pagehead h1{overflow-wrap:anywhere}
+ #app .pagehead>.btn{max-width:46%}
+ #app .pagehead .home-tools .btn{max-width:none}
+ #app .pagehead .purpose{flex:1 0 100%}
+ #app .event .time{width:auto;min-width:3em;white-space:nowrap}
+ #app .event .pill{max-width:fit-content}
+ #app .event .datewide{min-width:5em;max-width:36%;white-space:normal}
+ #app .jc-entry>.btn{width:auto;min-width:94px;max-width:32%;padding-inline:6px}
+ #app .tools{grid-template-columns:minmax(0,1fr) minmax(144px,33%)}
+ #app .sort-control select{padding-inline:8px 2px}
+ #app .sort-control svg{display:none}
+ #app .filters{background:none}
+ #app .caltools .seg button{min-width:60px;flex:auto;white-space:nowrap;padding-inline:8px}
+ #app .caltools .seg{min-width:min(100%,210px);flex:1 0 auto}
+ #app .calendar-jump{gap:6px;flex-wrap:wrap;flex:1 0 auto;max-width:100%}
+ #app .caltools .calendar-jump label{white-space:normal}
+
+ /* Leave room for native controls and a matching customer above the keyboard. */
+ #app #sort,#app #calendar-date,#dialog .fin-params select{font-size:16px;min-height:46px}
+ #dialog :is(input[type=date],input[type=time]),#app #calendar-date{padding-inline:7px}
+ #dialog input::-webkit-date-and-time-value,#app #calendar-date::-webkit-date-and-time-value{min-width:0;text-align:start}
+ #dialog .body .grid:not(.route-pick):has(>label>input[type=date],>label>input[type=time]){grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr))}
+ #dialog .suggestions{max-height:clamp(110px,calc(var(--safe-h) - 205px),220px)}
+ #dialog .body .grid>.suggestions{grid-column:1/-1}
+ #dialog .contact-part{display:inline-block;max-width:100%;vertical-align:top}
+ #dialog [data-act=finClear]{flex:none}
+ #dialog .qe-desc{grid-template-columns:minmax(0,1fr) 44px}
+ #dialog .sheet .kv{flex-wrap:wrap;gap:3px 10px}
+ #dialog .sheet .kv strong{margin-left:auto}
+ #dialog .journey>*{flex-basis:max(115px,8em)}
+ #dialog .doc-actions .btn{flex:auto;gap:6px;padding-inline:7px}
+}
+
+/* Show a whole week over the agenda. Exact activity, time and conflicts follow
+   the selected date. Keep the larger desktop breakdown and all accessible names. */
+.week-load,.week-summary,[data-act=showDates]{display:none}
+@media (max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse){
+ #app .cal>.pad{padding:8px 10px;gap:6px}
+ #app .date-strip.week{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;padding:0 6px 6px}
+ #app .date-strip.week button{display:flex;align-items:center;gap:3px;padding:5px 0;min-height:68px;text-align:center;border-radius:9px;font-size:12px}
+ #app .date-strip.week button b{display:block;font-size:16px}
+ #app .date-strip.week button :is(.cal-count,small),#app .date-strip.week button strong span,
+ #app #calendar-days .boxhead:has([data-act=showDates]) [data-act^="on:"]{display:none}
+ #app .date-strip.week button strong{position:absolute;top:21px;right:0;padding:0 2px}
+ #app .date-strip.week .week-load:not(:empty){display:block;min-width:22px;border-radius:7px;font-size:13px;background:var(--quiet);color:var(--brand)}
+ #app .date-strip.week [aria-pressed=true] .week-load:not(:empty){background:white;color:#093f32}
+ #app .week-summary{display:block;text-align:center;padding:4px 6px 10px;text-wrap:balance}
+ #app #calendar-days [data-act=showDates]{display:inline-flex}
+ #app .agenda-add{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:8px;gap:6px}
+ #app .agenda-add .btn{height:100%;padding:7px 4px;font-size:13px}
+ #app .date-strip.month button{min-height:48px}
+ #app .date-strip button:focus-visible{outline-offset:-2px}
+}
+@container phone (width < 540px){
+ #app .agenda-add .btn{flex-direction:column;gap:3px;font-size:12px;text-wrap:balance}
+}
+@container phone (width < 362px){
+ #app .cal .pad h2{font-size:16px}
+ #app .date-strip.month{gap:2px;padding-inline:4px}
+ #app .date-strip.week{gap:2px;padding-inline:4px}
+ #app .date-strip.week button{font-size:11px}
+}
+
+
+/* Account for notches and zoom by using the space inside the app or sheet. */
+@container phone (width < 761px){
+ #app .widgets{grid-template-columns:minmax(0,1fr)}
+ #app .home-grid.packed{grid-auto-rows:auto;row-gap:var(--gap)}
+ #app .home-grid article{grid-area:auto!important}
+}
+@container phone (width < 420px){
+ #app .event .grow{padding-left:7px}
+ #app .event>svg:last-child{display:none}
+ #app>nav.mobile button span{font-size:11px;letter-spacing:-.2px}
+}
+@container phone (width < 370px){
+ #app header .mobilebrand .brand div,#app .jc-entry .avatar,#app .row>svg:last-child{display:none}
+ #app>nav.mobile button span{font-size:10px}
+ #app .pagehead>.btn{max-width:124px;font-size:12.5px}
+ #app .fin-links{column-gap:4px}
+ #app .fin-links .btn{gap:4px;font-size:12px}
+ #app .fin-balance{padding-inline:12px}
+ #app .event .pill{font-size:10px}
+ #app .jc-entry .row{flex-wrap:wrap;justify-content:start;gap:5px}
+ #app .jc-entry .row .grow{flex:1 0 100%}
+ #app .jc-entry .row .end{display:flex;max-width:none;flex-wrap:wrap}
+ #app .jc-entry>.btn{margin-right:8px;min-width:86px;padding-inline:4px}
+}
+@container shortcuts (width < 20em){
+ #app>nav.mobile button:has(.short-name) span:first-of-type,#app>nav.mobile .ib span{display:none}
+ #app>nav.mobile button .short-name{display:block}
+ #app>nav.mobile .ib svg{height:24px;width:24px}
+}
+@container panel (width < 640px){
+ #dialog .nav-list .quick-grid .btn{padding:6px;gap:5px}
+}
+@container panel (width < 410px){
+ #dialog .route-pick{grid-template-columns:1fr}
+ #dialog form[data-qstage] .foot{gap:6px;padding-inline:10px}
+ #dialog .qe-tally strong{font-size:16px}
+ #dialog form[data-qstage] .foot .btn{max-width:128px;padding-inline:7px}
+}
+@container panel (width < 356px){
+ #dialog:not([data-panel=arrange]) .body{padding-inline:12px}
+ #dialog .nav-list .quick-grid .btn{min-height:50px}
+ #dialog .nav-list .quick-grid .btn svg{width:25px;height:25px;padding:3px}
+ #dialog .nav-intro .link{padding-inline:7px;gap:5px}
+ #dialog .nav-intro{gap:7px}
+}
+@container phone (width < 20em){
+ #app .pagehead>.btn{max-width:100%}
+ #app .jc-entry>.btn{max-width:41%}
+ #app .home-grid .event{display:grid;grid-template-columns:auto 1fr}
+ #app .home-grid .event .pill{grid-column:2;justify-self:start}
+ #app .agenda-add .btn:first-child{grid-column:1/-1}
+ #app .agenda-add{grid-template-columns:1fr 1fr}
+ #app .home-metrics{display:flex;flex-wrap:wrap;justify-content:space-between}
+}
+@container panel (width < 20em){
+ #dialog .shortcut-preview .lay-bar{grid-template-columns:1fr 1fr}
+ #dialog .shortcut-preview .lay-plus{grid-column:1/-1;flex-direction:row;justify-content:center}
+}
+
+/* On shorter phones use the space for navigation, retaining 44px touch rows. */
+@media(max-height:660px) and (max-width:549px){
+ #dialog[data-panel=more] .dialoghead{min-height:48px;padding-block:2px}
+ #dialog[data-panel=more] .body{padding-block:0 5px}
+ #dialog[data-panel=more] .nav-list h3{font-size:11px;line-height:14px;margin:3px 0 1px}
+ #dialog[data-panel=more] .nav-option button{min-height:44px}
+ #dialog[data-panel=more] .nav-option button:last-child span{min-height:30px}
+ #dialog[data-panel=more] .quick-grid{gap:4px 6px;margin-top:6px}
+ #dialog[data-panel=more] .quick-grid .btn{min-height:44px;padding-block:4px}
+}
+
+
+/* Two columns fit a landscape screen, while its shorter bars leave space for work. */
+@media(min-width:550px) and (max-width:1024px) and (max-height:540px){
+ #app>header{height:46px}
+ #app>nav.mobile{padding-block:2px}
+ #app>nav.mobile button,#app>nav.mobile .ib{min-height:44px;height:auto;gap:5px;flex-direction:row}
+ #app>nav.mobile .ib{padding-inline:12px;border-radius:10px}
+ #app>main{padding-top:10px}
+ #app .caltools .calendar-jump{flex:1 0 245px}
+ #app .caltools .calendar-jump label{gap:6px;font-size:12px}
+ #app .caltools .seg{padding:3px}
+ #app .caltools .btn{font-size:13px;padding-inline:7px}
+ #dialog .dialoghead{min-height:46px;padding-block:2px}
+ #dialog :is(.foot,.fin-use,.lay-footer){padding-block:5px}
+ #dialog[data-panel=more]{width:min(740px,100%);border-radius:12px;margin:auto}
+ #dialog[data-panel=more] .body{padding-block:6px 10px}
+ #dialog[data-panel=more] .nav-list h3{margin-top:4px}
+ #dialog .nav-option button{min-height:44px}
+ .nav-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;align-items:start}
+ .nav-intro{grid-column:1/-1}
+ .nav-list .quick-grid{align-self:end}
+ @container panel (width < 626px){
+  #dialog[data-panel=more] .nav-list .quick-grid .btn{flex-direction:column;align-items:start;justify-content:center}
+  #dialog .nav-list .quick-grid .btn svg{width:24px;height:24px;padding:3px}
+ }
+}
+/* A landscape keyboard can leave less than 200px. Keep Close at the top,
+   let the actions scroll with the fields, and retain normal touch scrolling. */
+:root[data-short] #dialog[open]{overflow-y:auto;scroll-padding-top:54px}
+:root[data-short] #dialog #form,:root[data-short] #dialog .body{flex:none;overflow:visible}
+:root[data-short] #dialog .dialoghead{position:sticky;top:0;padding-block:2px;min-height:46px}
+:root[data-short] #dialog[data-panel=find] .search{position:static}
 
 
 </style><title>Luna Landscaping · Operaciones</title></head>
@@ -1711,11 +1966,11 @@ function listing(db,type,x){
  if(type==='invoices'){
    const {received,balance}=invoiceState(x);
    const title=x.issuedTitle||by(db,'jobs',x.job)?.title;
-   return row(a,esc(x.customer.name)+' · '+x.id,txt(title)+(balance?' · '+t('dueDate')+' '+when(x.due):'')+
+   return row(a,esc(x.customer.name)+' · <span class="record-id">'+x.id+'</span>',txt(title)+(balance?' · '+t('dueDate')+' '+when(x.due):'')+
      `<span class="pay-progress" aria-hidden="true"><i style="width:${100*received/x.total}%"></i></span><small>${t('total')} ${money(x.total)} · ${t('received')} ${money(received)}</small>`,
      `<b>${t('balance')} ${money(balance)}</b>${invoiceBadges(x)}`)
  }
- if(type==='estimates')return row(a,txt(x.title),esc(x.customer.name)+' · '+x.id+' · '+when(x.date),`<b>${money(quote(x.lines,x.rate).price)}</b>${pill(readyToSchedule(db,x)?'ready':x.status,readyToSchedule(db,x)?'blue':x.status)}`);
+ if(type==='estimates')return row(a,txt(x.title),esc(x.customer.name)+' · <span class="record-id">'+x.id+'</span>'+' · '+when(x.date),`<b>${money(quote(x.lines,x.rate).price)}</b>${pill(readyToSchedule(db,x)?'ready':x.status,readyToSchedule(db,x)?'blue':x.status)}`);
  const bill=type==='jobs'&&x.done&&db.invoices.find(i=>i.job===x.id);
  const stamp=x.done?t('done')+' · '+when(x.done):human(x.date)+' · '+clock(x.time);
  const status=type==='jobs'&&x.done?
@@ -1788,7 +2043,7 @@ function directory(db,s){
  const count=k=>filtered(db,p,s.query,k).length;
  return `${p==='invoices'?balanceStrip(db,totals(db)):''}
  <div class="directory-controls"><div class="tools">
-  <label class="search">${icon('Search',19)}<input autocomplete="off" id="query" type="search" value="${esc(s.query)}" placeholder="${t('search')} · ${t(p)}" aria-label="${t('search')} · ${placeholder}" aria-describedby="search-by"></label>
+  <label class="search">${icon('Search',19)}<input autocomplete="off" id="query" type="search" enterkeyhint="search" value="${esc(s.query)}" placeholder="${t('search')}" aria-label="${t('search')} · ${placeholder}" aria-describedby="search-by"></label>
   <label class="sort-control"><span class="visually-hidden">${t('sort')}</span>${icon('ListFilter',18)}<select id="sort" aria-label="${t('sort')}">${options(Object.fromEntries(sorts.map(k=>[k,sortLabels[k]])),s.sort)}</select></label>
  </div>
  <small id="search-by" class="visually-hidden">${placeholder}</small>
@@ -1815,6 +2070,7 @@ function calendarDays(db,s){
  const {date,mode}=s,d=day(date),all=schedule(db),first=mode==='month'?today(new Date(d.getFullYear(),d.getMonth(),1)):date;
  const start=mode==='day'?date:shift(first,-day(first).getDay()),days=Array.from({length:mode==='day'?1:mode==='week'?7:42},(_,i)=>shift(start,i)),at=dt=>all.filter(x=>x.date===dt);
  const range=mode==='week'?fmt(start,{month:'short',day:'numeric'})+' – '+fmt(days[6]):fmt(first,mode==='month'?{month:'long',year:'numeric'}:undefined);
+ let selectedSummary='';
  const summary=dt=>{
    const items=at(dt),active=items.filter(x=>!x.done&&!x.follow);
    const jobs=active.filter(x=>!isVisit(x)).length,visits=active.length-jobs,follow=items.filter(x=>x.follow).length,done=items.filter(x=>x.done).length;
@@ -1825,18 +2081,20 @@ function calendarDays(db,s){
    const min=mods.model.sum(active,x=>x.minutes||0);
    const duration=min?min+' min'+(active.some(x=>!x.minutes)?'+':''):active.length?tr('Duración pendiente','Duration unknown'):'';
    const warn=conflict?tr('Posible cruce','Overlap'):'';
+   if(dt===date&&mode==='week')selectedSummary=[caption,duration,warn].filter(Boolean).join(' · ');
    return `<button type="button" data-act="date:${dt}" ${dt<firstDate||dt>lastDate?'disabled':''}
      aria-pressed="${dt===date}" aria-label="${fmt(dt)} · ${caption} ${duration} ${warn}"
      class="${dt===today()?'now':''} ${mode==='month'&&dt.slice(0,7)!==date.slice(0,7)?'outside':''}">
      <span>${mode==='week'?fmt(dt,{weekday:'short'})+' ':''}<b>${day(dt).getDate()}</b></span>
      <span class="cal-count">${mode==='month'?items.length||'':caption}</span>
+     ${mode==='week'?`<span class="week-load">${items.length||''}</span>`:''}
      ${mode==='week'?`<small>${duration}</small>`:`<small>${items.length?caption:''}</small>`}
      ${conflict?`<strong title="${warn}">! <span>${warn}</span></strong>`:''}</button>`
  };
  const month=mode==='month';
  const strip=mode==='day'?'':`<div class="date-strip ${mode}">
   ${month?days.slice(0,7).map(dt=>`<b>${fmt(dt,{weekday:'short'}).slice(0,3)}</b>`).join(''):''}
-  ${days.map(summary).join('')}</div>`;
+  ${days.map(summary).join('')}</div>${selectedSummary?`<small class="week-summary" aria-live="polite">${selectedSummary}</small>`:''}`;
  const entries=at(date);
  const rows=entries.map(x=>{
    const c=customer(db,x.client),end=x.minutes&&x.time?new Date(date+'T'+x.time):null;
@@ -1854,7 +2112,7 @@ function calendarDays(db,s){
  return `<section class="box cal"><div class="spread pad">${ib('shift:-1','ChevronLeft','previous',stepDate(s,-1)===date)}<h2 aria-live="polite">${range}</h2>${ib('shift:1','ChevronRight','next',stepDate(s,1)===date)}</div>
  ${strip}</section>
  ${box(dayTitle,`<div class="agenda-add">${btn('book:newVisit','newVisit','CalendarPlus')}${btn('book:newJob','newJob','BriefcaseBusiness')}${btn('route','route','MapPin')}</div>
- ${rows||empty(tr('No hay actividades en esta fecha.','Nothing scheduled on this date.'))}`,act('on:'+date,'plan','Plus'))}
+ ${rows||empty(tr('No hay actividades en esta fecha.','Nothing scheduled on this date.'))}`,act('on:'+date,'plan','Plus')+(month?act('showDates',tr('Ver mes','View month'),'CalendarDays'):''))}
  ${missed(db).length?btn('late','late','Clock'):''}`
 }
 
@@ -1936,26 +2194,29 @@ function purpose(page){
    finances:tr('Compara la ganancia de tus trabajos con el dinero que ya cobraste.','Compare profit on completed jobs with payments received.')
  }[page]
 }
+function shortName(k){
+ return {calendar:'Cal.',estimates:tr('Presup.','Est.'),clients:tr('Clientes','Clients'),invoices:tr('Fact.','Inv.'),finances:tr('Fin.','Fin.'),jobs:tr('Trab.','Jobs')}[k]||t(k)
+}
 function render(db,s){
- const p=s.page,order=s.prefs.nav,nav=k=>`<button type="button" title="${t(k)}" aria-label="${t(k)}" data-act="go:${k}" ${k===p?'aria-current="page"':''}>${icon(icons[k],21)}<span>${t(k)}</span></button>`;
+ const p=s.page,order=s.prefs.nav,nav=(k,phone=false)=>`<button type="button" title="${t(k)}" aria-label="${t(k)}" data-act="go:${k}" ${k===p?'aria-current="page"':''}>${icon(icons[k],21)}<span>${t(k)}</span>${phone?`<span class="short-name">${shortName(k)}</span>`:''}</button>`;
  const action={clients:'newClient',jobs:'newJob',invoices:'newInv',calendar:'plan',estimates:'newEst',finances:'calc'}[p],homePage=p==='home';
  const date=fmt(today(),{weekday:'long',month:'long',day:'numeric'}),brand=`<div class="brand"><svg viewBox="0 0 36 36" width="36" height="36" fill="none" aria-hidden="true"><path d="M29 25A15 15 0 1 1 19 3C6 9 9 29 29 25" fill="currentColor"/><path d="M16 21Q13 10 32 7Q32 23 18 22L28 11Z" fill="currentColor"/></svg><div>LUNA<small>LANDSCAPING</small></div></div>`;
  const extra=!s.prefs.pins.includes(p);
  const langLabel=tr('Switch to English','Cambiar a español');
  const primaryAction=homePage?`<div class="home-tools">${btn('homeEdit',s.editing?'endEdit':'editHome',s.editing?'Check':'Pencil',s.editing?'primary':'')}${ib('arrange','ListFilter','arrange')}</div>`:btn(action,p==='clients'?'contactAdd':action,p==='finances'?'Calculator':'Plus','primary');
- return `<aside>${brand}<nav aria-label="${t('nav')}">${order.map(nav).join('')}</nav><div class="side-tools">${btn('calc','calc','Calculator','plain')}${btn('route','route','MapPin','plain')}${btn('more','nav','Menu','plain')}</div><div class="bottom">${ib('collapse',s.prefs.slim?'ChevronRight':'ChevronLeft',s.prefs.slim?'expand':'collapse')}${btn('settings','settings','Settings','plain')}<div class="person"><b>M</b><div>Martín<small>Luna Landscaping</small></div></div></div></aside>
+ return `<aside>${brand}<nav aria-label="${t('nav')}">${order.map(k=>nav(k)).join('')}</nav><div class="side-tools">${btn('calc','calc','Calculator','plain')}${btn('route','route','MapPin','plain')}${btn('more','nav','Menu','plain')}</div><div class="bottom">${ib('collapse',s.prefs.slim?'ChevronRight':'ChevronLeft',s.prefs.slim?'expand':'collapse')}${btn('settings','settings','Settings','plain')}<div class="person"><b>M</b><div>Martín<small>Luna Landscaping</small></div></div></div></aside>
  <header><button type="button" class="ib menu-trigger" data-act="more" aria-label="${t('nav')}" aria-haspopup="dialog" ${extra?'aria-current="true"':''}>${icon('Menu',19)}<span>${tr('Menú','Menu')}</span></button>
- <div class="mobilebrand">${brand}</div><button class="finder" type="button" data-act="find" aria-label="${t('search')}">${icon('Search',18)}<span>${tr('Buscar en Luna','Search Luna')}</span><kbd>Ctrl K</kbd></button>
+ <div class="mobilebrand" role="img" aria-label="Luna">${brand}</div><button class="finder" type="button" data-act="find" aria-label="${t('search')}">${icon('Search',18)}<span>${tr('Buscar en Luna','Search Luna')}</span><kbd>Ctrl K</kbd></button>
  <div class="right"><button type="button" class="language-switch" title="${langLabel}" aria-label="${langLabel}" data-act="lang">${icon('Languages',17)}<span>${tr('EN','ES')}</span></button>
- ${btn('settings','demo','Info','demo')}${ib('settings','Settings','settings')}${btn('quick','new','Plus','primary')}</div></header>
+ <button type="button" class="btn demo" data-act="settings" aria-label="${t('settings')} · ${t('demo')}">${icon('Settings',18)}${t('demo')}</button>${btn('quick','new','Plus','primary')}</div></header>
  <main data-page="${p}">${s.temporary?`<div class="warning">${tr('Almacenamiento desactivado. Los cambios se perderán al cerrar.','Storage disabled. Changes will be lost when this page closes.')}</div>`:
    s.singleTab?`<div class="warning">${tr('Para evitar perder cambios, guarda desde una sola pestaña en este navegador.','Use one tab at a time in this browser to avoid losing changes.')}</div>`:''}
  <div class="pagehead"><h1 tabindex="-1">${homePage?t('today'):t(p)}</h1>${primaryAction}<p class="purpose">${homePage?`<span>${date}</span> `:''}${purpose(p)}</p></div>
  ${homePage?home(db,s):p==='calendar'?calendar(db,s):p==='finances'?finances(db,s):directory(db,s)}</main>
- <nav class="mobile" aria-label="${t('nav')}">${s.prefs.pins.slice(0,2).map(nav).join('')}<button class="ib" type="button" data-act="quick" aria-label="${t('new')}">${icon('Plus',21)}<span>${t('new')}</span></button>${s.prefs.pins.slice(2,4).map(nav).join('')}</nav>`
+ <nav class="mobile" aria-label="${t('nav')}">${s.prefs.pins.slice(0,2).map(k=>nav(k,true)).join('')}<button class="ib" type="button" data-act="quick" aria-label="${t('new')}">${icon('Plus',21)}<span>${t('new')}</span></button>${s.prefs.pins.slice(2,4).map(k=>nav(k,true)).join('')}</nav>`
 }
 
-return {filtered,calendarDays,stepDate,jobEntry,invoiceEntry,estimateEntry,matchesRecord,matchesWords,get sections(){return sections},get btn(){return btn},get ib(){return ib},invoiceBadges,get pill(){return pill},get empty(){return empty},get kv(){return kv},get pair(){return pair},get hint(){return hint},get row(){return row},get box(){return box},get tile(){return tile},get options(){return options},get field(){return field},get select(){return select},get input(){return input},get num(){return num},get group(){return group},get view(){return view},get customer(){return customer},get isVisit(){return isVisit},get jobKind(){return jobKind},get moneyBox(){return moneyBox},norm,get listing(){return listing},get events(){return events},get list(){return list},get render(){return render},get icon(){return icon}}})();
+return {shortName,filtered,calendarDays,stepDate,jobEntry,invoiceEntry,estimateEntry,matchesRecord,matchesWords,get sections(){return sections},get btn(){return btn},get ib(){return ib},invoiceBadges,get pill(){return pill},get empty(){return empty},get kv(){return kv},get pair(){return pair},get hint(){return hint},get row(){return row},get box(){return box},get tile(){return tile},get options(){return options},get field(){return field},get select(){return select},get input(){return input},get num(){return num},get group(){return group},get view(){return view},get customer(){return customer},get isVisit(){return isVisit},get jobKind(){return jobKind},get moneyBox(){return moneyBox},norm,get listing(){return listing},get events(){return events},get list(){return list},get render(){return render},get icon(){return icon}}})();
 mods.forms=(()=>{
 const {today,shift,by,amount,cents,due,paid,invoiceState,sameRecipient,documentItems,readyToSchedule,readyToBill,canComplete,categories,quote,costTotal,performance,lineTotal,targetPrice}=mods.model;
 const {t,tr,txt,esc,loc,when,fmt,clock,money,pct,freq}=mods.locale;
@@ -2132,7 +2393,7 @@ function estimateBuilder(db,e,customerId){
 function line(l={kind:'labor',qty:100}){
  return `<fieldset class="line qe-line">
  <div data-qs="1" class="qe-set">
- <div class="qe-desc"><div>${input(tr('Servicio o material','Service or material'),'item',l.name,'text','required placeholder="'+tr('Buscar o escribir un servicio','Search or type a service')+'"')}</div>${ib('remove','Trash2','remove')}</div>
+ <div class="qe-desc"><div>${input(tr('Servicio o material','Service or material'),'item',l.name,'text','required placeholder="'+tr('Buscar o escribir','Search or type')+'"')}</div>${ib('remove','Trash2','remove')}</div>
  <div class="qe-fields">${num('qty','qty',l.qty/100,0.01,10000)}${moneyIn(tr('Precio por unidad ($)','Price per unit ($)'),'price',l.price,true)}</div>
  <div class="amounts"></div></div>
  <div data-qs="2" class="qe-set" hidden><div class="qe-scope"></div>
@@ -2386,6 +2647,28 @@ function docView(db,type,id){
    ${hint(tr('Demostración · No realizar pagos.','Demo document · Do not pay.'))}</div>
    ${actions(primary('pdf:'+type+':'+id,'pdf','FileDown'),btn('openPDF:'+type+':'+id,tr('Ver PDF','Open PDF'),'ArrowUpRight'))}`
 }
+// The four phone destinations are independent of the desktop sidebar order.
+function phoneBar(prefs){
+ const slots=prefs.pins.map((k,i)=>`<button type="button" data-act="pins:slot:${i}" aria-label="${t('pinBar')} · ${i+1} · ${t(k)}">
+  <b>#${i+1}</b>${icon(sections[k],20)}<span>${mods.ui.shortName(k)}</span></button>`);
+ slots.splice(2,0,`<span class="lay-plus">${icon('Plus',24)}<small>${t('new')}</small></span>`);
+ return `<div class="shortcut-preview"><h3>${tr('Barra del teléfono','Phone shortcuts')}</h3>
+ <small>${tr('Toca un acceso para cambiarlo. Crear queda en el centro.','Tap a shortcut to change it. Create stays in the center.')}</small>
+ <div class="lay-bar">${slots.join('')}</div></div>`
+}
+function phoneChoices(prefs,id,slot){
+ if(!id)return phoneBar(prefs);
+ const replacing=id==='slot',selected=replacing?prefs.pins[slot]:id;
+ const instructions=replacing?tr('Elige qué mostrar aquí.','Choose what goes here.'):tr('Elige su posición en la barra.','Choose a spot on the bottom bar.');
+ const swap=tr('Si ya está en la barra, los dos accesos se intercambian.','Shortcuts already on the bar swap places.');
+ return `<h3>${replacing?'#'+(+slot+1)+' · ':''}${t(selected)}</h3>${hint(instructions+' '+swap)}<div class="shortcut-list">${(replacing?prefs.nav:prefs.pins).map((k,i)=>{
+   const position=prefs.pins.indexOf(k)+1;
+   const action=replacing?'pinTo:'+k+':'+slot:'pinTo:'+selected+':'+i;
+   return row(action,(position?'#'+position+' · ':'')+t(k),'',k===selected?icon('Check'):'',icon(sections[k]))
+ }).join('')}</div>`
+}
+
+
 // Each tile is a position in the actual home grid or navigation, including the fixed Create slot.
 function orderPanel(prefs,ui={},db){
  const {area='widgets',selected='',device='desktop',history=[],message='',temporary=false}=ui;
@@ -2423,12 +2706,13 @@ function orderPanel(prefs,ui={},db){
  }else{
   const short={estimates:tr('Presup.','Est.'),clients:tr('Clientes','Clients'),calendar:tr('Agenda','Calendar')};
   const nav=(k,i)=>entry(k,i,icon(sections[k],21)+`<b class="layout-name">${i<4&&short[k]?`<span class="lay-full">${t(k)}</span><span class="lay-short">${short[k]}</span>`:t(k)}</b>`);
-  board=`<h3>${tr('Menú lateral','Sidebar order')}</h3><div class="lay-menu">${items.map(nav).join('')}</div>${commands}${btn('pins','pinBar','Menu')}`;
+  board=`<div class="lay-menu">${items.map(nav).join('')}</div>${commands}`;
  }
  return `<section class="lay-edit">${tabs}
+  ${home?'':phoneBar(prefs)+`<h3>${tr('Menú de la computadora','Desktop sidebar')}</h3>`}
   <div class="lay-help" role="status">${active?`<b>${t(selected)}. </b>`:''}${prompts}${home&&!active&&items.length>1?' '+tr('Toca una tarjeta para ver más opciones.','Tap one for more options.'):''}</div>
   ${board}
-  <div class="lay-history">${btn('layout:reset',home?tr('Restaurar inicio','Reset Home'):tr('Restaurar menú','Reset navigation'),'RotateCcw','link')}
+  <div class="lay-history">${btn('layout:reset',home?tr('Restaurar inicio','Reset Home'):tr('Restaurar menú lateral','Reset sidebar'),'RotateCcw','link')}
   ${history.length?btn('layout:undo',tr('Deshacer','Undo')):''}</div></section>
   <div class="lay-footer"><small role="status">${message|| (temporary?tr('Solo en esta sesión','This session only'):tr('Los cambios se guardan en este navegador.','Changes save in this browser.'))}</small>${btn('back',tr('Listo','Done'),'Check','primary')}</div>`
 }
@@ -2810,20 +3094,22 @@ function panel(db,request,date,undo,prefs,currentPage){
   };
   switch(act){
 
-    case 'find':return ['search',`<label class="search">${icon('Search',18)}<input id="find" placeholder="${tr('Nombre, dirección, servicio o número','Name, address, service or ID')}" type="search" aria-label="${t('search')}"></label><div id="findResults"></div>`];
+    case 'find':return ['search',`<label class="search">${icon('Search',18)}<input id="find" placeholder="${tr('Nombre o dirección','Name, address or ID')}" type="search" aria-label="${t('search')}"></label><div id="findResults"></div>`];
     case 'more':{
-      const nav=keys=>keys.map(k=>`<div class="nav-option"><button type="button" data-act="go:${k}" ${k===currentPage?'aria-current="page"':''}>${icon(sections[k])}${t(k)}</button>
-       <button type="button" data-act="pins:${k}" aria-label="${t('pinBar')} · ${t(k)}">${prefs.pins.includes(k)?'#'+(prefs.pins.indexOf(k)+1):icon('Plus',17)}</button></div>`).join('');
-      return ['nav',`<div class="nav-list"><div class="spread"><small>${tr('Números = posición en la barra','Numbers show phone shortcuts')}</small>${btn('pins','pinBar','Pencil','link')}</div>
-      <h3>${tr('El día a día','Daily work')}</h3>${nav(['home','calendar','jobs'])}
-      <h3>${tr('Clientes y ventas','Customers & sales')}</h3>${nav(['clients','estimates'])}
-      <h3>${tr('Dinero','Money')}</h3>${nav(['invoices','finances'])}
+      const group=(label,keys)=>`<div class="nav-group"><h3>${label}</h3>${keys.map(k=>{
+       const position=prefs.pins.indexOf(k)+1;
+       const pin=position?tr('Posición '+position,'Position '+position):tr('Fijar','Pin');
+       return `<div class="nav-option"><button type="button" data-act="go:${k}" ${k===currentPage?'aria-current="page"':''}>${icon(sections[k])}${t(k)}</button>
+       <button type="button" data-act="pins:${k}" aria-label="${pin} · ${t(k)} · ${t('pinBar')}"><span>${position?'#'+position+icon('Pencil',14):icon('Plus',16)+pin}</span></button></div>`
+      }).join('')}</div>`;
+      return ['nav',`<div class="nav-list"><div class="nav-intro spread">${btn('pins','pinBar','Pencil','link')}<small>${tr('Los números indican el orden en la barra inferior.','Numbers match the bottom bar.')}</small></div>
+      ${group(tr('El día a día','Daily work'),['home','calendar','jobs'])}
+      ${group(tr('Clientes y ventas','Customers & sales'),['clients','estimates'])}
+      ${group(tr('Dinero','Money'),['invoices','finances'])}
       <div class="quick-grid">${btn('calc','calc','Calculator')}${btn('route','route','MapPin')}${btn('settings','settings','Settings')}${btn('arrange','arrange','ListFilter')}</div></div>`]
-    }
-    case 'pins':return ['pinBar',id?
-      `<h3>${t(id)}</h3>${hint(tr('Elige una posición. Si ya está en la barra, intercambiará lugares.','Choose a position. Existing shortcuts swap places.'))}${prefs.pins.map((k,i)=>row('pinTo:'+id+':'+i,(i+1)+' · '+t(k),'',k===id?icon('Check'):'',icon(sections[k]))).join('')}`:
-      hint(tr('Elige un destino y su posición. Crear queda en el centro.','Choose a destination and its position. Create stays in the center.'))+prefs.nav.map(k=>row('pins:'+k,t(k),'',prefs.pins.includes(k)?'#'+(prefs.pins.indexOf(k)+1):icon('Plus'),icon(sections[k]))).join('')];
 
+    }
+    case 'pins':return ['pinBar',phoneChoices(prefs,id,ref)];
     case 'late':return ['late',mods.ui.events(db,db.jobs.concat(db.visits).filter(x=>x.date<today()&&!x.done).sort((a,b)=>a.date.localeCompare(b.date)),true)];
     case 'arrange':return ['arrange',orderPanel(prefs,{},db)];
     case 'settings':return ['settings',preferenceRows(prefs)+kv('language',mods.locale.lang==='es'?'Español':'English')+actions(btn('lang',mods.locale.lang==='es'?'English':'Español','Languages'),btn('arrange','arrange','ListFilter'))+title('data')+hint(tr('Solo ejemplos. Los registros, las imágenes y los ajustes se guardan en este navegador, sin sincronización ni respaldo. No uses datos reales.','Use samples only. Records, images and preferences stay in this browser without sync or backup. Do not enter real data.'))+hint(tr('No se procesan pagos. Los enlaces de contacto abren aplicaciones externas.','No payments are processed. Contact links open external apps.'))+actions(btn('reset','reset','RotateCcw'),undo?btn('undo','undo','Undo2'):'')];
@@ -2869,9 +3155,9 @@ function panel(db,request,date,undo,prefs,currentPage){
         const ready=db.jobs.filter(y=>readyToBill(db,y)).sort((a,b)=>a.done.localeCompare(b.done));
         const active=db.jobs.filter(canComplete);
         if(ready.length)return [act,title('toBill')+hint(tr('Elige un trabajo completado. Se factura una vez por visita.','Choose a completed job. Each visit is billed once.'))+
-          ready.map(y=>row('newInv:'+y.id,txt(y.title),esc(customer(db,y.client).name)+' · '+y.id+' · '+fmt(y.date),money(y.price))).join('')];
+          ready.map(y=>row('newInv:'+y.id,txt(y.title),esc(customer(db,y.client).name)+' · <span class="record-id">'+y.id+'</span> · '+fmt(y.date),money(y.price))).join('')];
         return [act,title('noJob')+hint(tr('Primero completa el trabajo e ingresa los gastos. Luego podrás preparar la factura.','Complete the job and enter its expenses first. Then you can prepare the invoice.'))+
-          (active.length?title('startable')+active.map(y=>row('finish:'+y.id,txt(y.title),esc(customer(db,y.client).name)+' · '+y.id+' · '+fmt(y.date),t('finish'))).join(''):
+          (active.length?title('startable')+active.map(y=>row('finish:'+y.id,txt(y.title),esc(customer(db,y.client).name)+' · <span class="record-id">'+y.id+'</span> · '+fmt(y.date),t('finish'))).join(''):
            (db.jobs.some(y=>!y.done)?btn('go:jobs:scheduled',tr('Ver trabajos programados','View scheduled jobs'),'CalendarDays'):primary('newJob','newJob','Plus')))+
           btn('go:invoices',tr('Ver facturas existentes','View existing invoices'),'ReceiptText','link')];
       }
@@ -3238,6 +3524,67 @@ const {render,btn,ib,view,moneyBox,list,icon}=mods.ui;
 const {panel,readLines,line,calculator,liveQuote}=mods.forms;
 const {download}=mods.pdf;
 const $=s=>document.querySelector(s),dialog=$('#dialog'),question=$('#confirm'),app=$('#app');
+
+// The keyboard or a modest zoom can resize only the visual viewport. Match the
+// app and the native dialog top layer to it without replacing the active form.
+function fitPhone(){
+ const root=document.documentElement,view=window.visualViewport;
+ const mobile=window.matchMedia?.('(max-width:900px),(max-width:1024px) and (max-height:540px) and (any-pointer:coarse)');
+ if(!mobile)return;
+ let frame,previous='';
+ function measure(){
+   frame=0;
+   const width=root.clientWidth,height=window.innerHeight;
+   if(!width||!height)return;
+   // Preserve ordinary panning at high magnification instead of squeezing the page.
+   const adapt=mobile.matches&&view&&view.width>=Math.min(300,width-1);
+   const w=adapt?Math.min(width,Math.floor(view.width)):width;
+   const h=adapt?Math.min(height,Math.max(150,Math.floor(view.height))):height;
+   const x=adapt?Math.max(0,Math.min(width-w,Math.round(view.offsetLeft))):0;
+   const y=adapt?Math.max(0,Math.min(height-h,Math.round(view.offsetTop))):0;
+   const sizes={w:w<width?w:0,h:h<height?h:0,x,y};
+   for(const [name,n] of Object.entries(sizes)){
+     if(n)root.style.setProperty('--view-'+name,n+'px');
+     else root.style.removeProperty('--view-'+name)
+   }
+   root.toggleAttribute('data-short',mobile.matches&&h<=260);
+   const size=w+','+h;
+   if(previous!==size){
+     previous=size;
+     const el=document.activeElement;
+     if(mobile.matches&&el?.matches('input,select,textarea'))requestAnimationFrame(()=>{
+       if(el===document.activeElement)revealField(el)
+     })
+   }
+ }
+ function queue(){if(!frame)frame=requestAnimationFrame(measure)}
+ window.addEventListener('resize',queue);
+ window.addEventListener('pageshow',queue);
+ mobile.addEventListener?.('change',queue);
+ view?.addEventListener('resize',queue);
+ view?.addEventListener('scroll',queue);
+ measure()
+}
+// Reveal the first match as well as the field. A focused input can already
+// be above the keyboard while its suggestions are still below the save bar.
+function revealField(el){
+ const body=el.closest('.body,main,.mockups-view');
+ if(!body?.clientHeight)return;
+ const panel=el.closest('dialog'),box=body.getBoundingClientRect(),r=el.getBoundingClientRect();
+ const clip=panel?.getBoundingClientRect()||box;
+ const head=panel?.querySelector('.dialoghead')?.getBoundingClientRect();
+ const search=el.closest('#findResults')&&panel.querySelector('.search');
+ const top=Math.max(box.top,clip.top,head?.bottom||0,search?.getBoundingClientRect().bottom||0)+4;
+ const bottom=Math.min(box.bottom,clip.bottom)-4;
+ const match=el.getAttribute('aria-controls')==='luna-options'&&panel.querySelector('[data-pick],.suggest-empty');
+ const end=match?Math.max(r.bottom,match.getBoundingClientRect().bottom):r.bottom;
+ const scroller=panel===dialog&&document.documentElement.hasAttribute('data-short')?panel:body;
+ if(r.top<top)scroller.scrollTop+=r.top-top;
+ else if(end>bottom)scroller.scrollTop+=Math.min(r.top-top,end-bottom)
+}
+fitPhone();
+
+
 let temporary=false;
 const storage=(()=>{
  try{
@@ -3335,7 +3682,7 @@ app.addEventListener('keydown',e=>{
 
 let layoutUI,dragged='';
 function beginLayout(){
- layoutUI={area:'widgets',selected:'',device:window.innerWidth<=760||(window.innerWidth>=901&&window.innerWidth<1020)?'phone':'desktop',history:[],temporary,message:''};
+ layoutUI={area:'widgets',selected:'',device:app.querySelector('nav.mobile')?.clientHeight||window.innerWidth<=760?'phone':'desktop',history:[],temporary,message:''};
  refreshLayout()
 }
 function refreshLayout(focus){
@@ -3356,7 +3703,7 @@ function syncPrefs(){
    'Another tab changed the layout. Check the order before continuing.');
  s.changes=[];s.editing=false;
  s.prefs=latest;
- if(['settings','pins','more'].includes(here())){stack.pop();renderDialog(dialog.dataset.panel==='pins'?'pins':dialog.dataset.panel)}
+ if(['settings','pins','more'].includes(here().split(':')[0])){stack.pop();renderDialog(dialog.dataset.panel==='pins'?'pins':dialog.dataset.panel)}
  renderPage(dialog.open);
  if(here()==='arrange'&&layoutUI){
    clearDrag();
@@ -3476,6 +3823,8 @@ function scheduleCustomerMode(form,creating,contact){
  else if(contact||mods.forms.selectedCustomer(db,form))f.title.focus();
  else f.findClient.focus()
 }
+// Keep short contact details together without truncating a long address or email.
+const contactParts=text=>text.split(' · ').map(part=>`<span class="contact-part">${esc(part)}</span>`).join(' · ');
 function showSelectedCustomer(form){
  const contact=mods.forms.selectedCustomer(db,form),selection=$('#selection');
  if(contact||form.elements.findClient.disabled)form.querySelector('.recipient-review')?.remove();
@@ -3490,7 +3839,7 @@ function showSelectedCustomer(form){
    note.hidden=!contact||M.sameRecipient(original,contact);
    if(!note.hidden)note.textContent=tr('Al guardar esta revisión, los datos seleccionados reemplazarán a los anteriores','Saving this revision will replace the previous recipient details shown here')+' · '+[original.name,original.address,original.phone,original.email].filter(Boolean).join(' · ')
  }
- if(selection.textContent!==label)selection.innerHTML=label?icon('Check',16)+'<span>'+esc(label)+'</span>':''
+ if(selection.textContent!==label)selection.innerHTML=label?icon('Check',16)+'<span>'+contactParts(label)+'</span>':''
 }
 function suggest(el){
  hideSuggest();
@@ -3521,8 +3870,9 @@ function suggest(el){
  <div id="luna-options" role="listbox" aria-label="${tr('Sugerencias','Suggestions')}">${suggestions.map((x,i)=>{
    const prefix=people&&k!=='findClient'&&!useMatch?tr('Ver ficha','View record')+' · ':'';
    const info=inSchedule&&x.id&&x.info!==x.id?x.id+' · '+x.info:x.info;
-   return `<button type="button" id="luna-option-${i}" role="option" aria-selected="false" tabindex="-1" data-pick="${i}"><strong>${esc(x.val)}</strong>${info?`<small>${prefix}${esc(info)}</small>`:''}${useMatch?`<span class="use-match">${useCustomerLabel()}</span>`:''}</button>`
+   return `<button type="button" id="luna-option-${i}" role="option" aria-selected="false" tabindex="-1" data-pick="${i}"><strong>${esc(x.val)}</strong>${info?`<small>${prefix}${people?contactParts(info):esc(info)}</small>`:''}${useMatch?`<span class="use-match">${useCustomerLabel()}</span>`:''}</button>`
  }).join('')}</div>${suggestions.length?'':`<div class="suggest-empty"><small role="status">${empty}</small>${inSchedule?btn('inline','contactAdd','UserRoundPlus','link'):''}</div>`}</div>`)
+ if(el===document.activeElement)revealField(el)
 }
 function pick(i){
  const el=activeInput,x=suggestions[i];if(!x||!el)return;
@@ -3539,11 +3889,7 @@ dialog.addEventListener('focusin',e=>{
  const input=e.target;
  if(input.name==='findClient')suggest(input);
  else if(!input.closest('.suggestions')&&!pendingTap)hideSuggest();
- // Browser focus scrolling can leave a portion of a field below the action bar.
- const body=input.closest('.body');
- if(!body||!input.matches('input,textarea,select,button:focus-visible,summary:focus-visible,a:focus-visible'))return;
- const bounds=body.getBoundingClientRect(),rect=input.getBoundingClientRect();
- if(rect.bottom>bounds.bottom-3||rect.top<bounds.top+3)input.scrollIntoView({block:'nearest'})
+ if(input.matches('input,textarea,select,button:focus-visible,summary:focus-visible,a:focus-visible'))revealField(input)
 });
 dialog.addEventListener('input',e=>{
  clearFieldIssue();
@@ -3581,6 +3927,7 @@ dialog.addEventListener('keydown',e=>{
  }
 });
 function searchAll(q){
+ dialog.scrollTop=0;dialog.querySelector('.body').scrollTop=0;
  const words=norm(q).split(/\s+/);
  const term=norm(q);
  if(!term){
@@ -3650,6 +3997,10 @@ function setup(req){
     $('#fin-find').value=finFilter;$('#fin-list').innerHTML=mods.forms.invoiceChoices(db,finFilter)
  }
 
+ if(req.startsWith('document:')){
+   const actions=$('#form .body>.actions');
+   actions.classList.add('doc-actions');$('#form').append(actions)
+ }
  if(req==='route')updateRoute();
  if(req==='arrange')beginLayout();
  if(req==='find')$('#find').addEventListener('keydown',e=>{
@@ -3865,7 +4216,7 @@ function renderDialog(req,replace=false){
   dialog.innerHTML=`<div class="dialoghead">${stack.length>1?ib('back','ChevronLeft','previous'):''}<h2 id="heading">${t(heading)}</h2>${ib('close','X','close')}</div>
     <form id="form" autocomplete="off" novalidate><div class="body">${content}<div id="error" role="alert"></div></div>${submit?`<div class="foot">${btn('back','cancel')}<button type="submit" class="btn primary">${icon('Check')}${t(submit)}</button></div>`:''}</form>`;
   if(!dialog.open)dialog.showModal();
-  setup(req);dialog.querySelector('.body').scrollTop=0;update();
+  setup(req);dialog.scrollTop=0;dialog.querySelector('.body').scrollTop=0;update();
   $('#heading').tabIndex=-1;$('#heading').focus({preventScroll:true});if(req==='find')$('#find').focus()
 }
 function back(){
@@ -3874,7 +4225,9 @@ function back(){
   const previous=stack.pop(),latest=readLedger();
   if(!M.sameVersion(latest,db)||currentDay!==M.today())adopt(latest);
   if(mods.locale.lang!==db.lang)renderPage();
-  open(previous)
+  const area=previous==='arrange'&&layoutUI?.area;
+  open(previous);
+  if(area==='nav')layoutAction('area',area)
 }
 // Serialize the version check and write across tabs on this origin. Re-read
 // inside the lock. A queued save can be stale even if its original check passed.
@@ -3962,7 +4315,7 @@ function quoteStage(form,n,focus=true){
  next.textContent=n===1?tr('Revisar costos','Check costs'):tr('Vista previa','Preview');
  $('#error').textContent='';
  if(focus){
-   form.querySelector('.body').scrollTop=0;
+   dialog.scrollTop=0;form.querySelector('.body').scrollTop=0;
    form.querySelector('[aria-current=step]').focus({preventScroll:true})
  }
 }
@@ -4317,9 +4670,10 @@ function action(cmd){
     }
     case 'pinTo':{
       const pins=s.prefs.pins.slice(),at=pins.indexOf(id);
+      if(!s.prefs.nav.includes(id)||!pins[ref])return;
       if(at!==-1)pins[at]=pins[+ref];
       pins[+ref]=id;
-      if(storePrefs({...s.prefs,pins})){close();toast(t(id)+' · '+(+ref+1))}
+      if(storePrefs({...s.prefs,pins})){close();toast(t(id)+tr(' · Acceso #',' · Shortcut #')+(+ref+1))}
       return
     }
 
@@ -4441,7 +4795,20 @@ function action(cmd){
     case 'mode':s.mode=id;return renderPage();
     case 'date':{
       s.date=id;renderPage();
-      if(window.innerWidth<=760&&s.mode!=='day')app.querySelector('.agenda-add')?.closest('section')?.scrollIntoView({block:'start'});
+      if(app.querySelector('nav.mobile').clientHeight&&s.mode!=='day'){
+        // In week view keep the other six days within reach above the agenda.
+        if(s.mode==='week')app.querySelector('.cal').scrollIntoView({block:'start'});
+        else{
+          const agenda=app.querySelector('.agenda-add').closest('section');
+          agenda.querySelector('[data-act=showDates]').focus({preventScroll:true});
+          agenda.scrollIntoView({block:'start'})
+        }
+      }
+      return
+    }
+    case 'showDates':{
+      app.querySelector('.date-strip [aria-pressed=true]')?.focus({preventScroll:true});
+      app.querySelector('.cal').scrollIntoView({block:'start'});
       return
     }
     case 'shift':s.date=mods.ui.stepDate(s,Number(id));return renderPage();
@@ -4512,6 +4879,16 @@ dialog.addEventListener('input',e=>{
   if(['settings','pins','more','route'].includes(here()))return;
   if(here()==='calc')keepCalc($('#form'));else dirty=true;
   $('#error').textContent='';e.target.removeAttribute('aria-invalid');update()
+});
+// The phone's Search key dismisses the keyboard and reveals the first match.
+app.addEventListener('keydown',e=>{
+ if(e.target.id!=='query'||e.key!=='Enter'||e.isComposing||!app.querySelector('nav.mobile').clientHeight)return;
+ const result=app.querySelector('#results .row,#results .empty-guide');
+ if(!result)return;
+ e.preventDefault();
+ if(!result.matches('button'))result.tabIndex=-1;
+ result.focus({preventScroll:true});
+ result.scrollIntoView({block:'start'})
 });
 app.addEventListener('input',e=>{if(e.target.id==='query'){s.query=e.target.value;$('.reset-results').hidden=!(s.query||s.filter);$('#results').innerHTML=list(db,s);
  app.querySelectorAll('[data-act^="filter:"]').forEach(b=>{
